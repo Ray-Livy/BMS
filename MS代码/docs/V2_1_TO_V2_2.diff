@@ -1,0 +1,4103 @@
+--- a/config/production.yaml
++++ b/config/production.yaml
+@@ -4,103 +4,102 @@
+   xlsx_pattern: Dosan_最终加速阶段.xlsx
+   recursive_search: true
+   sheet_names: null
+-  output_root: ./results/P0_loguniform
++  output_root: ./results/P0_calibrated
+   case_name_mode: auto
+   temporary_root: ./temp
+ input:
+   units:
+     source_displacement_unit: mm
+     source_displacement_units_by_workbook: {}
+-    # User-confirmed units for the supplied workbooks: S in mm, Time in d.
+     confirmed_displacement_units_by_workbook:
+-      'Abbotsford_最终加速阶段.xlsx': mm
+-      'Agoyama_最终加速阶段.xlsx': mm
+-      'Allori_最终加速阶段.xlsx': mm
+-      'Angouran_最终加速阶段.xlsx': mm
+-      'Arvigo_最终加速阶段.xlsx': mm
+-      'Asamushi_最终加速阶段.xlsx': mm
+-      'Bingham Canyon_最终加速阶段.xlsx': mm
+-      'Bomba_最终加速阶段.xlsx': mm
+-      'Brienz_最终加速阶段.xlsx': mm
+-      'Cadia露天矿边坡_最终加速阶段.xlsx': mm
+-      'Cavallerizzo_最终加速阶段.xlsx': mm
+-      'Chambon_最终加速阶段.xlsx': mm
+-      'Chuquicamata露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Cleveland Corral_最终加速阶段.xlsx': mm
+-      'Cleveland Corralh_最终加速阶段.xlsx': mm
+-      'Delabole采石场边坡_最终加速阶段.xlsx': mm
+-      'Dosan_最终加速阶段.xlsx': mm
+-      'Eskihisar露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'Gallivaggio_最终加速阶段.xlsx': mm
+-      'Gjerdrum 1#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 2#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 3#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 4#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 5#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 6#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 7#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 8#_最终加速阶段.xlsx': mm
+-      'Gold Quarry露天矿边坡_最终加速阶段.xlsx': mm
+-      'Grabengufer_最终加速阶段.xlsx': mm
+-      'Grandes Jorasses冰岩崩_最终加速阶段.xlsx': mm
+-      'Hogarth_最终加速阶段.xlsx': mm
+-      'Husab露天矿边坡_最终加速阶段.xlsx': mm
+-      'Ingelsberg_最终加速阶段.xlsx': mm
+-      'Jizukiyama_最终加速阶段.xlsx': mm
+-      'Kagemori_最终加速阶段.xlsx': mm
+-      'Kambove铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'KOV露天铜钴矿滑坡_最终加速阶段.xlsx': mm
+-      'La Praz_最终加速阶段.xlsx': mm
+-      'La_Saxe_最终加速阶段.xlsx': mm
+-      'Landau露天煤矿滑坡_最终加速阶段.xlsx': mm
+-      'Letlhakane_最终加速阶段.xlsx': mm
+-      'Liberty露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Madenköy露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Majdanpek_最终加速阶段.xlsx': mm
+-      'Mount Owen露天煤矿排土场边坡_最终加速阶段.xlsx': mm
+-      'Mt. Beni_最终加速阶段.xlsx': mm
+-      'Nevis Bluff_最终加速阶段.xlsx': mm
+-      'New Vaal露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'NewTredegar_最终加速阶段.xlsx': mm
+-      'Ohto_最终加速阶段.xlsx': mm
+-      'Otomura_最终加速阶段.xlsx': mm
+-      'Preonzo_最终加速阶段.xlsx': mm
+-      'Road Slope 1#_最终加速阶段.xlsx': mm
+-      'Road Slope 10#_最终加速阶段.xlsx': mm
+-      'Road Slope 3#_最终加速阶段.xlsx': mm
+-      'Road Slope 4#_最终加速阶段.xlsx': mm
+-      'Road Slope 5#_最终加速阶段.xlsx': mm
+-      'Road Slope 6#_最终加速阶段.xlsx': mm
+-      'Road Slope 7#_最终加速阶段.xlsx': mm
+-      'Road Slope 9#_最终加速阶段.xlsx': mm
+-      'Roesgrenda_最终加速阶段.xlsx': mm
+-      'Selborne_最终加速阶段.xlsx': mm
+-      'SICOMINES铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'Stromboli_最终加速阶段.xlsx': mm
+-      'Séchilienne_最终加速阶段.xlsx': mm
+-      'Takabayama_最终加速阶段.xlsx': mm
+-      'Thabazimbi_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 1#_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 2#_最终加速阶段.xlsx': mm
+-      'Tuckabianna West_最终加速阶段.xlsx': mm
+-      'Tuvéras_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.1_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.2_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.3_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.4_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.5_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6a_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6b_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.7_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.8_最终加速阶段.xlsx': mm
+-      'Vajont_最终加速阶段.xlsx': mm
+-      'Weissmies_最终加速阶段.xlsx': mm
+-      'Welland_最终加速阶段.xlsx': mm
+-      'West Angeles Mine_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿1#滑坡_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿2#滑坡_最终加速阶段.xlsx': mm
++      Abbotsford_最终加速阶段.xlsx: mm
++      Agoyama_最终加速阶段.xlsx: mm
++      Allori_最终加速阶段.xlsx: mm
++      Angouran_最终加速阶段.xlsx: mm
++      Arvigo_最终加速阶段.xlsx: mm
++      Asamushi_最终加速阶段.xlsx: mm
++      Bingham Canyon_最终加速阶段.xlsx: mm
++      Bomba_最终加速阶段.xlsx: mm
++      Brienz_最终加速阶段.xlsx: mm
++      Cadia露天矿边坡_最终加速阶段.xlsx: mm
++      Cavallerizzo_最终加速阶段.xlsx: mm
++      Chambon_最终加速阶段.xlsx: mm
++      Chuquicamata露天铜矿边坡_最终加速阶段.xlsx: mm
++      Cleveland Corral_最终加速阶段.xlsx: mm
++      Cleveland Corralh_最终加速阶段.xlsx: mm
++      Delabole采石场边坡_最终加速阶段.xlsx: mm
++      Dosan_最终加速阶段.xlsx: mm
++      Eskihisar露天煤矿边坡_最终加速阶段.xlsx: mm
++      Gallivaggio_最终加速阶段.xlsx: mm
++      Gjerdrum 1#_最终加速阶段.xlsx: mm
++      Gjerdrum 2#_最终加速阶段.xlsx: mm
++      Gjerdrum 3#_最终加速阶段.xlsx: mm
++      Gjerdrum 4#_最终加速阶段.xlsx: mm
++      Gjerdrum 5#_最终加速阶段.xlsx: mm
++      Gjerdrum 6#_最终加速阶段.xlsx: mm
++      Gjerdrum 7#_最终加速阶段.xlsx: mm
++      Gjerdrum 8#_最终加速阶段.xlsx: mm
++      Gold Quarry露天矿边坡_最终加速阶段.xlsx: mm
++      Grabengufer_最终加速阶段.xlsx: mm
++      Grandes Jorasses冰岩崩_最终加速阶段.xlsx: mm
++      Hogarth_最终加速阶段.xlsx: mm
++      Husab露天矿边坡_最终加速阶段.xlsx: mm
++      Ingelsberg_最终加速阶段.xlsx: mm
++      Jizukiyama_最终加速阶段.xlsx: mm
++      Kagemori_最终加速阶段.xlsx: mm
++      Kambove铜钴矿露天边坡_最终加速阶段.xlsx: mm
++      KOV露天铜钴矿滑坡_最终加速阶段.xlsx: mm
++      La Praz_最终加速阶段.xlsx: mm
++      La_Saxe_最终加速阶段.xlsx: mm
++      Landau露天煤矿滑坡_最终加速阶段.xlsx: mm
++      Letlhakane_最终加速阶段.xlsx: mm
++      Liberty露天铜矿边坡_最终加速阶段.xlsx: mm
++      Madenköy露天铜矿边坡_最终加速阶段.xlsx: mm
++      Majdanpek_最终加速阶段.xlsx: mm
++      Mount Owen露天煤矿排土场边坡_最终加速阶段.xlsx: mm
++      Mt. Beni_最终加速阶段.xlsx: mm
++      Nevis Bluff_最终加速阶段.xlsx: mm
++      New Vaal露天煤矿边坡_最终加速阶段.xlsx: mm
++      NewTredegar_最终加速阶段.xlsx: mm
++      Ohto_最终加速阶段.xlsx: mm
++      Otomura_最终加速阶段.xlsx: mm
++      Preonzo_最终加速阶段.xlsx: mm
++      Road Slope 1#_最终加速阶段.xlsx: mm
++      Road Slope 10#_最终加速阶段.xlsx: mm
++      Road Slope 3#_最终加速阶段.xlsx: mm
++      Road Slope 4#_最终加速阶段.xlsx: mm
++      Road Slope 5#_最终加速阶段.xlsx: mm
++      Road Slope 6#_最终加速阶段.xlsx: mm
++      Road Slope 7#_最终加速阶段.xlsx: mm
++      Road Slope 9#_最终加速阶段.xlsx: mm
++      Roesgrenda_最终加速阶段.xlsx: mm
++      Selborne_最终加速阶段.xlsx: mm
++      SICOMINES铜钴矿露天边坡_最终加速阶段.xlsx: mm
++      Stromboli_最终加速阶段.xlsx: mm
++      Séchilienne_最终加速阶段.xlsx: mm
++      Takabayama_最终加速阶段.xlsx: mm
++      Thabazimbi_最终加速阶段.xlsx: mm
++      Tom Price Mine 1#_最终加速阶段.xlsx: mm
++      Tom Price Mine 2#_最终加速阶段.xlsx: mm
++      Tuckabianna West_最终加速阶段.xlsx: mm
++      Tuvéras_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.1_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.2_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.3_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.4_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.5_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.6a_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.6b_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.7_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.8_最终加速阶段.xlsx: mm
++      Vajont_最终加速阶段.xlsx: mm
++      Weissmies_最终加速阶段.xlsx: mm
++      Welland_最终加速阶段.xlsx: mm
++      West Angeles Mine_最终加速阶段.xlsx: mm
++      Zhelezny露天矿1#滑坡_最终加速阶段.xlsx: mm
++      Zhelezny露天矿2#滑坡_最终加速阶段.xlsx: mm
+ priors:
+-  schema_version: ms_anchor_conditional_v1
++  schema_version: ms_anchor_conditional_v22
+   model_probabilities:
+     LOG: 0.2
+     MLOG: 0.2
+@@ -123,28 +122,29 @@
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 10.0
++        - 50.0
+     MLOG:
+       a:
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 10.0
++        - 50.0
+       b:
+         type: conditional_amplitude_loguniform
+         bounds:
+         - -1.0
+-        - 1.0
++        - 10.0
+         amplitude_bounds_m:
+         - 1.0e-05
+-        - 10.0
++        - 200.0
+         constraint: positive_a_plus_b_tf
+     PLS:
+-      B:
++      K:
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 1000.0
++        - 50.0
++        parameterization: K=-m*B*tf^m
+       m:
+         type: uniform
+         bounds:
+@@ -154,19 +154,19 @@
+       a:
+         type: loguniform
+         bounds:
+-        - 0.001
+-        - 1000.0
++        - 1.0e-07
++        - 100.0
+       b:
+         type: loguniform
+         bounds:
+         - 0.1
+-        - 100000.0
++        - 1000.0
+     MVIF:
+       A:
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 10.0
++        - 50.0
+       B:
+         type: uniform
+         bounds:
+@@ -194,5 +194,5 @@
+   blas_cores: 1
+   progressbar: false
+   max_target_runtime_seconds: null
+-inference_scheme: anchor_conditional_pymc_mh_smc_ms_v2_1
++inference_scheme: anchor_conditional_pymc_mh_smc_ms_v2_2
+ mode: PRODUCTION
+--- a/config/production_uniform.yaml
++++ /dev/null
+@@ -1,198 +0,0 @@
+-paths:
+-  input_root: ./examples
+-  input_files: []
+-  xlsx_pattern: Dosan_最终加速阶段.xlsx
+-  recursive_search: true
+-  sheet_names: null
+-  output_root: ./results/P3_uniform
+-  case_name_mode: auto
+-  temporary_root: ./temp
+-input:
+-  units:
+-    source_displacement_unit: mm
+-    source_displacement_units_by_workbook: {}
+-    # User-confirmed units for the supplied workbooks: S in mm, Time in d.
+-    confirmed_displacement_units_by_workbook:
+-      'Abbotsford_最终加速阶段.xlsx': mm
+-      'Agoyama_最终加速阶段.xlsx': mm
+-      'Allori_最终加速阶段.xlsx': mm
+-      'Angouran_最终加速阶段.xlsx': mm
+-      'Arvigo_最终加速阶段.xlsx': mm
+-      'Asamushi_最终加速阶段.xlsx': mm
+-      'Bingham Canyon_最终加速阶段.xlsx': mm
+-      'Bomba_最终加速阶段.xlsx': mm
+-      'Brienz_最终加速阶段.xlsx': mm
+-      'Cadia露天矿边坡_最终加速阶段.xlsx': mm
+-      'Cavallerizzo_最终加速阶段.xlsx': mm
+-      'Chambon_最终加速阶段.xlsx': mm
+-      'Chuquicamata露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Cleveland Corral_最终加速阶段.xlsx': mm
+-      'Cleveland Corralh_最终加速阶段.xlsx': mm
+-      'Delabole采石场边坡_最终加速阶段.xlsx': mm
+-      'Dosan_最终加速阶段.xlsx': mm
+-      'Eskihisar露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'Gallivaggio_最终加速阶段.xlsx': mm
+-      'Gjerdrum 1#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 2#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 3#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 4#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 5#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 6#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 7#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 8#_最终加速阶段.xlsx': mm
+-      'Gold Quarry露天矿边坡_最终加速阶段.xlsx': mm
+-      'Grabengufer_最终加速阶段.xlsx': mm
+-      'Grandes Jorasses冰岩崩_最终加速阶段.xlsx': mm
+-      'Hogarth_最终加速阶段.xlsx': mm
+-      'Husab露天矿边坡_最终加速阶段.xlsx': mm
+-      'Ingelsberg_最终加速阶段.xlsx': mm
+-      'Jizukiyama_最终加速阶段.xlsx': mm
+-      'Kagemori_最终加速阶段.xlsx': mm
+-      'Kambove铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'KOV露天铜钴矿滑坡_最终加速阶段.xlsx': mm
+-      'La Praz_最终加速阶段.xlsx': mm
+-      'La_Saxe_最终加速阶段.xlsx': mm
+-      'Landau露天煤矿滑坡_最终加速阶段.xlsx': mm
+-      'Letlhakane_最终加速阶段.xlsx': mm
+-      'Liberty露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Madenköy露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Majdanpek_最终加速阶段.xlsx': mm
+-      'Mount Owen露天煤矿排土场边坡_最终加速阶段.xlsx': mm
+-      'Mt. Beni_最终加速阶段.xlsx': mm
+-      'Nevis Bluff_最终加速阶段.xlsx': mm
+-      'New Vaal露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'NewTredegar_最终加速阶段.xlsx': mm
+-      'Ohto_最终加速阶段.xlsx': mm
+-      'Otomura_最终加速阶段.xlsx': mm
+-      'Preonzo_最终加速阶段.xlsx': mm
+-      'Road Slope 1#_最终加速阶段.xlsx': mm
+-      'Road Slope 10#_最终加速阶段.xlsx': mm
+-      'Road Slope 3#_最终加速阶段.xlsx': mm
+-      'Road Slope 4#_最终加速阶段.xlsx': mm
+-      'Road Slope 5#_最终加速阶段.xlsx': mm
+-      'Road Slope 6#_最终加速阶段.xlsx': mm
+-      'Road Slope 7#_最终加速阶段.xlsx': mm
+-      'Road Slope 9#_最终加速阶段.xlsx': mm
+-      'Roesgrenda_最终加速阶段.xlsx': mm
+-      'Selborne_最终加速阶段.xlsx': mm
+-      'SICOMINES铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'Stromboli_最终加速阶段.xlsx': mm
+-      'Séchilienne_最终加速阶段.xlsx': mm
+-      'Takabayama_最终加速阶段.xlsx': mm
+-      'Thabazimbi_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 1#_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 2#_最终加速阶段.xlsx': mm
+-      'Tuckabianna West_最终加速阶段.xlsx': mm
+-      'Tuvéras_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.1_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.2_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.3_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.4_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.5_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6a_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6b_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.7_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.8_最终加速阶段.xlsx': mm
+-      'Vajont_最终加速阶段.xlsx': mm
+-      'Weissmies_最终加速阶段.xlsx': mm
+-      'Welland_最终加速阶段.xlsx': mm
+-      'West Angeles Mine_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿1#滑坡_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿2#滑坡_最终加速阶段.xlsx': mm
+-priors:
+-  schema_version: ms_anchor_conditional_v1
+-  model_probabilities:
+-    LOG: 0.2
+-    MLOG: 0.2
+-    PLS: 0.2
+-    HAY: 0.2
+-    MVIF: 0.2
+-  tof:
+-    type: rolling_uniform
+-    lower: current_prefix_t_max
+-    forward_span_d: 500.0
+-    strict_lower: true
+-  sigma:
+-    type: uniform
+-    bounds_m:
+-    - 1.0e-05
+-    - 1.0
+-  models:
+-    LOG:
+-      B:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 10.0
+-    MLOG:
+-      a:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 10.0
+-      b:
+-        type: conditional_amplitude_uniform
+-        bounds:
+-        - -1.0
+-        - 1.0
+-        amplitude_bounds_m:
+-        - 1.0e-05
+-        - 10.0
+-        constraint: positive_a_plus_b_tf
+-    PLS:
+-      B:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 1000.0
+-      m:
+-        type: uniform
+-        bounds:
+-        - -5.0
+-        - -1.0e-05
+-    HAY:
+-      a:
+-        type: uniform
+-        bounds:
+-        - 0.001
+-        - 1000.0
+-      b:
+-        type: uniform
+-        bounds:
+-        - 0.1
+-        - 100000.0
+-    MVIF:
+-      A:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 10.0
+-      B:
+-        type: uniform
+-        bounds:
+-        - -1.0
+-        - 1.0
+-        strict_upper: true
+-performance:
+-  smc_max_parallel_targets: 3
+-  monitor_interval_seconds: 3
+-  limit_blas_threads: 1
+-  enable_cpu_monitor: true
+-  sheet_timeout_seconds: 21600
+-storage:
+-  save_figures: true
+-  figure_dpi: 170
+-  save_per_model_duplicate_tables: false
+-smc_sampling:
+-  method: pymc_native_mh_smc_anchor_conditional_ms_v2
+-  draws: 25000
+-  chains: 4
+-  cores: 4
+-  threshold: 0.8
+-  correlation_threshold: 0.01
+-  seed_base: 930000
+-  blas_cores: 1
+-  progressbar: false
+-  max_target_runtime_seconds: null
+-inference_scheme: anchor_conditional_pymc_mh_smc_ms_v2_1
+-mode: PRODUCTION
+--- a/config/smoke.yaml
++++ b/config/smoke.yaml
+@@ -4,103 +4,102 @@
+   xlsx_pattern: Dosan_最终加速阶段.xlsx
+   recursive_search: true
+   sheet_names: null
+-  output_root: ./results_smoke/P0_loguniform
++  output_root: ./results_smoke/P0_calibrated
+   case_name_mode: auto
+   temporary_root: ./temp
+ input:
+   units:
+     source_displacement_unit: mm
+     source_displacement_units_by_workbook: {}
+-    # User-confirmed units for the supplied workbooks: S in mm, Time in d.
+     confirmed_displacement_units_by_workbook:
+-      'Abbotsford_最终加速阶段.xlsx': mm
+-      'Agoyama_最终加速阶段.xlsx': mm
+-      'Allori_最终加速阶段.xlsx': mm
+-      'Angouran_最终加速阶段.xlsx': mm
+-      'Arvigo_最终加速阶段.xlsx': mm
+-      'Asamushi_最终加速阶段.xlsx': mm
+-      'Bingham Canyon_最终加速阶段.xlsx': mm
+-      'Bomba_最终加速阶段.xlsx': mm
+-      'Brienz_最终加速阶段.xlsx': mm
+-      'Cadia露天矿边坡_最终加速阶段.xlsx': mm
+-      'Cavallerizzo_最终加速阶段.xlsx': mm
+-      'Chambon_最终加速阶段.xlsx': mm
+-      'Chuquicamata露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Cleveland Corral_最终加速阶段.xlsx': mm
+-      'Cleveland Corralh_最终加速阶段.xlsx': mm
+-      'Delabole采石场边坡_最终加速阶段.xlsx': mm
+-      'Dosan_最终加速阶段.xlsx': mm
+-      'Eskihisar露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'Gallivaggio_最终加速阶段.xlsx': mm
+-      'Gjerdrum 1#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 2#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 3#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 4#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 5#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 6#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 7#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 8#_最终加速阶段.xlsx': mm
+-      'Gold Quarry露天矿边坡_最终加速阶段.xlsx': mm
+-      'Grabengufer_最终加速阶段.xlsx': mm
+-      'Grandes Jorasses冰岩崩_最终加速阶段.xlsx': mm
+-      'Hogarth_最终加速阶段.xlsx': mm
+-      'Husab露天矿边坡_最终加速阶段.xlsx': mm
+-      'Ingelsberg_最终加速阶段.xlsx': mm
+-      'Jizukiyama_最终加速阶段.xlsx': mm
+-      'Kagemori_最终加速阶段.xlsx': mm
+-      'Kambove铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'KOV露天铜钴矿滑坡_最终加速阶段.xlsx': mm
+-      'La Praz_最终加速阶段.xlsx': mm
+-      'La_Saxe_最终加速阶段.xlsx': mm
+-      'Landau露天煤矿滑坡_最终加速阶段.xlsx': mm
+-      'Letlhakane_最终加速阶段.xlsx': mm
+-      'Liberty露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Madenköy露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Majdanpek_最终加速阶段.xlsx': mm
+-      'Mount Owen露天煤矿排土场边坡_最终加速阶段.xlsx': mm
+-      'Mt. Beni_最终加速阶段.xlsx': mm
+-      'Nevis Bluff_最终加速阶段.xlsx': mm
+-      'New Vaal露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'NewTredegar_最终加速阶段.xlsx': mm
+-      'Ohto_最终加速阶段.xlsx': mm
+-      'Otomura_最终加速阶段.xlsx': mm
+-      'Preonzo_最终加速阶段.xlsx': mm
+-      'Road Slope 1#_最终加速阶段.xlsx': mm
+-      'Road Slope 10#_最终加速阶段.xlsx': mm
+-      'Road Slope 3#_最终加速阶段.xlsx': mm
+-      'Road Slope 4#_最终加速阶段.xlsx': mm
+-      'Road Slope 5#_最终加速阶段.xlsx': mm
+-      'Road Slope 6#_最终加速阶段.xlsx': mm
+-      'Road Slope 7#_最终加速阶段.xlsx': mm
+-      'Road Slope 9#_最终加速阶段.xlsx': mm
+-      'Roesgrenda_最终加速阶段.xlsx': mm
+-      'Selborne_最终加速阶段.xlsx': mm
+-      'SICOMINES铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'Stromboli_最终加速阶段.xlsx': mm
+-      'Séchilienne_最终加速阶段.xlsx': mm
+-      'Takabayama_最终加速阶段.xlsx': mm
+-      'Thabazimbi_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 1#_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 2#_最终加速阶段.xlsx': mm
+-      'Tuckabianna West_最终加速阶段.xlsx': mm
+-      'Tuvéras_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.1_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.2_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.3_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.4_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.5_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6a_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6b_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.7_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.8_最终加速阶段.xlsx': mm
+-      'Vajont_最终加速阶段.xlsx': mm
+-      'Weissmies_最终加速阶段.xlsx': mm
+-      'Welland_最终加速阶段.xlsx': mm
+-      'West Angeles Mine_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿1#滑坡_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿2#滑坡_最终加速阶段.xlsx': mm
++      Abbotsford_最终加速阶段.xlsx: mm
++      Agoyama_最终加速阶段.xlsx: mm
++      Allori_最终加速阶段.xlsx: mm
++      Angouran_最终加速阶段.xlsx: mm
++      Arvigo_最终加速阶段.xlsx: mm
++      Asamushi_最终加速阶段.xlsx: mm
++      Bingham Canyon_最终加速阶段.xlsx: mm
++      Bomba_最终加速阶段.xlsx: mm
++      Brienz_最终加速阶段.xlsx: mm
++      Cadia露天矿边坡_最终加速阶段.xlsx: mm
++      Cavallerizzo_最终加速阶段.xlsx: mm
++      Chambon_最终加速阶段.xlsx: mm
++      Chuquicamata露天铜矿边坡_最终加速阶段.xlsx: mm
++      Cleveland Corral_最终加速阶段.xlsx: mm
++      Cleveland Corralh_最终加速阶段.xlsx: mm
++      Delabole采石场边坡_最终加速阶段.xlsx: mm
++      Dosan_最终加速阶段.xlsx: mm
++      Eskihisar露天煤矿边坡_最终加速阶段.xlsx: mm
++      Gallivaggio_最终加速阶段.xlsx: mm
++      Gjerdrum 1#_最终加速阶段.xlsx: mm
++      Gjerdrum 2#_最终加速阶段.xlsx: mm
++      Gjerdrum 3#_最终加速阶段.xlsx: mm
++      Gjerdrum 4#_最终加速阶段.xlsx: mm
++      Gjerdrum 5#_最终加速阶段.xlsx: mm
++      Gjerdrum 6#_最终加速阶段.xlsx: mm
++      Gjerdrum 7#_最终加速阶段.xlsx: mm
++      Gjerdrum 8#_最终加速阶段.xlsx: mm
++      Gold Quarry露天矿边坡_最终加速阶段.xlsx: mm
++      Grabengufer_最终加速阶段.xlsx: mm
++      Grandes Jorasses冰岩崩_最终加速阶段.xlsx: mm
++      Hogarth_最终加速阶段.xlsx: mm
++      Husab露天矿边坡_最终加速阶段.xlsx: mm
++      Ingelsberg_最终加速阶段.xlsx: mm
++      Jizukiyama_最终加速阶段.xlsx: mm
++      Kagemori_最终加速阶段.xlsx: mm
++      Kambove铜钴矿露天边坡_最终加速阶段.xlsx: mm
++      KOV露天铜钴矿滑坡_最终加速阶段.xlsx: mm
++      La Praz_最终加速阶段.xlsx: mm
++      La_Saxe_最终加速阶段.xlsx: mm
++      Landau露天煤矿滑坡_最终加速阶段.xlsx: mm
++      Letlhakane_最终加速阶段.xlsx: mm
++      Liberty露天铜矿边坡_最终加速阶段.xlsx: mm
++      Madenköy露天铜矿边坡_最终加速阶段.xlsx: mm
++      Majdanpek_最终加速阶段.xlsx: mm
++      Mount Owen露天煤矿排土场边坡_最终加速阶段.xlsx: mm
++      Mt. Beni_最终加速阶段.xlsx: mm
++      Nevis Bluff_最终加速阶段.xlsx: mm
++      New Vaal露天煤矿边坡_最终加速阶段.xlsx: mm
++      NewTredegar_最终加速阶段.xlsx: mm
++      Ohto_最终加速阶段.xlsx: mm
++      Otomura_最终加速阶段.xlsx: mm
++      Preonzo_最终加速阶段.xlsx: mm
++      Road Slope 1#_最终加速阶段.xlsx: mm
++      Road Slope 10#_最终加速阶段.xlsx: mm
++      Road Slope 3#_最终加速阶段.xlsx: mm
++      Road Slope 4#_最终加速阶段.xlsx: mm
++      Road Slope 5#_最终加速阶段.xlsx: mm
++      Road Slope 6#_最终加速阶段.xlsx: mm
++      Road Slope 7#_最终加速阶段.xlsx: mm
++      Road Slope 9#_最终加速阶段.xlsx: mm
++      Roesgrenda_最终加速阶段.xlsx: mm
++      Selborne_最终加速阶段.xlsx: mm
++      SICOMINES铜钴矿露天边坡_最终加速阶段.xlsx: mm
++      Stromboli_最终加速阶段.xlsx: mm
++      Séchilienne_最终加速阶段.xlsx: mm
++      Takabayama_最终加速阶段.xlsx: mm
++      Thabazimbi_最终加速阶段.xlsx: mm
++      Tom Price Mine 1#_最终加速阶段.xlsx: mm
++      Tom Price Mine 2#_最终加速阶段.xlsx: mm
++      Tuckabianna West_最终加速阶段.xlsx: mm
++      Tuvéras_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.1_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.2_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.3_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.4_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.5_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.6a_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.6b_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.7_最终加速阶段.xlsx: mm
++      Undisclosed Case NO.8_最终加速阶段.xlsx: mm
++      Vajont_最终加速阶段.xlsx: mm
++      Weissmies_最终加速阶段.xlsx: mm
++      Welland_最终加速阶段.xlsx: mm
++      West Angeles Mine_最终加速阶段.xlsx: mm
++      Zhelezny露天矿1#滑坡_最终加速阶段.xlsx: mm
++      Zhelezny露天矿2#滑坡_最终加速阶段.xlsx: mm
+ priors:
+-  schema_version: ms_anchor_conditional_v1
++  schema_version: ms_anchor_conditional_v22
+   model_probabilities:
+     LOG: 0.2
+     MLOG: 0.2
+@@ -123,28 +122,29 @@
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 10.0
++        - 50.0
+     MLOG:
+       a:
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 10.0
++        - 50.0
+       b:
+         type: conditional_amplitude_loguniform
+         bounds:
+         - -1.0
+-        - 1.0
++        - 10.0
+         amplitude_bounds_m:
+         - 1.0e-05
+-        - 10.0
++        - 200.0
+         constraint: positive_a_plus_b_tf
+     PLS:
+-      B:
++      K:
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 1000.0
++        - 50.0
++        parameterization: K=-m*B*tf^m
+       m:
+         type: uniform
+         bounds:
+@@ -154,19 +154,19 @@
+       a:
+         type: loguniform
+         bounds:
+-        - 0.001
+-        - 1000.0
++        - 1.0e-07
++        - 100.0
+       b:
+         type: loguniform
+         bounds:
+         - 0.1
+-        - 100000.0
++        - 1000.0
+     MVIF:
+       A:
+         type: loguniform
+         bounds:
+         - 1.0e-05
+-        - 10.0
++        - 50.0
+       B:
+         type: uniform
+         bounds:
+@@ -194,5 +194,5 @@
+   blas_cores: 1
+   progressbar: false
+   max_target_runtime_seconds: null
+-inference_scheme: anchor_conditional_pymc_mh_smc_ms_v2_1
++inference_scheme: anchor_conditional_pymc_mh_smc_ms_v2_2
+ mode: SMOKE
+--- a/config/smoke_uniform.yaml
++++ /dev/null
+@@ -1,198 +0,0 @@
+-paths:
+-  input_root: ./examples
+-  input_files: []
+-  xlsx_pattern: Dosan_最终加速阶段.xlsx
+-  recursive_search: true
+-  sheet_names: null
+-  output_root: ./results_smoke/P3_uniform
+-  case_name_mode: auto
+-  temporary_root: ./temp
+-input:
+-  units:
+-    source_displacement_unit: mm
+-    source_displacement_units_by_workbook: {}
+-    # User-confirmed units for the supplied workbooks: S in mm, Time in d.
+-    confirmed_displacement_units_by_workbook:
+-      'Abbotsford_最终加速阶段.xlsx': mm
+-      'Agoyama_最终加速阶段.xlsx': mm
+-      'Allori_最终加速阶段.xlsx': mm
+-      'Angouran_最终加速阶段.xlsx': mm
+-      'Arvigo_最终加速阶段.xlsx': mm
+-      'Asamushi_最终加速阶段.xlsx': mm
+-      'Bingham Canyon_最终加速阶段.xlsx': mm
+-      'Bomba_最终加速阶段.xlsx': mm
+-      'Brienz_最终加速阶段.xlsx': mm
+-      'Cadia露天矿边坡_最终加速阶段.xlsx': mm
+-      'Cavallerizzo_最终加速阶段.xlsx': mm
+-      'Chambon_最终加速阶段.xlsx': mm
+-      'Chuquicamata露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Cleveland Corral_最终加速阶段.xlsx': mm
+-      'Cleveland Corralh_最终加速阶段.xlsx': mm
+-      'Delabole采石场边坡_最终加速阶段.xlsx': mm
+-      'Dosan_最终加速阶段.xlsx': mm
+-      'Eskihisar露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'Gallivaggio_最终加速阶段.xlsx': mm
+-      'Gjerdrum 1#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 2#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 3#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 4#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 5#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 6#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 7#_最终加速阶段.xlsx': mm
+-      'Gjerdrum 8#_最终加速阶段.xlsx': mm
+-      'Gold Quarry露天矿边坡_最终加速阶段.xlsx': mm
+-      'Grabengufer_最终加速阶段.xlsx': mm
+-      'Grandes Jorasses冰岩崩_最终加速阶段.xlsx': mm
+-      'Hogarth_最终加速阶段.xlsx': mm
+-      'Husab露天矿边坡_最终加速阶段.xlsx': mm
+-      'Ingelsberg_最终加速阶段.xlsx': mm
+-      'Jizukiyama_最终加速阶段.xlsx': mm
+-      'Kagemori_最终加速阶段.xlsx': mm
+-      'Kambove铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'KOV露天铜钴矿滑坡_最终加速阶段.xlsx': mm
+-      'La Praz_最终加速阶段.xlsx': mm
+-      'La_Saxe_最终加速阶段.xlsx': mm
+-      'Landau露天煤矿滑坡_最终加速阶段.xlsx': mm
+-      'Letlhakane_最终加速阶段.xlsx': mm
+-      'Liberty露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Madenköy露天铜矿边坡_最终加速阶段.xlsx': mm
+-      'Majdanpek_最终加速阶段.xlsx': mm
+-      'Mount Owen露天煤矿排土场边坡_最终加速阶段.xlsx': mm
+-      'Mt. Beni_最终加速阶段.xlsx': mm
+-      'Nevis Bluff_最终加速阶段.xlsx': mm
+-      'New Vaal露天煤矿边坡_最终加速阶段.xlsx': mm
+-      'NewTredegar_最终加速阶段.xlsx': mm
+-      'Ohto_最终加速阶段.xlsx': mm
+-      'Otomura_最终加速阶段.xlsx': mm
+-      'Preonzo_最终加速阶段.xlsx': mm
+-      'Road Slope 1#_最终加速阶段.xlsx': mm
+-      'Road Slope 10#_最终加速阶段.xlsx': mm
+-      'Road Slope 3#_最终加速阶段.xlsx': mm
+-      'Road Slope 4#_最终加速阶段.xlsx': mm
+-      'Road Slope 5#_最终加速阶段.xlsx': mm
+-      'Road Slope 6#_最终加速阶段.xlsx': mm
+-      'Road Slope 7#_最终加速阶段.xlsx': mm
+-      'Road Slope 9#_最终加速阶段.xlsx': mm
+-      'Roesgrenda_最终加速阶段.xlsx': mm
+-      'Selborne_最终加速阶段.xlsx': mm
+-      'SICOMINES铜钴矿露天边坡_最终加速阶段.xlsx': mm
+-      'Stromboli_最终加速阶段.xlsx': mm
+-      'Séchilienne_最终加速阶段.xlsx': mm
+-      'Takabayama_最终加速阶段.xlsx': mm
+-      'Thabazimbi_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 1#_最终加速阶段.xlsx': mm
+-      'Tom Price Mine 2#_最终加速阶段.xlsx': mm
+-      'Tuckabianna West_最终加速阶段.xlsx': mm
+-      'Tuvéras_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.1_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.2_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.3_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.4_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.5_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6a_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.6b_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.7_最终加速阶段.xlsx': mm
+-      'Undisclosed Case NO.8_最终加速阶段.xlsx': mm
+-      'Vajont_最终加速阶段.xlsx': mm
+-      'Weissmies_最终加速阶段.xlsx': mm
+-      'Welland_最终加速阶段.xlsx': mm
+-      'West Angeles Mine_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿1#滑坡_最终加速阶段.xlsx': mm
+-      'Zhelezny露天矿2#滑坡_最终加速阶段.xlsx': mm
+-priors:
+-  schema_version: ms_anchor_conditional_v1
+-  model_probabilities:
+-    LOG: 0.2
+-    MLOG: 0.2
+-    PLS: 0.2
+-    HAY: 0.2
+-    MVIF: 0.2
+-  tof:
+-    type: rolling_uniform
+-    lower: current_prefix_t_max
+-    forward_span_d: 500.0
+-    strict_lower: true
+-  sigma:
+-    type: uniform
+-    bounds_m:
+-    - 1.0e-05
+-    - 1.0
+-  models:
+-    LOG:
+-      B:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 10.0
+-    MLOG:
+-      a:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 10.0
+-      b:
+-        type: conditional_amplitude_uniform
+-        bounds:
+-        - -1.0
+-        - 1.0
+-        amplitude_bounds_m:
+-        - 1.0e-05
+-        - 10.0
+-        constraint: positive_a_plus_b_tf
+-    PLS:
+-      B:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 1000.0
+-      m:
+-        type: uniform
+-        bounds:
+-        - -5.0
+-        - -1.0e-05
+-    HAY:
+-      a:
+-        type: uniform
+-        bounds:
+-        - 0.001
+-        - 1000.0
+-      b:
+-        type: uniform
+-        bounds:
+-        - 0.1
+-        - 100000.0
+-    MVIF:
+-      A:
+-        type: uniform
+-        bounds:
+-        - 1.0e-05
+-        - 10.0
+-      B:
+-        type: uniform
+-        bounds:
+-        - -1.0
+-        - 1.0
+-        strict_upper: true
+-performance:
+-  smc_max_parallel_targets: 1
+-  monitor_interval_seconds: 3
+-  limit_blas_threads: 1
+-  enable_cpu_monitor: true
+-  sheet_timeout_seconds: 21600
+-storage:
+-  save_figures: true
+-  figure_dpi: 170
+-  save_per_model_duplicate_tables: false
+-smc_sampling:
+-  method: pymc_native_mh_smc_anchor_conditional_ms_v2
+-  draws: 512
+-  chains: 2
+-  cores: 1
+-  threshold: 0.8
+-  correlation_threshold: 0.01
+-  seed_base: 930000
+-  blas_cores: 1
+-  progressbar: false
+-  max_target_runtime_seconds: null
+-inference_scheme: anchor_conditional_pymc_mh_smc_ms_v2_1
+-mode: SMOKE
+--- a/run_batch_xlsx.py
++++ b/run_batch_xlsx.py
+@@ -57,7 +57,7 @@
+ WORKER_SCRIPT = Path(__file__).resolve()
+ SUMMARY_PROPERTY = "MS_evidence_schema"
+ SUMMARY_PRIORS_PROPERTY = "MS_prior_sha256"
+-SUMMARY_SCHEMA = "ms_anchor_mh_smc_v2_1"
++SUMMARY_SCHEMA = "ms_anchor_mh_smc_v2_2"
+ 
+ 
+ def require_current_summary(workbook, sheet, *, stamp=False, prior_sha256=None):
+--- a/src/case_data.py
++++ b/src/case_data.py
+@@ -183,7 +183,7 @@
+                     lo, hi = time_bounds(data, settings["priors"])
+                     audit = dict(dataset=name, case=name, case_name=name, workbook=str(path), worksheet=title,
+                                  sha256=checksum, n=data.n, likelihood_n=data.n-1, t_last=data.t_last, t_min=0., T0=data.T0,
+-                                 S0_input=data.S0_input, input_unit=unit, unit_scale_to_m=UNITS[unit],
++                                 S0_input=data.S0_input, movement_direction=data.movement_direction, input_unit=unit, unit_scale_to_m=UNITS[unit],
+                                  unit_status="CONFIRMED" if confirmed or declared else "UNVERIFIED",
+                                  unit_source="worksheet_header" if declared else (
+                                      "confirmed_workbook_config" if confirmed else "configured_assumption"),
+@@ -196,6 +196,7 @@
+                     audit["date_origin_iso"] = date_origin.isoformat() if date_origin else None
+                     rows = [dict(Excel_row=row, Time_original=t, S_original=s, source_displacement_unit=unit,
+                                  time_relative_d=float(tr), displacement_relative_m=float(sr),
++                                 movement_direction=data.movement_direction,
+                                  Date=day.isoformat() if isinstance(day, (date, datetime, time)) else day)
+                             for (row,t,s,day),tr,sr in zip(records,data.t,data.y)]
+                     cases.append((name, data, audit, rows))
+--- a/src/evidence.py
++++ b/src/evidence.py
+@@ -4,6 +4,7 @@
+ from numbers import Real
+ 
+ import numpy as np
++from src.models import pls_b
+ from scipy.special import logsumexp
+ 
+ from .configuration import production_budget
+@@ -12,7 +13,7 @@
+ from .pymc_backend.smc import TARGETS, target_schema_matches, targets
+ from .pymc_backend.smc_settings import INFERENCE_SCHEME, METHOD, PACKAGE, VALID, VERSION
+ 
+-EVIDENCE_SCHEMA_VERSION = "ms_anchor_mh_smc_v2_1"
++EVIDENCE_SCHEMA_VERSION = "ms_anchor_mh_smc_v2_2"
+ FORMAL_CASE_STATUS = "ALL_MODELS_PASSED"
+ PROVISIONAL = "CONDITIONAL_EVIDENCE_PROVISIONAL"
+ CSV_NAME = "model_evidence_and_probabilities.csv"
+@@ -102,6 +103,10 @@
+                 and weights.shape==(shape[0],) and np.all(weights==1./shape[0])
+                 and np.array_equal(posterior["replicate_id"],np.repeat(np.arange(1,len(counts)+1),counts)))
+         fields = {"names", "samples", "unit_samples", "weights", "replicate_id"}
++        if model == "PLS":
++            fields.add("derived_B")
++            valid = valid and "derived_B" in posterior and np.array_equal(
++                posterior["derived_B"], pls_b(*sample[:,:3].T))
+         valid = valid and set(posterior.files) == fields
+         if not valid or particles_path is None:
+             return valid
+--- a/src/models.py
++++ b/src/models.py
+@@ -4,7 +4,7 @@
+ PARAMETER_NAMES = {
+     "LOG": ("B", "tf", "sigma"),
+     "MLOG": ("a", "b", "tf", "sigma"),
+-    "PLS": ("B", "m", "tf", "sigma"),
++    "PLS": ("K", "m", "tf", "sigma"),
+     "HAY": ("a", "b", "tf", "sigma"),
+     "MVIF": ("A", "B", "tf", "sigma"),
+ }
+@@ -56,16 +56,25 @@
+                                   z + np.log1p(-np.exp(-z)))
+         tiny = (z == 0) & (t > 0)
+         log_difference = np.where(tiny, np.log(-m) + np.log(t) - np.log(tf), log_difference)
+-        return m * np.log(tf) + log_difference
++        return log_difference - np.log(-m)
+ 
+ 
+ def pls(t, theta, data=None):
+-    B, m, tf, sigma = parameters(theta, 4)
++    K, m, tf, sigma = parameters(theta, 4)
+     with np.errstate(all="ignore"):
+-        out = np.exp(np.log(B) + pls_log_basis(t, m, tf))
+-        physical = ((B > 0) & (m < 0) & (tf > t) & (sigma > 0)
+-                    & np.isfinite(B) & np.isfinite(m) & np.isfinite(tf) & np.isfinite(sigma))
++        out = np.exp(np.log(K) + pls_log_basis(t, m, tf))
++        physical = ((K > 0) & (m < 0) & (tf > t) & (sigma > 0)
++                    & np.isfinite(K) & np.isfinite(m) & np.isfinite(tf) & np.isfinite(sigma))
+         return np.where(physical, out, np.nan)
++
++
++def pls_log_b(K, m, tf):
++    """Log of the original coefficient B induced by K, m and tf."""
++    return np.log(K) - np.log(-m) - m * np.log(tf)
++
++
++def pls_b(K, m, tf):
++    return np.exp(pls_log_b(K, m, tf))
+ 
+ 
+ def _log1mexp(x):
+@@ -80,7 +89,11 @@
+     a, b, tf, _ = parameters(theta, 4)
+     with np.errstate(all="ignore"):
+         tau = tf - t
+-        out = (_log1mexp(a*tf) - _log1mexp(a*tau)) / b
++        log_ratio = -a*tau + _log1mexp(a*t) - _log1mexp(a*tau)
++        tiny = (a*t == 0) & (t > 0)
++        log_ratio = np.where(tiny, -a*tau + np.log(a) + np.log(t) - _log1mexp(a*tau), log_ratio)
++        log_g = np.where(log_ratio < -35., log_ratio, np.log(np.logaddexp(0.,log_ratio)))
++        out = np.exp(log_g - np.log(b))
+         return np.where(t == 0, 0., out)
+ 
+ 
+--- a/src/priors.py
++++ b/src/priors.py
+@@ -7,7 +7,7 @@
+ 
+ MODEL_PRIOR = dict.fromkeys(MODELS, .2)
+ DEFAULT_TF_OFFSET = 500.
+-PRIOR_SCHEMA = "ms_anchor_conditional_v1"
++PRIOR_SCHEMA = "ms_anchor_conditional_v22"
+ MLOG_B_PRIOR = "conditional_amplitude_loguniform"
+ MLOG_UNIFORM_PRIOR = "conditional_amplitude_uniform"
+ MLOG_CONDITIONAL_PRIORS = (MLOG_B_PRIOR, MLOG_UNIFORM_PRIOR)
+@@ -26,41 +26,30 @@
+ 
+ def default_priors():
+     ranges = {
+-        "LOG": ((1e-5, 10.),),
+-        "MLOG": ((1e-5, 10.), (-1., 1.)),
+-        "PLS": ((1e-5, 1e3), (-5., -1e-5)),
+-        "HAY": ((1e-3, 1000.), (.1, 1e5)),
+-        "MVIF": ((1e-5, 10.), (-1., 1.)),
++        "LOG": ((1e-5, 50.),),
++        "MLOG": ((1e-5, 50.), (-1., 10.)),
++        "PLS": ((1e-5, 50.), (-5., -1e-5)),
++        "HAY": ((1e-7, 100.), (.1, 1000.)),
++        "MVIF": ((1e-5, 50.), (-1., 1.)),
+     }
+     models = {
+         m: {name: {"type": kind, "bounds": list(bounds)}
+             for name, kind, bounds in zip(names(m)[:-2], DISTRIBUTIONS[m], ranges[m], strict=True)}
+         for m in MODELS
+     }
+-    models["MLOG"]["b"]["amplitude_bounds_m"] = list(ranges["MLOG"][0])
++    models["MLOG"]["b"]["amplitude_bounds_m"] = [1e-5, 200.]
+     models["MLOG"]["b"]["constraint"] = "positive_a_plus_b_tf"
+     models["MVIF"]["B"]["strict_upper"] = True
++    models["PLS"]["K"]["parameterization"] = "K=-m*B*tf^m"
+     return dict(schema_version=PRIOR_SCHEMA, model_probabilities=dict(MODEL_PRIOR),
+                 tof=dict(type="rolling_uniform", lower="current_prefix_t_max",
+                          forward_span_d=DEFAULT_TF_OFFSET, strict_lower=True),
+                 sigma=dict(type="loguniform", bounds_m=[1e-5, 1.]), models=models)
+ 
+ 
+-def uniform_priors():
+-    """Return P3 with the P0 support and uniform physical distributions."""
+-    priors = default_priors()
+-    priors["sigma"]["type"] = "uniform"
+-    for items in priors["models"].values():
+-        for item in items.values():
+-            item["type"] = MLOG_UNIFORM_PRIOR if item["type"] == MLOG_B_PRIOR else "uniform"
+-    return priors
+-
+-
+ def prior_scheme(priors):
+-    if priors == default_priors():
+-        return "P0"
+-    _require(priors == uniform_priors(), "prior scheme: expected the exact P0 or P3 template")
+-    return "P3"
++    _require(priors == default_priors(), "prior scheme: expected P0_CALIBRATED_V22")
++    return "P0_CALIBRATED_V22"
+ 
+ 
+ def _require(ok, path):
+@@ -85,7 +74,8 @@
+ 
+ 
+ def validate_priors(p):
+-    template = default_priors() if prior_scheme(p) == "P0" else uniform_priors()
++    prior_scheme(p)
++    template = default_priors()
+     _keys(p, template, "priors")
+     _require(p["schema_version"] == PRIOR_SCHEMA,
+              f"priors.schema_version (expected {PRIOR_SCHEMA}; old priors cannot be resumed)")
+--- a/src/pymc_backend/model_predictions.py
++++ b/src/pymc_backend/model_predictions.py
+@@ -36,9 +36,14 @@
+         difference = pt.switch(z <= LOG2, pt.log(pt.expm1(z)), z+pt.log1p(-pt.exp(-z)))
+         difference = pt.switch(pt.eq(z, 0.) & (t > 0.),
+                                pt.log(-second)+pt.log(t)-pt.log(tf), difference)
+-        return pt.switch(pt.eq(t, 0.), 0., pt.exp(pt.log(first)+second*pt.log(tf)+difference))
++        return pt.switch(pt.eq(t, 0.), 0., pt.exp(pt.log(first)-pt.log(-second)+difference))
+     if model == "HAY":
+-        return pt.switch(pt.eq(t, 0.), 0., (log1mexp(first*tf)-log1mexp(first*tau))/second)
++        at = first*t
++        log_numerator = pt.switch(pt.eq(at, 0.) & (t > 0.),
++                                  pt.log(first)+pt.log(t), log1mexp(at))
++        log_ratio = -first*tau + log_numerator - log1mexp(first*tau)
++        log_g = pt.switch(log_ratio < -35., log_ratio, pt.log(pt.softplus(log_ratio)))
++        return pt.switch(pt.eq(t, 0.), 0., pt.exp(log_g-pt.log(second)))
+     if model == "MVIF":
+         ratio = pt.log1p((1.-second)*t/tau)
+         # Softplus(log(increment)-log(tau)) is the overflow-safe logaddexp identity.
+--- a/src/pymc_backend/smc.py
++++ b/src/pymc_backend/smc.py
+@@ -11,6 +11,7 @@
+ from src.checkpoints import write_npz
+ from src.io_utils import digest, object_hash, read, require, write_json
+ from src.model_evaluation import likelihood_for
++from src.models import pls_b
+ from src.posterior_modes import marginal_modes
+ from src.priors import MODELS, names, tf_bounds, transform_for_case
+ from .smc_settings import COMPLETED, FAILED, INFERENCE_SCHEME, METHOD, VALID, WARNING, configure_tensor_cache
+@@ -198,6 +199,8 @@
+     arrays = dict(names=np.array(names(model)),samples=flat,
+                   unit_samples=unit.reshape(-1,dimension),weights=np.full(len(flat),1/len(flat)),
+                   replicate_id=np.repeat(np.arange(1,chains+1),draws))
++    if model == "PLS":
++        arrays["derived_B"] = pls_b(*flat[:,:3].T)
+     write_npz(output/"weighted_posterior.npz",**arrays)
+     write_npz(output/"smc_posterior_particles.npz",**arrays,physical_particles=physical,
+               physical_names=np.array(names(model)))
+--- a/src/pymc_backend/smc_settings.py
++++ b/src/pymc_backend/smc_settings.py
+@@ -5,7 +5,7 @@
+ from src.io_utils import require
+ 
+ METHOD = "pymc_native_mh_smc_anchor_conditional_ms_v2"
+-INFERENCE_SCHEME = "anchor_conditional_pymc_mh_smc_ms_v2_1"
++INFERENCE_SCHEME = "anchor_conditional_pymc_mh_smc_ms_v2_2"
+ PACKAGE, VERSION = "pymc", "6.4.0"
+ COMPLETED = "SMC_COMPLETED_APPROXIMATE"
+ WARNING = "SMC_WARNING_HIGH_VARIABILITY"
+--- a/src/report.py
++++ b/src/report.py
+@@ -12,6 +12,7 @@
+ from src.diagnostics import check_priors
+ from src.figures import charts, conditional_weight_figure, fits_figure
+ from src.io_utils import require, table, write_json
++from src.models import pls_b
+ from src.posterior import density, quantiles
+ from src.priors import MODELS, names, tf_bounds, transform_for_case
+ from src.pymc_backend.smc_settings import VALID
+@@ -66,7 +67,8 @@
+             support = supports[parameter]
+             estimate = estimates[parameter] = density(samples, weights, *support)
+             descriptive = describe(model, parameter, samples, weights, estimate)
+-            rows.append(dict(descriptive, coordinate="tf_relative_d" if parameter == "tf" else "physical"))
++            rows.append(dict(descriptive, coordinate="tf_relative_d" if parameter == "tf" else "physical",
++                             parameter_role="sampled"))
+             if storage["save_figures"]:
+                 plot_data[parameter] = {"hdi95": descriptive["hdi95"],
+                                         "plot_bounds": quantiles(samples, weights, [.001, .999])}
+@@ -117,6 +119,12 @@
+             if parameter == "tf" or len(estimate.hdi(.95)) > 1:
+                 diagnostics, _ = sensitivity(model, parameter, samples, weights, estimate, PEAK_SETTINGS)
+                 result.peaks.extend(diagnostics)
++        if model == "PLS":
++            original_b = pls_b(*values[:,:3].T)
++            # Bound the density grid by the observed particle domain; B has no fixed prior range.
++            estimate = density(original_b, weights, 0., float(np.nextafter(original_b.max(), np.inf)))
++            rows.append(dict(describe(model, "B", original_b, weights, estimate),
++                             coordinate="physical", parameter_role="derived"))
+         result.parameters.extend(rows)
+         result.display[model] = plot_data
+         if storage["save_per_model_duplicate_tables"]:
+@@ -140,7 +148,7 @@
+     storage = settings["storage"]
+     priors = settings["priors"]
+     tf_low, tf_high = tf_bounds(data, priors)
+-    lines = [f"# {metadata['case_name']} · MS-SMC V2.1", "",
++    lines = [f"# {metadata['case_name']} · MS-SMC V2.2", "",
+              f"- 模式 · {metadata['mode']}",
+              f"- 发布状态 · {status['status']} / {status['sampling_status']}",
+              f"- 正式最优模型 · {status['best_model'] or '未发布'}",
+@@ -250,6 +258,8 @@
+                    {r["model"]:r["diagnostic_conditional_model_selection_weight"] for r in records}
+                    if status["diagnostic_best_model"] else {})
+         conditional_weight_figure(output, weights, status["status"], storage["figure_dpi"])
++    lines.extend(["", "PLS 采样参数为 K，原始 B 为逐粒子派生参数。先验边界警告依据 K。",
++                  "工程完成状态和采样警告见证据表。独立证据准确性见验证报告。"])
+     lines.extend(["", "群体种子、接受率、初始支持质量和证据分布见 smc_replicates.csv 与 smc_diagnostics.json。"])
+     (output / "FINAL_REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+     return status
+--- a/src/time_definition.py
++++ b/src/time_definition.py
+@@ -15,6 +15,7 @@
+     n: int = 0
+     T_last_original: float = 0.
+     original_time: np.ndarray | None = None
++    movement_direction: str = "positive"
+ 
+     @property
+     def t_min(self):
+@@ -40,8 +41,12 @@
+         metres = (s-s[0])*scales[input_unit]
+     if not np.isfinite(relative).all() or np.any(relative[1:] <= relative[:-1]) or not np.isfinite(metres).all():
+         raise ValueError("Relative coordinates cannot represent the Excel observations")
++    direction = "negative_flipped" if metres[-1] < 0 else "zero_net" if metres[-1] == 0 else "positive"
++    if direction == "negative_flipped":
++        metres = -metres
++        metres[0] = 0.
+     return DisplacementSeries(relative, metres, float(relative[-1]), float(t[0]),
+-                              float(s[0]), input_unit, date0, len(t), float(t[-1]), t.copy())
++                              float(s[0]), input_unit, date0, len(t), float(t[-1]), t.copy(), direction)
+ 
+ 
+ 
+--- /dev/null
++++ b/tests/test_calibration.py
+@@ -0,0 +1,125 @@
++import unittest
++from copy import deepcopy
++from math import pi
++from pathlib import Path
++from tempfile import TemporaryDirectory
++from time import perf_counter
++
++import numpy as np
++from scipy.integrate import quad
++from scipy.stats import kstest
++
++from src.pymc_backend.settings import configure_tensor_cache
++configure_tensor_cache()
++import pymc as pm
++import pytensor.tensor as pt
++
++from src.priors import default_priors, prior_scheme, transform_for_case, validate_priors
++from src.evidence import _posterior_valid
++from src.models import PREDICT, pls_b
++from src.time_definition import make_series
++from src.pymc_backend.smc import build_smc_model, extract_smc_log_evidence, stage_statistics, summarize_smc_replicates
++from tests.test_smc import sample
++from tools.noise_integral import loguniform_sigma_log_integral_ss
++from tests.test_math import tensor_function
++from src.pymc_backend.model_predictions import predict
++
++
++class Calibration(unittest.TestCase):
++    def test_hay_representable_extreme_displacement(self):
++        time=pt.dvector("hay_t")
++        theta=pt.dvector("hay_theta")
++        fn=tensor_function([time,theta],predict("HAY",time,theta))
++        t=np.array([0.,2.,2.55,5.])
++        physical=np.array([100.,.1,10.,.1])
++        expected=PREDICT["HAY"](t,physical)
++        result=fn(t,physical)
++        self.assertEqual(expected[0],0.)
++        self.assertEqual(expected[1],0.)
++        self.assertTrue(0.<expected[2]<np.finfo(float).tiny)
++        np.testing.assert_allclose(result,expected,rtol=1e-12,atol=np.nextafter(0.,1.))
++        early=np.array([0.,1e-15,1e-12])
++        theta=np.array([1e-7,.1,.01,.1])
++        observed=fn(early,theta)
++        self.assertEqual(observed[0],0.)
++        self.assertTrue(np.all(observed[1:]>0))
++        np.testing.assert_allclose(observed[1:],-np.log1p(-early[1:]/theta[2])/theta[1],rtol=1e-8)
++
++    def test_direction_and_template_identity(self):
++        d=make_series([10,11,12,13],[10,6,7,0],"mm")
++        np.testing.assert_allclose(d.y,[0,.004,.003,.010])
++        self.assertEqual(d.movement_direction,"negative_flipped")
++        self.assertEqual(make_series([0,1,2,3],[1,2,3,1],"m").movement_direction,"zero_net")
++        good=default_priors()
++        self.assertEqual(prior_scheme(good),"P0_CALIBRATED_V22")
++        old=deepcopy(good)
++        old["models"]["PLS"]={"B":{"type":"loguniform","bounds":[1e-5,1000.]},"m":old["models"]["PLS"]["m"]}
++        p3=deepcopy(good)
++        p3["sigma"]["type"]="uniform"
++        for invalid in (old,p3):
++            with self.assertRaisesRegex(ValueError,"P0_CALIBRATED_V22"): validate_priors(invalid)
++        mlog=transform_for_case("MLOG",make_series([0,.02,.04,.06],[0,1,2,3],"mm"))
++        samples=mlog(np.array([[.9,1.,0.,.5],[.9,0.,0.,.5]]))
++        np.testing.assert_allclose(samples[:,1],[10.,-1.],atol=1e-12)
++        qlo,qhi=mlog.mlog_amplitude_limits(np.array([49.,.03]),np.array([100.,100.]))
++        np.testing.assert_allclose(qlo,1e-5)
++        np.testing.assert_allclose(qhi,200.)
++
++    def test_induced_pls_B_and_evidence(self):
++        start=perf_counter()
++        low,high=1e-5,50.
++        data=make_series([0.,2.,4.,8.],[0.,.1,.2,.3],"m")
++        prior=transform_for_case("PLS",data)
++        points=prior(np.random.default_rng(2887).random((10000,4)))
++        k,m,tf=points[:,:3].T
++        B=pls_b(k,m,tf)
++        lo=pls_b(low,m,tf)
++        hi=pls_b(high,m,tf)
++        self.assertTrue(np.all((B>lo)&(B<hi)))
++        u=(np.log(B)-np.log(lo))/(np.log(hi)-np.log(lo))
++        self.assertGreater(kstest(u,"uniform").pvalue,.001)
++        self.assertAlmostEqual(quad(lambda x:1/(x*np.log(hi[0]/lo[0])),lo[0],hi[0])[0],1.,places=10)
++        graph=build_smc_model("PLS",data,default_priors(),[1,2,3])
++        with graph:
++            graph.potentials.clear()
++            pm.Potential("analytic_k",pt.log1p(graph["K"]/high))
++        tr=sample(graph,[8391,8392,8393,8394],4096)
++        actual=summarize_smc_replicates([extract_smc_log_evidence(stage_statistics(tr,i,4)) for i in range(4)])
++        exact=np.log1p((high-low)/(high*np.log(high/low)))
++        wrong=np.log1p((high+low)/(2*high))
++        self.assertLess(abs(actual["logZ"]-exact),.012)
++        self.assertGreater(abs(actual["logZ"]-wrong),.25)
++        print("PLS-K analytic",exact,"SMC",actual["logZ"],"range",actual["logZ_range"],"seconds",perf_counter()-start)
++
++    def test_normalized_log_noise_integral(self):
++        errors=[]
++        lo,hi=1e-5,1.
++        for n in (3,34,48):
++            for ss in (0.,1e-10,1e-5,.2,10.):
++                def ll(z): return -n*.5*np.log(2*pi)-n*z-.5*ss*np.exp(-2*z)
++                mode=np.clip(.5*np.log(ss/n),np.log(lo),np.log(hi)) if ss else np.log(lo)
++                center=ll(mode)
++                independent=quad(lambda z:np.exp(ll(z)-center)/np.log(hi/lo),np.log(lo),np.log(hi),
++                                 points=[mode],epsabs=1e-12,epsrel=1e-12)[0]
++                exact=center+np.log(independent)
++                actual=loguniform_sigma_log_integral_ss(ss,n,lo,hi)
++                errors.append(abs(exact-actual))
++        self.assertLess(max(errors),1e-9)
++        print("LogUniform sigma max quadrature log error",max(errors))
++
++    def test_pls_formal_archive_accepts_only_verified_derived_B(self):
++        data=make_series([0.,1.,2.,3.],[0.,.01,.02,.03],"m")
++        unit=np.arange(1,21,dtype=float).reshape(5,4)/21
++        points=transform_for_case("PLS",data)(unit)
++        labels=np.array(["K","m","tf","sigma"])
++        arrays=dict(names=labels,samples=points,unit_samples=unit,weights=np.full(5,.2),
++                    replicate_id=np.ones(5,dtype=int),derived_B=pls_b(*points[:,:3].T))
++        reps=[{"draws":5}]
++        with TemporaryDirectory() as name:
++            posterior,variables=(Path(name)/f"{p}.npz" for p in ("posterior","particles"))
++            np.savez(posterior,**arrays)
++            np.savez(variables,**arrays,physical_particles=points[None,...],physical_names=labels)
++            self.assertTrue(_posterior_valid(posterior,"PLS",reps,particles_path=variables))
++            arrays["derived_B"][0]*=1.01
++            np.savez(posterior,**arrays)
++            self.assertFalse(_posterior_valid(posterior,"PLS",reps,particles_path=variables))
+--- a/tests/test_math.py
++++ b/tests/test_math.py
+@@ -19,7 +19,7 @@
+ import pytensor.tensor as pt
+ from src.case_data import test_case
+ from src.model_evaluation import likelihood_for, likelihood_metadata
+-from src.models import MODELS, PREDICT
++from src.models import MODELS, PREDICT, pls_b
+ from src.priors import default_priors, transform_for_case
+ from src.pymc_backend.likelihoods import anchor_loglike
+ from src.pymc_backend.model_predictions import predict
+@@ -69,9 +69,9 @@
+         if model == "MLOG":
+             return float((first+second*tf)*common-second*t)
+         if model == "PLS":
+-            return float(first*((second*tau.ln()).exp()-(second*tf.ln()).exp()))
++            return float(first/(-second)*((second*(tau/tf).ln()).exp()-1))
+         if model == "HAY":
+-            return float(((1-(-first*tf).exp()).ln()-(1-(-first*tau).exp()).ln())/second)
++            return float((1+(-first*tau).exp()*(1-(-first*t).exp())/(1-(-first*tau).exp())).ln()/second)
+         return float(first*((tf-second*t)/tau).ln())
+ 
+ 
+@@ -109,9 +109,6 @@
+             transform=tensor_function([x],cube_to_physical_tensor(prior,x))
+             a=transform(u)
+             ref=prior(u)
+-            if self.original_priors:
+-                old=self.original_priors.CasePrior.build(model,self.data.t_last,None)
+-                assert_array_equal(old(u),ref)
+             assert_allclose(a,ref,rtol=1e-9,atol=1e-12)
+             self.assertTrue(prior.contains(a).all())
+             inv=prior.coordinates(a)
+@@ -120,7 +117,8 @@
+             self.assertTrue(np.all(error<=tolerance),
+                             f"{model}: coordinate error exceeds relative and representability limits")
+ 
+-            self.assertGreater(kstest(inv[:,-2],"uniform").pvalue,.001)
++            for column in inv.T:
++                self.assertGreater(kstest(column,"uniform").pvalue,.001)
+             self.assertLess(np.max(np.abs(np.corrcoef(u.T)-np.eye(u.shape[1]))),.05)
+             print("T2 prior",model,"max physical abs",np.max(abs(a-ref)),"max cube abs",np.max(abs(inv-u)),flush=True)
+             if model == "MLOG":
+@@ -147,7 +145,7 @@
+             "LOG": [[2.,1.,.1]],
+             "MLOG": [[1.,-.99999,1.,.1],[1.,0.,1.,.1]],
+             "PLS": [[1.,-1e-10,1.,.1],[1e3,-5.,1.,.1]],
+-            "HAY": [[1e-3,.1,1.,.1],[1e3,1e5,1.,.1]],
++            "HAY": [[1e-7,.1,1.,.1],[100.,1000.,1.,.1]],
+             "MVIF": [[10.,np.nextafter(1.,0.),1.,.1],[1.,0.,1.,.1]],
+         }
+         for model in MODELS:
+@@ -158,8 +156,11 @@
+             for grid in (self.data.t, np.array([0.,1e-12,.002,.3,9.999999999])):
+                 actual=f(grid,theta)
+                 expected=PREDICT[model](grid,theta)
+-                if self.original_models:
+-                    assert_array_equal(expected,self.original_models.PREDICT[model](grid,theta))
++                if self.original_models and model != "HAY":
++                    physical=theta.copy()
++                    if model=="PLS":
++                        physical[:,0]=pls_b(*theta[:,:3].T)
++                    assert_allclose(expected,self.original_models.PREDICT[model](grid,physical),rtol=1e-9,atol=1e-12)
+                 assert_array_equal(actual[:,0],0.)
+                 assert_allclose(actual,expected,rtol=1e-9,atol=1e-12)
+                 max_error=max(max_error,relative_max(actual,expected,1e-3))
+@@ -170,9 +171,19 @@
+             assert_allclose(PREDICT[model](grid,values),hp,rtol=1e-9,atol=1e-12)
+             print("T2 predictions",model,"scaled error",max_error,"extreme scaled",relative_max(f(grid,values),hp,1e-3),flush=True)
+         t=np.array([0.,.1,.75,.999999])
++        assert_allclose(PREDICT["HAY"](t,[1e-7,.5,1.,.2]),PREDICT["LOG"](t,[2.,1.,.2]),rtol=1e-7)
++        for tf in (.0001, 1., 50000.):
++            m=np.array([-5.,-.5,-1e-5])
++            k=np.array([.005,2.,50.])
++            B=pls_b(k,m,tf)
++            assert_allclose(-m*B*tf**m,k,rtol=1e-13)
++            for K,index in zip(k,m):
++                grid=np.array([0.,tf*1e-9,tf*.2,np.nextafter(tf,0.)])
++                values=[K,index,tf,.1]
++                assert_allclose(PREDICT["PLS"](grid,values),[high_precision("PLS",x,values) for x in grid],rtol=1e-10)
+         assert_allclose(PREDICT["MLOG"](t,[2.,0.,1.,.2]),PREDICT["LOG"](t,[2.,1.,.2]))
+         assert_allclose(PREDICT["MVIF"](t,[2.,0.,1.,.2]),PREDICT["LOG"](t,[2.,1.,.2]))
+-        assert_allclose(PREDICT["PLS"](t,[1.,-1e-12,1.,.2])/1e-12,
++        assert_allclose(PREDICT["PLS"](t,[1.,-1e-12,1.,.2]),
+                         PREDICT["LOG"](t,[1.,1.,.2]),rtol=1e-9,atol=1e-12)
+ 
+     def test_T3_likelihood_and_units(self):
+@@ -196,7 +207,9 @@
+             assert_allclose(actual,expected,rtol=1e-9,atol=1e-8)
+             assert_allclose(numpy,expected,rtol=1e-9,atol=1e-8)
+             shift=-.5*log(2*pi)-np.log(theta[:,-1])
+-            assert_allclose(full-expected,shift,atol=1e-5,rtol=1e-7)
++            assert_allclose(full,expected+shift,atol=1e-8,rtol=2e-15)
++            # Avoid cancellation when broad calibrated priors yield very large residual scores.
++            assert_allclose((full-expected)[abs(expected)<1e7],shift[abs(expected)<1e7],atol=1e-8,rtol=1e-7)
+             self.assertGreater(np.ptp(shift),1.)
+             print("T3",model,"relative error",relative_max(actual,expected,1.),
+                   "max unscaled anchor-difference error",float(np.max(abs(full-expected-shift))),flush=True)
+--- a/tests/test_p3.py
++++ /dev/null
+@@ -1,145 +0,0 @@
+-"""Regression checks for the audited P3 probability measure."""
+-import unittest
+-from copy import deepcopy
+-from itertools import product
+-from time import perf_counter
+-
+-import numpy as np
+-from scipy.integrate import quad
+-from scipy.stats import kstest
+-
+-from src.pymc_backend.settings import configure_tensor_cache
+-configure_tensor_cache()
+-
+-import pytensor.tensor as pt
+-
+-from src.priors import MODELS, prior_scheme, uniform_priors, default_priors, transform_for_case
+-from src.models import PREDICT
+-from src.model_evaluation import likelihood_for
+-from src.pymc_backend.likelihoods import anchor_loglike
+-from src.pymc_backend.parameter_transforms import cube_to_physical_tensor, support_mask
+-from src.time_definition import make_series
+-from tests.test_math import tensor_function
+-from tests.test_smc import sample
+-from src.pymc_backend.smc import (
+-    build_smc_model, extract_smc_log_evidence, stage_statistics, summarize_smc_replicates,
+-)
+-
+-class UniformPriors(unittest.TestCase):
+-    def test_transform_and_likelihood(self):
+-        data=make_series([0,1,2,3,5],[0,.001,.002,.003,.005],"m")
+-        rng=np.random.default_rng(211046)
+-        x=pt.dmatrix("cube_p3")
+-        y=pt.dmatrix("physical_p3")
+-        priors=uniform_priors()
+-        self.assertEqual(prior_scheme(priors),"P3")
+-        mixed=deepcopy(priors)
+-        mixed["sigma"]["type"]="loguniform"
+-        with self.assertRaisesRegex(ValueError,"exact P0 or P3"):
+-            prior_scheme(mixed)
+-        for model in MODELS:
+-            prior=transform_for_case(model,data,priors)
+-            u=rng.random((10000,len(prior.specifications)))
+-            t=prior(u)
+-            out=tensor_function([x],cube_to_physical_tensor(prior,x))(u)
+-            np.testing.assert_allclose(t,out,rtol=1e-9,atol=1e-12)
+-            self.assertTrue(prior.contains(t).all())
+-            inverse=prior.coordinates(out)
+-            error=abs(inverse-u)
+-            self.assertTrue(np.all(error <= 1e-12+1e-9*abs(u)+prior.coordinate_resolution(out)))
+-            for col,(kind,lo,hi) in enumerate(prior.specifications):
+-                self.assertGreater(kstest(inverse[:,col],"uniform").pvalue,.001)
+-                if kind=="uniform":
+-                    standardized=(t[:,col]-lo)/(hi-lo)
+-                    self.assertAlmostEqual(standardized.mean(),.5,delta=.012)
+-                    np.testing.assert_allclose(np.quantile(standardized,[.1,.5,.9]),[.1,.5,.9],atol=.02)
+-            if model=="MLOG":
+-                for a,_,tf,_ in t[::997]:
+-                    lo,hi=prior.mlog_amplitude_limits(a,tf)
+-                    b_lo,b_hi=(lo-a)/tf,(hi-a)/tf
+-                    self.assertAlmostEqual(quad(lambda _:tf/(hi-lo), b_lo,b_hi)[0],1.,places=9)
+-            point=t[:64]
+-            p0=transform_for_case(model,data,default_priors())
+-            l0=likelihood_for(model,data,default_priors())(point)
+-            l3=likelihood_for(model,data,priors)(point)
+-            np.testing.assert_array_equal(l0,l3)
+-            for pr in (p0,prior):
+-                ll=tensor_function([y],anchor_loglike(model,y,data,pr,list(range(1,data.n))))(point)
+-                np.testing.assert_allclose(ll,l3,rtol=1e-10,atol=1e-9)
+-            pred=PREDICT[model](data.t[1:],point)
+-            sigma=point[:,-1]
+-            expected= -.5*(data.n-1)*np.log(2*np.pi)-(data.n-1)*np.log(sigma) \
+-                      -.5*np.sum(((pred-data.y[1:])/sigma[:,None])**2,axis=1)
+-            np.testing.assert_allclose(l3,expected,rtol=1e-10,atol=1e-9)
+-            print(model, "max forward delta",np.max(abs(t-out)),"max inverse delta",np.max(error))
+-
+-    def test_narrow_mlog(self):
+-        data=make_series([0.,1e-11,2e-11,1e-10],[0.,0.,0.,0.],"m")
+-        prior=transform_for_case("MLOG",data,uniform_priors())
+-        u=np.array([[0.,q,0.,.5] for q in (0.,.1,.5,.9,1.)])
+-        x=pt.dmatrix("narrow")
+-        t=cube_to_physical_tensor(prior,x)
+-        out,valid=tensor_function([x],[t,support_mask(prior,t,data)])(u)
+-        self.assertTrue(valid.all())
+-        np.testing.assert_allclose(out,prior(u),rtol=1e-9,atol=1e-12)
+-        self.assertTrue(np.all(abs(prior.coordinates(out)-u)<=1e-12+prior.coordinate_resolution(out)))
+-
+-    def test_mlog_cancellation_and_unrepresentable_interval(self):
+-        priors = uniform_priors()
+-        data = make_series([0., 1., 2., 3.], [0., 0., 0., 0.], "m")
+-        prior = transform_for_case("MLOG", data, priors)
+-        unit = np.array(list(product((0., .7, 1.), (0., 1e-10, .5, 1.), (0., .6, 1.), (.5,))))
+-        x = pt.dmatrix("cancellation")
+-        values = cube_to_physical_tensor(prior, x)
+-        physical, supported = tensor_function([x], [values, support_mask(prior, values, data)])(unit)
+-        self.assertTrue(supported.all())
+-        np.testing.assert_allclose(physical, prior(unit), rtol=1e-9, atol=1e-12)
+-        np.testing.assert_array_less(abs(prior.coordinates(physical) - unit),
+-                                     1e-12 + prior.coordinate_resolution(physical))
+-        amplitude = physical[:, 0] + physical[:, 1] * physical[:, 2]
+-        cancel = np.all(unit == [1., 0., 1., .5], axis=1)
+-        np.testing.assert_allclose(amplitude[cancel], [1e-5], rtol=0., atol=1e-13)
+-
+-        tiny = make_series([0., 1e-21, 2e-21, 1e-20], [0., 0., 0., 0.], "m")
+-        prior = transform_for_case("MLOG", tiny, priors)
+-        impossible = np.array([[1., .5, 0., .5]])
+-        with self.assertRaisesRegex(ValueError, "cannot represent conditional amplitude"):
+-            prior(impossible)
+-        values = cube_to_physical_tensor(prior, x)
+-        self.assertFalse(tensor_function([x], support_mask(prior, values, tiny))(impossible).item())
+-
+-    def test_constant_evidence(self):
+-        import pymc as pm
+-        data=make_series([0,1,2,3],[0,.01,.02,.03],"m")
+-        for model in MODELS:
+-            graph=build_smc_model(model,data,uniform_priors(),[1,2,3])
+-            with graph:
+-                graph.potentials.clear()
+-                pm.Potential("constant",pt.as_tensor_variable(2.75))
+-            trace=sample(graph,[30904],1024)
+-            rep=extract_smc_log_evidence(stage_statistics(trace,0,1))
+-            self.assertAlmostEqual(rep["log_marginal_likelihood"],2.75,places=6)
+-
+-    def test_analytic_evidence_with_uniform_sigma(self):
+-        import pymc as pm
+-
+-        data = make_series([0, 1, 2, 3], [0, .01, .02, .03], "m")
+-        priors = uniform_priors()
+-        lower, upper = priors["sigma"]["bounds_m"]
+-        expected = np.log(1.5)
+-        seeds = [68904, 68905, 68906, 68907]
+-        for model in MODELS:
+-            start = perf_counter()
+-            graph = build_smc_model(model, data, priors, [1, 2, 3])
+-            with graph:
+-                graph.potentials.clear()
+-                # The integral of 1 + u_sigma over the normalized cube is 3/2.
+-                pm.Potential("analytic_sigma", pt.log1p((graph["sigma"] - lower) / (upper - lower)))
+-            trace = sample(graph, seeds, 2048)
+-            replicates = [extract_smc_log_evidence(stage_statistics(trace, i, len(seeds)))
+-                          for i in range(len(seeds))]
+-            actual = summarize_smc_replicates(replicates)
+-            error = abs(actual["logZ"] - expected)
+-            print(model, "P3 analytic abs error", error, "chain span", actual["logZ_range"],
+-                  "seconds", perf_counter() - start, flush=True)
+-            self.assertLess(error, .025)
+--- /dev/null
++++ b/tools/build_prior_comparison.mjs
+@@ -0,0 +1,131 @@
++import fs from "node:fs/promises";
++import path from "node:path";
++import {Workbook, SpreadsheetFile} from "@oai/artifact-tool";
++
++const data=JSON.parse(await fs.readFile(process.argv[2],"utf8"));
++const output=path.resolve(process.argv[3]);
++const previewDir=path.join(path.dirname(output),"verification","workbook_previews");
++const book=Workbook.create();
++const ranges=[];
++const pct="0.00%",dec="0.00000", sci="0.000E+00";
++const key=[["case","案例",148],["seed","种子",86],["scheme","先验",165],["model","模型",74]];
++const num=(k,label,format=dec,width=112)=>[k,label,width,format];
++const col=(i)=>i<26?String.fromCharCode(65+i):col(Math.floor(i/26)-1)+col(i%26);
++
++function sheet(name,title,note,columns,rows){
++  const sh=book.worksheets.add(name);
++  const end=col(columns.length),last=6+Math.max(rows.length,1);
++  sh.showGridLines=false;
++  sh.getRange("B2:"+end+last).format.font={name:"Helvetica Neue",size:10,color:"#233B50"};
++  sh.getRange("B2:"+end+last).format.verticalAlignment="center";
++  sh.getRange("A1:A7").format.columnWidth=2.83203125;
++  sh.getRange("A2").values=[["x"]];
++  sh.getRange("A2").format.font={name:"Helvetica Neue",size:10,color:"#AFC5D2"};
++  sh.getRange("B2").values=[[title]];
++  sh.getRange("B2").format.font={name:"Helvetica Neue",size:14,bold:true,color:"#233B50"};
++  sh.getRange("B2:"+end+"2").format.borders={bottom:{style:"thin",color:"#AFC5D2"}};
++  sh.getRange("B3").values=[[name]];
++  sh.getRange("B5").values=[[note]];
++  sh.getRange("B5").format.font.italic=true;
++  const field=sh.getRange("B6:"+end+"6");
++  field.values=[columns.map(c=>c[1])];
++  field.format.fill="#F2F2F2";
++  field.format.horizontalAlignment="center";
++  field.format.font.bold=true;
++  field.format.rowHeight=14;
++  if(rows.length){
++    sh.getRange("B7:"+end+last).values=rows.map(r=>columns.map(([k])=>(typeof k==="function"?k(r):r[k])??null));
++    sh.getRange("B7:"+end+last).format.rowHeight=14;
++  }
++  for(const [i,[k,label,width,format]] of columns.entries()){
++    const c=col(i+1);
++    sh.getRange(c+"2:"+c+last).format.columnWidthPx=width;
++    if(format){
++      const values=sh.getRange(c+"7:"+c+last);
++      values.setNumberFormat(format);
++      values.format.horizontalAlignment="right";
++    } else if(k==="seed"||k==="verdict"||k==="flag"||k==="status"){
++      sh.getRange(c+"7:"+c+last).format.horizontalAlignment="center";
++    }
++  }
++  if(rows.length>18) sh.freezePanes.freezeRows(6);
++  ranges.push({name,end,last});
++  return sh;
++}
++
++sheet("种子对照","五案例跨种子模型选择","概率总变差为五模型概率差的绝对值之和的一半。",[
++  key[0],key[2],["winner0","930000 首位",116],["winner1","930001 首位",116],num("tv","概率总变差",sci,130)
++],data.seeds);
++
++const identity=(r)=>[r.case,r.seed,r.model,r.scheme].join("/");
++const positions=new Map(data.scores.map((r,i)=>[identity(r),i+7]));
++const paired=data.scores.filter(r=>r.scheme==="P0_CALIBRATED_V22"&&positions.has(identity({...r,scheme:"P0_V21"})));
++const diff=sheet("证据差值","相同案例与种子下的先验差异","V2.2 减 V2.1，各先验对应不同的证据积分。",[
++  key[0],key[1],key[3],num(null,"V2.1 logZ"),num(null,"V2.2 logZ"),num(null,"logZ 差值"),
++  num(null,"V2.1 模型概率",sci),num(null,"V2.2 模型概率",sci),num(null,"概率差值",sci)
++],paired);
++sheet("独立积分","New Vaal P10 的条件证据复核","参考充分收敛后使用 0.3 个 log 单位作为固定误差标准。",[
++  key[3],key[1],num("ref","独立 logZ"),num("spread","参考极差或阶差",sci,146),
++  num("seconds","参考秒数","0.0",105),
++  num("smc","SMC logZ"),num("error","绝对误差"),num("chain_span","群体 logZ 极差",dec,124),
++  ["verdict","精度判定",123]
++],data.references);
++sheet("正式运行","V2.2 正式运行与采样风险","工程完成状态和独立积分准确性分别记录。",[
++  ...key.slice(0,2),num("n","观测点","0",75),["status","工程状态",192],["quality","采样诊断",237],
++  ["winner","首位模型",108],num("seconds","采样秒数","0.0",116)
++],data.states);
++const evidence=sheet("证据明细","逐模型条件证据与概率","Bootstrap 为 2048 次独立群体证据重抽。",[
++  ...key,num("logZ","条件 logZ"),num("logZ_range","群体 logZ 极差",dec,126),num("rse","相对标准误",pct),
++  num("prob","模型概率",sci),num("ci_lo","Bootstrap 下界",sci),num("ci_hi","Bootstrap 上界",sci),
++  num("winner_freq","Bootstrap 胜出",pct),num("seconds","目标秒数","0.0"),
++  ["warn","采样警告",440]
++],data.scores);
++if(data.scores.length){
++  evidence.getRange("N7:N"+(data.scores.length+6)).format.wrapText=true;
++  for(const [i,row] of data.scores.entries()){
++    if(row.warn.length>60) evidence.getRange("B"+(i+7)+":N"+(i+7)).format.rowHeight=14*Math.ceil(row.warn.length/58);
++  }
++}
++for(const [i,r] of paired.entries()){
++  const a=positions.get(identity({...r,scheme:"P0_V21"})),b=positions.get(identity(r)),n=i+7;
++  diff.getRange("E"+n+":J"+n).formulas=[["='证据明细'!F"+a,"='证据明细'!F"+b,"=F"+n+"-E"+n,
++                                      "='证据明细'!I"+a,"='证据明细'!I"+b,"=I"+n+"-H"+n]];
++}
++sheet("群体与失稳时间","独立群体证据及失稳时间","所有时间坐标均以天表示。HDI 列为剩余失稳时间。",[
++  ...key,...[1,2,3,4].map(i=>num("chain"+i,"群体 "+i+" logZ")),
++  num("tf_rel_median","相对时刻中位数",dec,136),num("tf_original_median","原始时刻中位数",dec,137),
++  num("lead_mean","剩余均值"),num("lead_median","剩余中位数"),num("lead_mode","剩余众数"),
++  num("lead90_lo","90% HDI 下"),num("lead90_hi","90% HDI 上"),num("lead95_lo","95% HDI 下"),num("lead95_hi","95% HDI 上")
++],data.scores);
++sheet("先验预测",(data.predictive[0]?.cases??0)+" 条序列的先验预测对照","各案例每模型 25000 粒子。合理末点定义为实际净位移 ±20%。",[
++  key[2],key[3],num("cases","序列数","0",78),num("end_covered","95% 末点覆盖",pct,135),
++  num("end_within20","合理末点粒子",pct,135),num("median_ratio","末点中位数量级比",sci,148),
++  num("curve_cover","全曲线点覆盖",pct,132),num("tiny_end","极小末点粒子",pct,139),
++  num("zero_end","零末点粒子",pct,119),num("large_end","超阈值末点粒子",pct,155),
++  num("accelerated","末段加速粒子",pct,136),num("nonfinite_fraction","非有限值",sci,113)
++],data.predictive);
++sheet("后验参数","V2.2 参数后验和派生 B","PLS 的 K 为采样参数，B 由同一粒子的 K、m、tf 恢复。",[
++  key[0],key[1],key[3],["parameter","参数",88],["role","角色",91],num("mean","均值",sci),
++  num("median","中位数",sci),num("mode","众数",sci),
++  num(r=>JSON.parse(r.hdi90)[0][0],"90% HDI 下",sci),
++  num(r=>JSON.parse(r.hdi90)[0][1],"90% HDI 上",sci),
++  num(r=>JSON.parse(r.hdi95)[0][0],"95% HDI 下",sci),
++  num(r=>JSON.parse(r.hdi95)[0][1],"95% HDI 上",sci)
++],data.params);
++sheet("边界与相关性","先验边界警告与后验质量","普通 LogUniform 边界以对数分位数定义。",[
++  key[0],key[1],key[3],["parameter","参数",97],["window","先验窗口",231],
++  num("lower","下边界质量",pct),num("upper","上边界质量",pct),["flag","边界警告",97]
++],data.boundaries);
++sheet("PLS 幅值关系","PLS 幅值与指数的 Spearman 相关","V2.1 由 B 恢复 K，V2.2 由 K 恢复 B。",[
++  key[0],key[1],key[2],num("pls_logB_m","log B 与 m"),num("pls_logK_m","log K 与 m"),num("pls_logK_logB","log K 与 log B",dec,134)
++],data.scores.filter(r=>r.model==="PLS"));
++book.recalculate();
++await fs.mkdir(previewDir,{recursive:true});
++for(const {name,end,last} of ranges){
++  const img=await book.render({sheetName:name,range:"A1:"+end+Math.min(last,12),scale:1,format:"png"});
++  await fs.writeFile(path.join(previewDir,name+".png"),new Uint8Array(await img.arrayBuffer()));
++}
++await fs.writeFile(path.join(previewDir,"ranges.json"),JSON.stringify(ranges));
++const keyCheck=await book.inspect({kind:"table",range:"证据差值!B6:J10",include:"values,formulas",tableMaxRows:5,tableMaxCols:9});
++console.log(keyCheck.ndjson);
++await (await SpreadsheetFile.exportXlsx(book)).save(output);
+--- a/tools/build_prior_workbook.mjs
++++ /dev/null
+@@ -1,126 +0,0 @@
+-import fs from "node:fs/promises";
+-import path from "node:path";
+-import { Workbook, SpreadsheetFile } from "@oai/artifact-tool";
+-
+-const data=JSON.parse(await fs.readFile(process.argv[2],"utf8"));
+-const out=path.resolve(process.argv[3]);
+-const wb=Workbook.create();
+-const keyFields=[["case","案例",160],["scheme","先验",70],["seed","种子",94],["model","模型",81]];
+-const dec="0.00000",pct="0.00%",sci="0.000E+00";
+-const field=(key,label,format=dec,width=112)=>[key,label,width,format];
+-function column(i){
+-  let result="";
+-  for(let n=i+1;n>0;n=Math.floor((n-1)/26))result=String.fromCharCode(65+(n-1)%26)+result;
+-  return result;
+-}
+-const specs=[];
+-function table(name,title,note,fields,rows){
+-  const sheet=wb.worksheets.add(name);
+-  const end=column(fields.length),max=Math.max(7,rows.length+6),ink="#233B50";
+-  const work=sheet.getRange("B2:"+end+max);
+-  work.format.font={name:"Helvetica Neue",size:10,color:ink};
+-  work.format.verticalAlignment="center";
+-  sheet.showGridLines=false;
+-  sheet.getRange("A1:A7").format.columnWidth=2.83203125;
+-  sheet.getRange("A2").values=[["x"]];
+-  sheet.getRange("A2").format.font={name:"Helvetica Neue",size:10,color:"#AFC5D2"};
+-  sheet.getRange("B2").values=[[title]];
+-  sheet.getRange("B2").format.font={name:"Helvetica Neue",size:14,bold:true,color:ink};
+-  sheet.getRange("B2:"+end+"2").format.borders={bottom:{style:"thin",color:"#AFC5D2"}};
+-  sheet.getRange("B3").values=[[name]];
+-  sheet.getRange("B5").values=[[note]];
+-  sheet.getRange("B5").format.font.italic=true;
+-  const columns=sheet.getRange("B6:"+end+"6");
+-  columns.values=[fields.map(f=>f[1])];
+-  columns.format.fill="#F2F2F2";
+-  columns.format.horizontalAlignment="center";
+-  columns.format.font.bold=true;
+-  columns.format.wrapText=true;
+-  columns.format.rowHeight=28;
+-  if(rows.length){
+-    const range=sheet.getRange("B7:"+end+max);
+-    range.values=rows.map(r=>fields.map(f=>typeof f[0]==="function"?f[0](r):r[f[0]]??null));
+-    range.format.rowHeight=14;
+-  }
+-  fields.forEach(([,label,width,format],i)=>{
+-    const n=column(i+1);
+-    sheet.getRange(n+"2:"+n+max).format.columnWidthPx=width;
+-    if(format&&rows.length){
+-      const body=sheet.getRange(n+"7:"+n+max);
+-      body.setNumberFormat(format);
+-      body.format.horizontalAlignment="right";
+-    }else if(label==="种子"&&rows.length){
+-      sheet.getRange(n+"7:"+n+max).format.horizontalAlignment="center";
+-    }
+-  });
+-  if(name==="模型证据" && rows.length){
+-    sheet.getRange("N7:N"+max).format.wrapText=true;
+-    for(const [i,row] of rows.entries()){
+-      if(row.warnings.length>61){
+-        const n=7+i;
+-        sheet.getRange("B"+n+":N"+n).format.rowHeight=14*Math.ceil(row.warnings.length/58);
+-      }
+-    }
+-  }
+-  if(rows.length>15)sheet.freezePanes.freezeRows(6);
+-  specs.push({name,end,max});
+-  return sheet;
+-}
+-table("种子对照","两套独立种子的模型选择","概率总变差为五模型概率差绝对值之和的一半。",[
+-  ...keyFields.slice(0,2),["winner0","930000 首位",118],["winner1","930001 首位",118],
+-  field("tv","概率总变差",sci,130)],data.seeds);
+-const pick=(r)=>[r.case,r.seed,r.model].join("/");
+-const historical=new Map(data.models.map((r,i)=>[r.scheme+"/"+pick(r),i+7]));
+-const paired=data.models.filter(r=>r.scheme==="P3"&&historical.has("P0/"+pick(r)));
+-const comparison=table("先验差值","同案例、模型及种子的先验差值","差值方向为 P3 减 P0。概率差按百分比表示，1% 对应 1 个百分点。",[
+-  keyFields[0],keyFields[2],keyFields[3],field(null,"P0 logZ"),field(null,"P3 logZ"),
+-  field(null,"logZ 差"),field(null,"P0 权重",pct),field(null,"P3 权重",pct),field(null,"权重差",pct)
+-],paired);
+-table("运行状态","正式计算状态、先验与采样风险","历史 S2 来源于匹配的 MH、预算和观测。独立证据据本次 P3 积分评估。",[
+-  ...keyFields.slice(0,3),["status","工程计算状态",211],["winner","首位模型",110],
+-  ["quality","采样诊断",227],field("seconds","案例采样秒数","0.00"),
+-  [r=>r.scheme==="P0"?"历史 S2 对照":r.case==="New_Vaal_P10"?"独立积分发现偏差":"本次未独立复核",
+-   "独立证据对照",165]],data.runs);
+-table("模型证据","逐模型证据、概率和群体稳定性","Bootstrap 区间为独立群体证据的 2048 次重采样。历史警告以原始留档为准。",[
+-  ...keyFields,field("logZ","条件 logZ"),field("range","群体 logZ 极差"),
+-  field("rse","相对标准误",pct),field("p","模型概率",sci),field("boot_lo","Bootstrap 下限",sci),
+-  field("boot_hi","Bootstrap 上限",sci),field("winner_freq","Bootstrap 胜出率",pct),
+-  field("seconds","目标采样秒数","0.0"),["warnings","采样警告",440]],data.models);
+-for (const [i,r] of paired.entries()) {
+-  const a=historical.get("P0/"+pick(r)),b=historical.get("P3/"+pick(r)),n=i+7;
+-  comparison.getRange("E"+n+":J"+n).formulas=[[
+-    "='模型证据'!F"+a,"='模型证据'!F"+b,"=F"+n+"-E"+n,
+-    "='模型证据'!I"+a,"='模型证据'!I"+b,"=I"+n+"-H"+n]];
+-}
+-table("后验统计","失稳时间和误差标准差后验","tf、original_tf、remaining_tf 均为天。sigma 为米。",[
+-  ...keyFields,["coordinate","坐标",137],field("mean","均值",sci),field("median","中位数",sci),
+-  field("mode","边际众数",sci),field("hdi90_lo","90% HDI 下界",sci),
+-  field("hdi90_hi","90% HDI 上界",sci),field("hdi95_lo","95% HDI 下界",sci),field("hdi95_hi","95% HDI 上界",sci)
+-],data.posteriors);
+-table("参数边界","后验质量与实际先验的边界","MLOG 的 q 条件 CDF 与 b 边际支持分别记录。",[
+-  ...keyFields,["parameter","参数",92],["window","先验窗口",228],field("lower_mass","下边界后验质量",pct),
+-  field("upper_mass","上边界后验质量",pct),["boundary_flag","边界警告",91],
+-  field(r=>r.cutoffs[0],"下界阈值",sci),field(r=>r.cutoffs[1],"上界阈值",sci)
+-],data.boundaries);
+-const referenceLabels={
+-  qmc_new_vaal:"普通 Sobol",
+-  qmc_new_vaal_integrated:"普通 Sobol（积分 σ）",
+-  qmc_new_vaal_importance:"重要性校正 Sobol"
+-};
+-const references=data.references.map(r=>{
+-  const exploratory=r.method==="qmc_new_vaal"||r.method==="qmc_new_vaal_integrated";
+-  const status=exploratory?(r.status==="REFERENCE_STABLE"?"探索：表观收敛":"探索：未收敛"):r.status;
+-  return {...r,method:referenceLabels[r.method]??r.method,exploratory,status};
+-}).sort((a,b)=>Number(a.exploratory)-Number(b.exploratory));
+-table("独立积分","New Vaal P10 的 P3 独立积分","普通 Sobol 仅作探索，未覆盖窄脊线。正式评估采用前列参考值。",[
+-  ["model","模型",94],["method","积分方法",242],["status","方法状态",179],field("estimate","条件 logZ"),
+-  field("variation","扰动极差或阶差",sci,142)],references);
+-if(data.gaps.length)table("缺失对照","无法直接配对的记录","同数据、同采样配置和同种子的归档为直接配对前提。",[
+-  ...keyFields.slice(0,1),keyFields[2],["reason","原因",320]],data.gaps);
+-wb.recalculate();
+-await fs.mkdir(path.dirname(out),{recursive:true});
+-for(const {name,end,max} of specs){
+-  const preview=await wb.render({sheetName:name,range:"A1:"+end+Math.min(max,13),scale:1,format:"png"});
+-  await fs.writeFile(path.join(path.dirname(out),name+".png"),new Uint8Array(await preview.arrayBuffer()));
+-}
+-await (await SpreadsheetFile.exportXlsx(wb)).save(out);
+--- /dev/null
++++ b/tools/build_release.py
+@@ -0,0 +1,53 @@
++"""Build and validate the complete V2.2 release archive."""
++from hashlib import sha256
++from pathlib import Path
++from zipfile import ZIP_DEFLATED, ZipFile
++import os
++
++ROOT=Path(__file__).resolve().parents[1]
++TOP=ROOT.parent
++DEST=TOP/"MS_SMC_V2.2_先验优化最终版.zip"
++SKIP={".cache","__pycache__",".venv","node_modules","temp","results","results_smoke"}
++TEST_SCRATCH={"library_recovered","prior_predictive","workbook_trial","workbook_previews"}
++
++
++def release_files():
++    for folder, dirs, files in os.walk(ROOT):
++        base=Path(folder)
++        prefix=base.relative_to(ROOT)
++        dirs[:]=[d for d in dirs if d not in SKIP and
++                 not ("verification" in prefix.parts and d in TEST_SCRATCH)]
++        for name in files:
++            if name.endswith((".pyc",".tmp",".inspect.ndjson")) or name==".run.lock":
++                continue
++            yield base/name
++
++
++def main():
++    assert not DEST.exists(),DEST
++    required={"README.md","requirements.txt","FINAL_TEST_REPORT.md","PRIOR_CALIBRATION_REPORT.md",
++        "HAY_IDENTIFIABILITY_REPORT.md","PRIOR_COMPARISON.xlsx","config/production.yaml","config/smoke.yaml",
++        "src/priors.py","verification/comparison.json","docs/CHANGE_AUDIT.md"}
++    files=sorted(release_files())
++    have={p.relative_to(ROOT).as_posix() for p in files}
++    assert required<=have, required-have
++    assert len(list((ROOT/"verification/formal").glob("**/SHA256SUMS.txt")))==10
++    assert len(list((ROOT/"verification/prior_predictive_full/figures").glob("*.png")))==280
++    temp=DEST.with_suffix(".zip.partial")
++    with ZipFile(temp,"x",compression=ZIP_DEFLATED,compresslevel=3,allowZip64=True) as z:
++        for f in files:
++            z.write(f,f.relative_to(TOP).as_posix())
++    with ZipFile(temp) as z:
++        assert set(z.namelist())=={f.relative_to(TOP).as_posix() for f in files}
++        assert z.testzip() is None
++    temp.replace(DEST)
++    with DEST.open("rb") as f:
++        checksum=sha256()
++        for block in iter(lambda:f.read(2**20),b""):
++            checksum.update(block)
++    print(f"{len(have)} files, {DEST.stat().st_size:,} bytes, SHA256 {checksum.hexdigest()}")
++    print(DEST)
++
++
++if __name__=="__main__":
++    main()
+--- a/tools/check_prior_excel.py
++++ /dev/null
+@@ -1,57 +0,0 @@
+-"""Verify batch Excel values and run real refresh commands across prior identities."""
+-import argparse
+-from pathlib import Path
+-import subprocess
+-import sys
+-
+-import numpy as np
+-from openpyxl import load_workbook
+-
+-from run_batch_xlsx import HEADERS, SUMMARY_PRIORS_PROPERTY, SUMMARY_PROPERTY, SUMMARY_SCHEMA, summary_values
+-from src.io_utils import digest, read, require
+-from tools.verify_ms_smc import verify
+-
+-
+-def invoke(root, config):
+-    return subprocess.run([sys.executable,"-B","run_batch_xlsx.py","--config",config,
+-                           "--refresh-summary","--output-root",str(root)],
+-                          capture_output=True,text=True,encoding="utf8")
+-
+-
+-def check(root):
+-    file,=root.rglob("run_metadata.json")
+-    meta=read(file)
+-    cfg={"P0":"config/production.yaml","P3":"config/production_uniform.yaml"}
+-    scope=meta["prior_scheme"]
+-    require(verify(file.parent)["mode"]=="PRODUCTION","Needs a formal run")
+-    expected=summary_values(file.parent,meta,meta["prior_sha256"])
+-    excel=root/"Results_summary.xlsx"
+-    sha=digest(excel)
+-    other="P3" if scope=="P0" else "P0"
+-    denied=invoke(root,cfg[other])
+-    require(denied.returncode!=0 and digest(excel)==sha,"Mismatched prior refreshed an existing workbook")
+-    refreshed=invoke(root,cfg[scope])
+-    require(refreshed.returncode==0 and "Refreshed 1 verified" in refreshed.stdout,
+-            refreshed.stderr+refreshed.stdout)
+-    wb=load_workbook(excel,data_only=True)
+-    try:
+-        ws=wb["Sheet1"]
+-        assert wb.custom_doc_props[SUMMARY_PROPERTY].value==SUMMARY_SCHEMA
+-        assert wb.custom_doc_props[SUMMARY_PRIORS_PROPERTY].value==meta["prior_sha256"]
+-        assert tuple(c.value for c in ws[1])==HEADERS and ws.max_row==2
+-        assert ws.cell(2,2).value==meta["case_name"]
+-        for actual,reference in zip([c.value for c in ws[2][3:]],expected,strict=True):
+-            if isinstance(reference,(int,float)):
+-                assert np.isclose(actual,reference,rtol=1e-12,atol=1e-14),(actual,reference)
+-            else:
+-                assert actual==reference,(actual,reference)
+-    finally:
+-        wb.close()
+-    print(scope,meta["case_name"],"Excel values, refresh and prior isolation passed",flush=True)
+-
+-
+-if __name__=="__main__":
+-    parser=argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("roots",nargs="+",type=Path)
+-    for root in parser.parse_args().roots:
+-        check(root)
+--- a/tools/check_prior_resume.py
++++ /dev/null
+@@ -1,58 +0,0 @@
+-"""Exercise real CLI checkpoints across P0, P3 and a retired run identity."""
+-from pathlib import Path
+-import os
+-import shutil
+-import subprocess
+-import sys
+-from tempfile import mkdtemp
+-
+-from src.io_utils import digest, read, require, write_json
+-from tools.verify_ms_smc import verify
+-
+-def invoke(run, config):
+-    root=run.parents[1]
+-    return subprocess.run([sys.executable,"-B","run_xlsx.py","--smoke","--config",config,
+-        "--output-root",str(root),"--resume",str(run)],
+-        capture_output=True,text=True,encoding="utf8",env={**os.environ,"PYTHONUTF8":"1"})
+-
+-
+-def check():
+-    for own,other in (("p0","p3"),("p3","p0")):
+-        cfg={"p0":"config/smoke.yaml","p3":"config/smoke_uniform.yaml"}
+-        archive,=(f for f in (Path("verification")/f"results_smoke_{own}").glob("Dosan/run_20*")
+-                  if (f/"SHA256SUMS.txt").is_file())
+-        assert verify(archive)["mode"]=="SMOKE"
+-        meta=archive/"run_metadata.json"
+-        before=digest(meta)
+-        result=invoke(archive,cfg[other])
+-        require(result.returncode and "Resume refused: prior fingerprint differs" in result.stderr,
+-                result.stdout+result.stderr)
+-        assert digest(meta)==before
+-        fixture=Path(mkdtemp(prefix="run_interrupted_fixture_",dir=archive.parent))
+-        target=Path("models/LOG/smc_runs/anchor/attempt_01/target.json")
+-        for f in archive.rglob("*"):
+-            relative=f.relative_to(archive)
+-            if f.is_file() and relative != target and f.name != ".run.lock":
+-                copy=fixture/relative
+-                copy.parent.mkdir(parents=True,exist_ok=True)
+-                shutil.copyfile(f,copy)
+-        write_json(fixture/"run_metadata.json",dict(read(meta),status="SMC_RUNNING"))
+-        checks={f:digest(f) for f in fixture.rglob("target.json")}
+-        result=invoke(fixture,cfg[own])
+-        require(result.returncode==0,result.stdout+result.stderr)
+-        require("LOG/anchor" in result.stdout and "MLOG/anchor" not in result.stdout,
+-                "Resume task did not resample only the missing target")
+-        assert all(digest(f)==sha for f,sha in checks.items())
+-        assert read(fixture/target)["logZ"]==read(archive/target)["logZ"]
+-        assert verify(fixture)["mode"]=="SMOKE"
+-        if own=="p0":
+-            legacy=Path(mkdtemp(prefix="run_legacy_identity_",dir=archive.parent))
+-            write_json(legacy/"run_metadata.json",dict(read(meta),
+-                inference_scheme="anchor_conditional_pymc_mh_smc_ms_v2"))
+-            result=invoke(legacy,cfg[own])
+-            require(result.returncode and "Resume refused: SMC provenance" in result.stderr,
+-                    result.stdout+result.stderr)
+-        print(own.upper(),"same-prior resume and mismatched-prior refusal passed",flush=True)
+-
+-if __name__=="__main__":
+-    check()
+--- /dev/null
++++ b/tools/check_release.py
+@@ -0,0 +1,93 @@
++"""Read-only validation of archived prior identities and published Excel."""
++import argparse
++from pathlib import Path
++import subprocess
++import sys
++from tempfile import TemporaryDirectory
++
++import numpy as np
++from openpyxl import load_workbook
++
++from run_batch_xlsx import HEADERS, SUMMARY_PRIORS_PROPERTY, SUMMARY_PROPERTY, SUMMARY_SCHEMA, require_current_summary, summary_values
++from src.io_utils import digest, read, write_json
++from src.workflow import prepare_output
++from .verify_ms_smc import verify
++
++
++def archive(path):
++    ready=[f.parent for f in path.glob("*/run_*/run_metadata.json") if "checkpoint_" not in str(f)]
++    one,=ready
++    return one
++
++
++def prior_refusals(old,smoke):
++    before=[archive(old/"verification/P0_regression"),archive(old/"verification/P3_930000/Dosan")]
++    now=read(smoke/"run_metadata.json")
++    cfg=read(smoke/"config_used.json")
++    for tag, location in zip(("V2.1 P0","V2.1 P3"),before,strict=True):
++        with TemporaryDirectory(dir=smoke.parent) as scratch:
++            folder=Path(scratch)
++            record=read(location/"run_metadata.json")
++            assert now["prior_sha256"]!=record["prior_sha256"]
++            record["status"]="SMC_RUNNING"
++            write_json(folder/"run_metadata.json",record)
++            try:
++                prepare_output(folder,now,cfg,True)
++            except ValueError as err:
++                assert "prior fingerprint differs" in str(err)
++            else:
++                raise AssertionError(tag)
++            record["prior_sha256"]=now["prior_sha256"]
++            write_json(folder/"run_metadata.json",record)
++            try:
++                prepare_output(folder,now,cfg,True)
++            except ValueError as err:
++                assert "provenance" in str(err)
++            else:
++                raise AssertionError(tag)
++        print(tag,"actual archived metadata rejected for both prior fingerprint and retired version",flush=True)
++    return [read(p/"run_metadata.json")["prior_sha256"] for p in before]
++
++
++def refresh(root,old_priors):
++    run=archive(root)
++    assert verify(run)["mode"]=="PRODUCTION"
++    result=subprocess.run([sys.executable,"-B","run_batch_xlsx.py","--refresh-summary","--output-root",str(root)],
++                          text=True,encoding="utf-8",capture_output=True)
++    if result.returncode or "Refreshed 1 verified" not in result.stdout:
++        raise AssertionError(result.stdout+result.stderr)
++    path=root/"Results_summary.xlsx"
++    original=digest(path)
++    data=read(run/"run_metadata.json")
++    expected=summary_values(run,data,data["prior_sha256"])
++    with_workbook=load_workbook(path,data_only=True)
++    try:
++        sheet=with_workbook["Sheet1"]
++        assert tuple(c.value for c in sheet[1])==HEADERS
++        assert with_workbook.custom_doc_props[SUMMARY_PRIORS_PROPERTY].value==data["prior_sha256"]
++        assert with_workbook.custom_doc_props[SUMMARY_PROPERTY].value==SUMMARY_SCHEMA
++        for a,b in zip([c.value for c in sheet[2][3:]],expected,strict=True):
++            if isinstance(b,(float,int)): np.testing.assert_allclose(a,b,rtol=1e-12,atol=1e-14)
++            else: assert a==b
++        for prior in old_priors:
++            try: require_current_summary(with_workbook,sheet,prior_sha256=prior)
++            except ValueError as err: assert "different priors" in str(err)
++            else: raise AssertionError("Wrong-prior Excel accepted")
++    finally: with_workbook.close()
++    assert original==digest(path)
++    print(root,"verified Excel values, refresh, and both foreign priors refused",flush=True)
++
++
++def main():
++    ap=argparse.ArgumentParser(description=__doc__)
++    ap.add_argument("--old",type=Path,default=Path("../MS_SMC_V2.1"))
++    ap.add_argument("--excel",nargs="*",type=Path,default=[])
++    a=ap.parse_args()
++    smoke=archive(Path("verification/smoke_single"))
++    assert verify(smoke)["mode"]=="SMOKE"
++    old=prior_refusals(a.old,smoke)
++    for p in a.excel: refresh(p,old)
++
++
++if __name__=="__main__":
++    main()
+--- /dev/null
++++ b/tools/check_workbook.py
+@@ -0,0 +1,68 @@
++"""Validate the saved workbook against its verified input dataset."""
++import json
++import math
++import os
++from pathlib import Path
++import runpy
++import sys
++from zipfile import ZipFile
++from openpyxl import load_workbook
++
++file=Path(sys.argv[1])
++source=Path(sys.argv[2])
++skill=Path(sys.argv[3])
++data=json.loads(source.read_text(encoding="utf8"))
++samples=json.loads((file.parent/"verification/workbook_previews/ranges.json").read_text(encoding="utf8"))
++if not hasattr(os,"fchmod"):
++    os.fchmod=lambda fd,mode:None
++roles=["--print-output","种子对照"]
++for item in samples[1:]:
++    roles.extend(("--print-input",item["name"]))
++style=[]
++for item in samples:
++    n,e=item["name"],item["end"]
++    style.extend(("--title",f"{n}!B2:{e}2","--gutter",f"{n}!A","--neutral-header",f"{n}!B6:{e}6"))
++
++def run(name,*args):
++    target=skill/name
++    sys.argv=[str(target),str(file),*args]
++    try: runpy.run_path(str(target),run_name="__main__")
++    except SystemExit as exc:
++        if exc.code: raise
++
++run("set_default_font.py","--middle",*roles)
++run("set_default_font.py","--middle",*roles)
++run("check_style.py","--middle",*roles,*style)
++run("check_formulas.py")
++
++with ZipFile(file) as archive:
++    assert archive.testzip() is None
++with_file=load_workbook(file,read_only=True,data_only=True)
++formula=load_workbook(file,read_only=True)
++expected={(r["case"],r["seed"],r["scheme"],r["model"]):r for r in data["scores"]}
++pairs=[r for r in data["scores"] if r["scheme"]=="P0_CALIBRATED_V22" and (r["case"],r["seed"],"P0_V21",r["model"]) in expected]
++try:
++    assert with_file.sheetnames==[x["name"] for x in samples]
++    sheet=with_file["证据差值"]
++    found=[]
++    for row in sheet.iter_rows(min_row=7,min_col=2,max_col=10,values_only=True):
++        if row[0] is None: continue
++        c,s,m,old_z,new_z,dz,old_p,new_p,dp=row
++        a=expected[c,s,"P0_V21",m]
++        b=expected[c,s,"P0_CALIBRATED_V22",m]
++        numbers=[a["logZ"],b["logZ"],b["logZ"]-a["logZ"],a["prob"],b["prob"],b["prob"]-a["prob"]]
++        assert all(math.isclose(i,j,abs_tol=1e-14,rel_tol=1e-12) for i,j in zip(row[3:],numbers,strict=True))
++        found.append((c,s,m))
++    assert len(found)==len(set(found))==len(pairs)
++    if len(data["states"])==10:
++        assert len(pairs)==50
++    assert all(c.data_type=="f" for r in formula["证据差值"].iter_rows(
++        min_row=7,max_row=len(pairs)+6,min_col=5,max_col=10) for c in r)
++    for name,key in (("独立积分","references"),("证据明细","scores"),("先验预测","predictive"),
++                     ("后验参数","params"),("边界与相关性","boundaries"),("正式运行","states")):
++        rows=[r for r in with_file[name].iter_rows(min_row=7,min_col=2,max_col=2,values_only=True) if r[0] is not None]
++        assert len(rows)==len(data[key]),(name,len(rows),len(data[key]))
++finally:
++    with_file.close()
++    formula.close()
++print(f"Workbook passed: {len(pairs)} model pairs, {len(pairs)*6} verified references/differences, and all dataset counts.")
+--- /dev/null
++++ b/tools/compare_calibration.py
+@@ -0,0 +1,217 @@
++"""Verify the five-case release and prepare workbook inputs."""
++import argparse
++import csv
++from pathlib import Path
++
++import numpy as np
++from scipy.stats import spearmanr
++from threadpoolctl import threadpool_limits
++
++from src.evidence import conditional_probabilities, summarize_model_evidence
++from src.io_utils import digest, object_hash, read, write_json
++from src.model_evaluation import likelihood_for
++from src.posterior import density, normalize, summary
++from src.priors import MODELS, MODEL_PRIOR, default_priors
++from src.pymc_backend.smc_settings import VALID
++from src.time_definition import make_series
++from src.workflow import source_hashes
++from .verify_ms_smc import verify
++
++CASES=("New_Vaal_P10","Dosan","Brienz_R725","Cadia","Allori")
++SEEDS=(930000,930001)
++
++
++def rows(file):
++    with file.open(encoding="utf-8-sig",newline="") as f:
++        return list(csv.DictReader(f))
++
++
++def load_run(path):
++    found=list(path.glob("*/run_*/run_metadata.json"))
++    if len(found)!=1:
++        raise ValueError(f"Expected one archive: {path}; found {len(found)}")
++    return found[0].parent
++
++
++def time_stats(samples,weights,tlast,offset):
++    tf=samples[:,-2]
++    stat=summary(tf,weights,density(tf,weights,tlast,tlast+500.))
++    return dict(lead_mean=stat["mean"]-tlast,lead_median=stat["median"]-tlast,
++        lead_mode=stat["map"]-tlast,lead90_lo=stat["hdi90"][0][0]-tlast,lead90_hi=stat["hdi90"][0][1]-tlast,
++        lead95_lo=stat["hdi95"][0][0]-tlast,lead95_hi=stat["hdi95"][0][1]-tlast,
++        tf_rel_median=stat["median"],tf_original_median=stat["median"]+offset)
++
++
++def historic(old,case,seed,current, audit):
++    old20=old.parent/"MS_SMC_V2.0/verification"/{
++        "New_Vaal_P10":"new_vaal","Allori":"Allori","Dosan":"Dosan","Cadia":"Cadia","Brienz_R725":"Brienz"}[case]
++    ref,=(f.parent for f in old20.glob("*/run_*/run_metadata.json")
++          if "checkpoint_" not in str(f))
++    oldmeta=read(ref/"run_metadata.json")
++    input_keys=("Time_original","S_original","time_relative_d","displacement_relative_m")
++    assert [[float(r[k]) for k in input_keys] for r in rows(ref/"observations.csv")]==[
++           [float(r[k]) for k in input_keys] for r in rows(current/"observations.csv")]
++    root=old.parent/"MS_SMC/validation/mh_comparison"
++    source=root/"runs"/case/"S2"/str(seed)
++    comparison=old/"verification/comparison.json"
++    diagnostic={r["model"]:r for r in read(comparison)["models"]
++                if (r["case"],r["seed"],r["scheme"])==(case,seed,"P0")} if comparison.is_file() else {}
++    results=[]
++    for m in MODELS:
++        path=source/m
++        receipt=read(path/"target.json")
++        ident=receipt["identity"]
++        assert ident["input_sha256"]==audit["sha256"] and ident["observation_sha256"]==oldmeta["observation_sha256"]
++        assert ident["kernel_sha256"]==digest(root/"kernel.py")
++        assert (ident["arm"],ident["draws"],ident["chains"],ident["seed"],ident["threshold"],ident["correlation_threshold"],
++                ident["precise"],ident["cores"],ident["blas_cores"])==("S2",25000,4,seed,.8,.01,False,4,1)
++        assert digest(path/"particles.npz")==receipt["particle_sha256"]
++        with np.load(path/"particles.npz",allow_pickle=False) as f:
++            draws=f["physical"]
++            assert draws.shape[:2]==(4,25000)
++            arr=draws.reshape(-1,draws.shape[-1])
++        vals=[r["log_marginal_likelihood"] for r in receipt["replicates"]]
++        prev=read(ref/"models"/m/"run.json")["targets"]["anchor"]
++        warnings=prev["warnings"] if seed==930000 else (
++            ["REPLICATE_EVIDENCE_SPAN_EXCEEDS_FACTOR_TWO"] if receipt["logZ_range"]>np.log(2) else [])
++        if seed==930001 and m in diagnostic:
++            historical=diagnostic[m]
++            assert abs(historical["logZ"]-receipt["logZ"])<1e-12
++            warnings=historical["warnings"].split(" / ") if historical["warnings"] else []
++        if seed==930000: assert abs(receipt["logZ"]-prev["logZ"])<1e-12
++        results.append((m,receipt,arr,vals,warnings))
++    return results
++
++
++def new_records(run,case,seed):
++    meta=read(run/"run_metadata.json")
++    cfg=read(run/"config_used.json")
++    assert meta["mode"]=="PRODUCTION" and meta["prior_scheme"]=="P0_CALIBRATED_V22"
++    assert meta["prior_sha256"]==object_hash(default_priors())
++    sampling=cfg["smc_sampling"]
++    assert [sampling[k] for k in ("draws","chains","cores","threshold","correlation_threshold","seed_base","blas_cores")]==[
++        25000,4,4,.8,.01,seed,1]
++    assert cfg["performance"]["smc_max_parallel_targets"]==3
++    active=source_hashes()
++    saved=meta["source_hashes"]
++    assert active.keys()==saved.keys()
++    differences={source for source in active if saved[source]!=active[source]}
++    if meta.get("finalization_validation_source_sha256"):
++        assert differences=={"src/evidence.py"} and meta["finalization_validation_source_sha256"]==active["src/evidence.py"]
++    else:
++        assert not differences,differences
++    assert verify(run)["mode"]=="PRODUCTION"
++    results=[]
++    for m in MODELS:
++        p=run/"models"/m
++        r=read(p/"run.json")["targets"]["anchor"]
++        if r["attempt"]!=1 or r["draws"]!=25000 or r["chains"]!=4 or r["status"] not in VALID:
++            raise ValueError(f"Non-comparable production receipt {case}/{seed}/{m}: {r['status']} attempt {r['attempt']}")
++        with np.load(p/"weighted_posterior.npz",allow_pickle=False) as f: arr=f["samples"]
++        results.append((m,r,arr,[x["log_marginal_likelihood"] for x in r["replicates"]],r["warnings"]))
++    return results,meta
++
++
++def evidence_rows(result,case,seed,scheme,audit):
++    scores={m:r["logZ"] for m,r,*_ in result}
++    p=conditional_probabilities(scores,MODEL_PRIOR)
++    receipt={m:dict(status="SMC_COMPLETED_APPROXIMATE",targets={"anchor":r}) for m,r,*_ in result}
++    intervals={r["model"]:r for r in summarize_model_evidence(receipt,MODEL_PRIOR,seed)}
++    for m,r,x,vals,warnings in result:
++        if m=="PLS":
++            a,shape,tf=x[:,:3].T
++            logB=(np.log(a)-np.log(-shape)-shape*np.log(tf) if scheme=="P0_CALIBRATED_V22" else np.log(a))
++            logK=(np.log(a) if scheme=="P0_CALIBRATED_V22" else logB+np.log(-shape)+shape*np.log(tf))
++            corr=dict(pls_logB_m=float(spearmanr(logB,shape).statistic),pls_logK_m=float(spearmanr(logK,shape).statistic),
++                      pls_logK_logB=float(spearmanr(logK,logB).statistic))
++        else:
++            corr=dict(pls_logB_m=None,pls_logK_m=None,pls_logK_logB=None)
++        time=time_stats(x,normalize(np.full(len(x),1/len(x))),audit["t_last"],audit["T0"])
++        ci=intervals[m]
++        yield dict(case=case,seed=seed,scheme=scheme,model=m,logZ=r["logZ"],logZ_range=r["logZ_range"],
++                   rse=r["evidence_rse"],chain1=vals[0],chain2=vals[1],chain3=vals[2],chain4=vals[3],
++                   prob=p[m],ci_lo=ci["weight_interval95"][0],ci_hi=ci["weight_interval95"][1],
++                   winner_freq=ci["weight_winner_frequency"],winner=max(p,key=p.get),
++                   seconds=r.get("sampler_seconds",r.get("seconds")),warn=" / ".join(warnings),**time,**corr)
++
++
++def independent(ref_root,evidences):
++    for model in MODELS:
++        path=ref_root/f"{model}.json"
++        if not path.is_file(): continue
++        raw=read(path)
++        row=raw[model] if model in raw else raw
++        rounds=row.get("reference_rounds",row.get("estimates"))
++        last=rounds[-1]
++        z=last["logZ"]
++        stable=row["verdict"]=="REFERENCE_STABLE"
++        spread=last.get("range",abs(z-rounds[-2]["logZ"]) if len(rounds)>1 else None)
++        for seed in SEEDS:
++            obs=next((r for r in evidences if (r["case"],r["scheme"],r["seed"],r["model"])==
++                      ("New_Vaal_P10","P0_CALIBRATED_V22",seed,model)),None)
++            error=None if obs is None else abs(z-obs["logZ"])
++            verdict="INCONCLUSIVE" if not stable else "PENDING" if error is None else "PASS" if error<=.3 else "FAIL"
++            yield dict(model=model,seed=seed,ref=z,ref_status=row["verdict"],spread=spread,verdict=verdict,
++                       smc=None if obs is None else obs["logZ"],error=error,
++                       chain_span=None if obs is None else obs["logZ_range"],
++                       seconds=row.get("seconds",sum(r.get("seconds",0.) for r in rounds)))
++
++
++def main():
++    cli=argparse.ArgumentParser(description=__doc__)
++    cli.add_argument("--old-project",type=Path,default=Path("../MS_SMC_V2.1"))
++    cli.add_argument("--verification",type=Path,default=Path("verification"))
++    cli.add_argument("--partial",action="store_true")
++    args=cli.parse_args()
++    out=args.verification
++    scores=[]
++    states=[]
++    params=[]
++    boundaries=[]
++    with threadpool_limits(limits=1,user_api="blas"):
++        for case in CASES:
++            for seed in SEEDS:
++                maybe=list((out/"formal"/str(seed)/case).glob("*/run_*/run_metadata.json"))
++                if args.partial and (not maybe or read(maybe[0])["status"]!="ALL_MODELS_PASSED"): continue
++                final=load_run(out/"formal"/str(seed)/case)
++                audit=read(final/"data_audit.json")
++                new,meta=new_records(final,case,seed)
++                prior="P0_CALIBRATED_V22"
++                states.append(dict(case=case,seed=seed,n=audit["n"],status=meta["status"],quality=meta["sampling_status"],
++                                   winner=meta["best_model"],seconds=meta["smc_seconds"]))
++                records=list(evidence_rows(new,case,seed,prior,audit))
++                if case in ("New_Vaal_P10","Allori","Dosan"):
++                    obs=rows(final/"observations.csv")
++                    data=make_series([float(r["Time_original"]) for r in obs],
++                                     [float(r["S_original"]) for r in obs],audit["input_unit"])
++                    points=next(r[2] for r in new if r[0]=="HAY")
++                    record=next(r for r in records if r["model"]=="HAY")
++                    ll=likelihood_for("HAY",data,default_priors())(points)
++                    record["peak_logL"]=float(ll.max())
++                scores.extend(records)
++                if args.old_project.exists():
++                    scores.extend(evidence_rows(historic(args.old_project,case,seed,final,audit),case,seed,"P0_V21",audit))
++                for r in rows(final/"parameter_posterior_summary.csv"):
++                    params.append(dict(case=case,seed=seed,model=r["model"],parameter=r["parameter"],role=r["parameter_role"],
++                        mean=float(r["mean"]),median=float(r["median"]),mode=float(r["map"]),hdi90=r["hdi90"],hdi95=r["hdi95"]))
++                for r in rows(final/"prior_boundary_diagnostics.csv"):
++                    boundaries.append(dict(case=case,seed=seed,model=r["model"],parameter=r["parameter"],window=r["window"],
++                        lower=float(r["lower_mass"]),upper=float(r["upper_mass"]),flag=r["boundary_flag"]))
++    seeds=[]
++    for case in CASES:
++        for scheme in ("P0_V21","P0_CALIBRATED_V22"):
++            a,b=([r for r in scores if (r["case"],r["scheme"],r["seed"])==(case,scheme,seed)] for seed in SEEDS)
++            if a and b:
++                seeds.append(dict(case=case,scheme=scheme,winner0=a[0]["winner"],winner1=b[0]["winner"],
++                                  tv=sum(abs(x["prob"]-y["prob"]) for x,y in zip(a,b,strict=True))/2))
++    pred=[]
++    for r in rows(out/"prior_predictive_full/aggregate.csv"):
++        pred.append({k:float(x) if k not in ("scheme","model") else x for k,x in r.items() if x!=""})
++    refs=list(independent(out/"reference",scores))
++    write_json(out/"comparison.json",dict(states=states,scores=scores,seeds=seeds,predictive=pred,
++               references=refs,params=params,boundaries=boundaries))
++    print(len(states),"V2.2 formal runs,",len(scores),"model rows incl. V2.1,",len(refs),"reference comparisons")
++
++
++if __name__=="__main__":
++    main()
+--- a/tools/compare_priors.py
++++ /dev/null
+@@ -1,190 +0,0 @@
+-"""Compare new P3 production with optional compatible historical S2 archives."""
+-import argparse
+-from pathlib import Path
+-import numpy as np
+-from threadpoolctl import threadpool_limits
+-
+-from src.evidence import conditional_probabilities, summarize_model_evidence
+-from src.io_utils import digest, object_hash, read, write_json, require
+-from src.posterior import density, normalize, summary
+-from src.posterior_diagnostics import posterior_boundary
+-from src.posterior_modes import marginal_modes
+-from src.priors import MODELS, CasePrior, default_priors
+-from src.pymc_backend.smc_settings import COMPLETED, METHOD
+-from tools.verify_ms_smc import verify
+-
+-CASES=("New_Vaal_P10","Dosan","Brienz_R725","Cadia","Allori")
+-SEEDS=(930000,930001)
+-
+-
+-@threadpool_limits.wrap(limits=1, user_api="blas")
+-def load_model(folder, model, prior, audit):
+-    receipt=read(folder/"target.json")
+-    require(digest(folder/"particles.npz")==receipt.get("particles_sha256",receipt.get("particle_sha256")),
+-            "Particle integrity")
+-    warnings=receipt.get("warnings",[])
+-    evidence={k:receipt[k] for k in ("logZ","logZ_range","evidence_rse","replicates")}
+-    posterior={}
+-    boundaries=[]
+-    with np.load(folder/"particles.npz",allow_pickle=False) as stream:
+-        unit=stream["unit"]
+-        physical=stream["physical"]
+-        names=stream["names"].tolist()
+-    require(physical.shape==unit.shape==(4,25000,len(names)), "Particle shape differs")
+-    theta=physical.reshape(-1,len(names))
+-    require(prior.contains(theta).all() and np.allclose(theta,prior(unit.reshape(theta.shape)),rtol=1e-9,atol=1e-12),
+-            "Particles differ from the comparable prior")
+-    if "warnings" not in receipt:
+-        # Historical S2 diagnostics contain the data required by the production warning rules.
+-        if any(r["initial_support_fraction"]<1. for r in evidence["replicates"]):
+-            warnings.append("INITIAL_SUPPORT_REJECTIONS")
+-        if evidence["logZ_range"]>np.log(2):
+-            warnings.append("REPLICATE_EVIDENCE_SPAN_EXCEEDS_FACTOR_TWO")
+-        if min(len(np.unique(group,axis=0))/len(group) for group in physical)<.1:
+-            warnings.append("LOW_FINAL_PARTICLE_DIVERSITY")
+-        if any(row["omission_flag"] for row in marginal_modes(unit,unit.reshape(theta.shape))):
+-            warnings.append("MULTIMODAL_LIMITATION_CONFIRMED")
+-    evidence["warnings"]=warnings
+-    domains=prior.domains()
+-    weights=normalize(np.full(len(theta),1/len(theta)))
+-    for i,name in enumerate(names):
+-        x=theta[:,i]
+-        kind=prior.specifications[i][0]
+-        bd=posterior_boundary(model,name,x,weights,domains[name],
+-                              kind="conditional_b_marginal_support" if model=="MLOG" and name=="b" else kind)
+-        boundaries.append(bd)
+-        if name in ("tf","sigma"):
+-            stat=summary(x,weights,density(x,weights,*domains[name]))
+-            posterior[name]={k:stat[k] for k in ("mean","median","map","hdi90","hdi95")}
+-    if model=="MLOG":
+-        kind="conditional_uniform_cdf" if prior.specifications[1][0].endswith("_uniform") else "conditional_loguniform_cdf"
+-        boundaries.append(posterior_boundary(model,"q|a,tf",prior.coordinates(theta)[:,1],weights,(0.,1.),kind=kind))
+-    for axis,shift in (("original_tf",audit["T0"]),("remaining_tf",-audit["t_last"])):
+-        posterior[axis]={k: ([[q+shift for q in v[0]]] if k.startswith("hdi") else v+shift)
+-                         for k,v in posterior["tf"].items()}
+-    return receipt,evidence,posterior,boundaries
+-
+-
+-def main():
+-    cli=argparse.ArgumentParser(description=__doc__)
+-    cli.add_argument("--history",type=Path)
+-    cli.add_argument("--history-kernel",type=Path)
+-    cli.add_argument("--p0-release",type=Path)
+-    cli.add_argument("--root",type=Path,default=Path("verification"))
+-    cli.add_argument("--output",type=Path,default=Path("verification/comparison.json"))
+-    cli.add_argument("--partial",action="store_true")
+-    args=cli.parse_args()
+-    rows=[]; status=[]; gaps=[]; parameters=[]; boundaries=[]
+-    for case in CASES:
+-        for seed in SEEDS:
+-            case_root=args.root/f"P3_{seed}"/case
+-            found=list(case_root.rglob("run_metadata.json"))
+-            if not found or (args.partial and read(found[0])["status"]=="SMC_RUNNING"):
+-                if not args.partial:
+-                    raise ValueError(f"P3 archive missing: {case}/{seed}")
+-                status.append(dict(case=case,seed=seed,scheme="P3",status="PENDING"))
+-                continue
+-            meta_path,=found
+-            run=meta_path.parent
+-            meta=read(meta_path)
+-            audit=read(run/"data_audit.json")
+-            cfg=read(run/"config_used.json")
+-            official=meta["status"]=="ALL_MODELS_PASSED"
+-            if official:
+-                verify(run)
+-            status.append(dict(case=case,seed=seed,scheme="P3",status=meta["status"],
+-                               winner=meta.get("best_model"),seconds=meta.get("smc_seconds"),
+-                               quality=meta.get("sampling_status")))
+-            for scheme in ("P3","P0"):
+-                if scheme=="P0" and (args.history is None or args.history_kernel is None):
+-                    gaps.append(dict(case=case,seed=seed,reason="未提供经核验的 S2 归档"))
+-                    continue
+-                priors=cfg["priors"] if scheme=="P3" else default_priors()
+-                if scheme=="P3" and not official:
+-                    continue
+-                batch=[]; runs={}; pending_parameters=[]; pending_boundaries=[]
+-                for model in MODELS:
+-                    if scheme=="P3":
+-                        active=read(run/"models"/model/"run.json")["targets"]["anchor"]
+-                        folder=run/"models"/model/"smc_runs"/"anchor"/f"attempt_{active['attempt']:02d}"
+-                    else:
+-                        folder=args.history/case/"S2"/str(seed)/model
+-                        if not (folder/"target.json").exists():
+-                            gaps.append(dict(case=case,seed=seed,reason=f"S2 缺少 {model}"))
+-                            break
+-                        prior_record=read(folder/"target.json")
+-                        i=prior_record["identity"]
+-                        current=read(run/"models"/model/"run.json")["targets"]["anchor"]
+-                        ref_sha=i.get("kernel_sha256")
+-                        require(ref_sha==digest(args.history_kernel) and i["observation_sha256"]==meta["observation_sha256"]
+-                                and i["input_sha256"]==audit["sha256"] and i["seed_exact"]==[str(x) for x in current["seed_block"]]
+-                                and (i["arm"],i["case"],i["model"],i["seed"])==("S2",case,model,seed)
+-                                and (i["draws"],i["chains"],i["cores"],i["blas_cores"],i["threshold"],
+-                                     i["correlation_threshold"],i["precise"])==(25000,4,4,1,.8,.01,False)
+-                                and prior_record["status"]=="COMPLETE",
+-                                f"Historical S2 identity mismatch: {case} / {seed} / {model}")
+-                    prior=CasePrior.build(model,audit["t_last"],priors)
+-                    rec,ev,post,bd=load_model(folder,model,prior,audit)
+-                    if scheme=="P3":
+-                        require(rec["prior_sha256"]==object_hash(priors) and rec["method"]==METHOD,"P3 identity differs")
+-                    if scheme=="P0" and seed==930000 and args.p0_release:
+-                        folder_id={"New_Vaal_P10":"new_vaal","Dosan":"Dosan","Brienz_R725":"Brienz","Cadia":"Cadia","Allori":"Allori"}[case]
+-                        meta_old,=(x for x in (args.p0_release/folder_id).rglob("run_metadata.json") if "checkpoint_" not in str(x))
+-                        previous=read(meta_old.parent/"models"/model/"run.json")["targets"]["anchor"]
+-                        require(abs(previous["logZ"]-ev["logZ"])<1e-12,"S2 does not reproduce V2.0 P0")
+-                        ev["warnings"]=previous["warnings"]
+-                    runs[model]=dict(status=COMPLETED,targets={"anchor":ev})
+-                    key=dict(case=case,scheme=scheme,seed=seed,model=model)
+-                    batch.append(dict(**key,logZ=ev["logZ"],range=ev["logZ_range"],rse=ev["evidence_rse"],
+-                                      seconds=rec.get("sampler_seconds",rec.get("seconds")),warnings=" / ".join(ev["warnings"])))
+-                    for coordinate,stat in post.items():
+-                        pending_parameters.append(dict(**key,coordinate=coordinate,mean=stat["mean"],
+-                            median=stat["median"],mode=stat["map"],hdi90_lo=stat["hdi90"][0][0],hdi90_hi=stat["hdi90"][0][1],
+-                            hdi95_lo=stat["hdi95"][0][0],hdi95_hi=stat["hdi95"][0][1]))
+-                    pending_boundaries.extend({**key,**x} for x in bd)
+-                if len(batch)!=len(MODELS):
+-                    continue
+-                weights=conditional_probabilities({r["model"]:r["logZ"] for r in batch},priors["model_probabilities"])
+-                for r,e in zip(batch,summarize_model_evidence(runs,priors["model_probabilities"],seed),strict=True):
+-                    r.update(p=weights[r["model"]],boot_lo=e["weight_interval95"][0],boot_hi=e["weight_interval95"][1],
+-                             winner_freq=e["weight_winner_frequency"])
+-                rows.extend(batch)
+-                parameters.extend(pending_parameters)
+-                boundaries.extend(pending_boundaries)
+-                if scheme=="P0":
+-                    status.append(dict(case=case,seed=seed,scheme=scheme,status="历史 S2",
+-                                       winner=max(weights,key=weights.get),seconds=None,quality="历史可比"))
+-    pairs=[]
+-    for case in CASES:
+-        for scheme in ("P0","P3"):
+-            a,b=([x for x in rows if (x["case"],x["scheme"],x["seed"])==(case,scheme,seed)] for seed in SEEDS)
+-            pairs.append(dict(case=case,scheme=scheme,
+-                              winner0=max(a,key=lambda r:r["p"])["model"] if a else None,
+-                              winner1=max(b,key=lambda r:r["p"])["model"] if b else None,
+-                              tv=sum(abs(x["p"]-y["p"]) for x,y in zip(a,b,strict=True))/2 if a and b else None))
+-    refs=[]
+-    for fn in ("qmc_new_vaal","qmc_new_vaal_integrated","qmc_new_vaal_importance"):
+-        file=args.root/fn/"comparison.json"
+-        if file.exists():
+-            for model,r in read(file).items():
+-                last=r["reference_rounds"][-1]
+-                refs.append(dict(model=model,method=fn,status=r["verdict"],estimate=last["logZ"],variation=last["range"]))
+-    for f in sorted((args.root/"qmc_ridge").glob("*.json")):
+-        ridge=read(f); a=ridge["estimates"]
+-        diff=abs(a[-1]["logZ"]-a[-2]["logZ"]) if len(a)>=2 else None
+-        refs.append(dict(model=ridge["model"],method="P3 脊线求积",estimate=a[-1]["logZ"],variation=diff,
+-                         status="网格收敛" if len(a)>=3 and diff<=.1 else "INCONCLUSIVE"))
+-    hay=args.root/"qmc_hay_rqmc.json"
+-    if hay.exists():
+-        rr=read(hay)["results"]
+-        last=rr[-1]
+-        good=last["logz_span"]<=.1 and abs(last["logz"]-rr[-2]["logz"])<=.1
+-        refs.append(dict(model="HAY",method="P3 HAY 脊线重要性抽样",estimate=last["logz"],
+-                         variation=last["logz_span"],status="REFERENCE_STABLE" if good else "INCONCLUSIVE"))
+-    write_json(args.output,dict(runs=status,models=rows,posteriors=parameters,boundaries=boundaries,
+-                                seeds=pairs,gaps=gaps,references=refs))
+-    print(len(status),"runs",len(rows),"comparable model rows",len(gaps),"missing pairs")
+-
+-
+-if __name__=="__main__":
+-    main()
+--- /dev/null
++++ b/tools/finalize_v22_trial.py
+@@ -0,0 +1,66 @@
++"""Finalize the two V2.2 New Vaal trials after the derived-B archive check was fixed."""
++import argparse
++from datetime import datetime, timezone
++from pathlib import Path
++
++from src.evidence import FORMAL_CASE_STATUS, published_evidence_verified
++from src.io_utils import digest, read, require, write_json
++from src.priors import MODELS
++from src.report import publish
++from src.time_definition import make_series
++from src.workflow import _progress, protect_checkpoint_directory, record, source_hashes, write_hashes
++from .compare_calibration import load_run, rows
++from .verify_ms_smc import verify
++
++
++def finalize(output):
++    output=output.resolve()
++    with protect_checkpoint_directory(output):
++        meta_path=output/"run_metadata.json"
++        meta=read(meta_path)
++        if meta["status"]==FORMAL_CASE_STATUS:
++            return verify(output)
++        cfg=read(output/"config_used.json")
++        audit=read(output/"data_audit.json")
++        checked=source_hashes()
++        sampled=meta["source_hashes"]
++        diff={key for key in checked if sampled[key]!=checked[key]}
++        require(meta["status"]=="SMC_RUNNING" and meta["case_name"].endswith("_P10")
++                and checked.keys()==sampled.keys() and diff=={"src/evidence.py"},
++                "Only the pre-fix V2.2 New Vaal publication may be finalized here")
++        data_in=rows(output/"observations.csv")
++        data=make_series([float(r["Time_original"]) for r in data_in],
++                         [float(r["S_original"]) for r in data_in],audit["input_unit"])
++        runs={m:read(output/"models"/m/"run.json") for m in MODELS}
++        receipt_paths=[(output/"models"/m/"smc_runs"/"anchor"/"attempt_01"/name)
++                       for m in MODELS for name in ("target.json","particles.npz")]
++        prior_hashes={f:digest(f) for f in receipt_paths}
++        write_json(output/"publication_before_fix.json",meta)
++        rebuilt=publish(output,data,audit,runs,cfg,meta)
++        measured=read(output/"sampling_timing.json")
++        meta.update(rebuilt,**{k:v for k,v in measured.items() if k!="models"},
++                    completed_utc=datetime.now(timezone.utc).isoformat(),
++                    finalization_validation_source_sha256=checked["src/evidence.py"],
++                    finalization_note="Original particles and SMC receipts retained; derived-B archive check was corrected.")
++        require(all(digest(f)==sha for f,sha in prior_hashes.items()),"Sampler archives changed")
++        require(published_evidence_verified(output,meta),"Recovered publication did not verify")
++        write_json(meta_path,meta)
++        _progress(output,"FINISHED",runs)
++        with (output/"FINAL_REPORT.md").open("a",encoding="utf8") as stream:
++            stream.write(f"\n原采样墙钟 {measured['smc_seconds']:.3f} 秒。"
++                         "修复派生 B 归档校验后重新核验原始收据。\n")
++        record(output,"Validated original draws after fixing derived-B archive validation")
++        write_hashes(output)
++    return verify(output)
++
++
++def main():
++    ap=argparse.ArgumentParser(description=__doc__)
++    ap.add_argument("roots",nargs="+",type=Path)
++    args=ap.parse_args()
++    for root in args.roots:
++        print(root,finalize(load_run(root)),flush=True)
++
++
++if __name__=="__main__":
++    main()
+--- /dev/null
++++ b/tools/hay_diagnostics.py
+@@ -0,0 +1,137 @@
++"""HAY time-profile and independent-population posterior diagnostics."""
++import argparse
++from pathlib import Path
++from time import perf_counter
++
++import numpy as np
++from scipy.optimize import minimize_scalar
++from scipy.stats import spearmanr
++
++from src.case_data import prepare_cases
++from src.configuration import read_config
++from src.figures import plt,save_png
++from src.io_utils import read, table, write_json
++from src.models import PREDICT
++from src.priors import transform_for_case
++from .ridge_reference import LinearRidge
++
++
++def profiles(output, focus=None):
++    cfg=read_config()
++    tests=(("New_Vaal_P10","New Vaal露天煤矿边坡","P10"),("Allori","Allori","Sheet1"),("Dosan","Dosan","Sheet1"))
++    for name,short,sheet in tests:
++        if focus is not None and name!=focus:
++            continue
++        start=perf_counter()
++        cfg["paths"].update(input_files=[f"examples/{short}_最终加速阶段.xlsx"],sheet_names=[sheet])
++        cases,errors=prepare_cases(cfg)
++        if errors: raise ValueError(errors)
++        _,data,audit,_=cases[0]
++        ridge=LinearRidge("HAY",data,cfg["priors"])
++        q=np.linspace(0.,1.,272)
++        grid=np.unique(np.r_[np.geomspace(max(1e-8,np.spacing(data.T_last_original)*8),499.999999,210),
++                             np.linspace(1.,499.999999,140)])
++        def at_lead(lead):
++            ll=np.log(lead)
++            def profile(qval):
++                ss,reciprocal,_,_=ridge.regression(qval,ll)
++                sigma=np.clip(np.sqrt(ss[0]/ridge.n),*ridge.sigma)
++                z=-.5*ridge.n*np.log(2*np.pi)-ridge.n*np.log(sigma)-ss[0]/(2*sigma**2)
++                return float(z),float(1/reciprocal[0]),float(sigma)
++            initial=np.array([profile(x)[0] for x in q])
++            peaks=np.flatnonzero((initial[1:-1]>=initial[:-2])&(initial[1:-1]>=initial[2:]))+1
++            fit=[(int(np.argmax(initial)),float(q[np.argmax(initial)]),True)]
++            for i in sorted(peaks,key=lambda j:initial[j],reverse=True)[:8]:
++                opt=minimize_scalar(lambda x:-profile(x)[0],bounds=(q[i-1],q[i+1]),method="bounded",
++                                    options={"xatol":1e-13})
++                fit.append((int(i),float(opt.x),bool(opt.success)))
++            _,best,ok=max(fit,key=lambda item:profile(item[1])[0])
++            score,b,sigma=profile(best)
++            phys=ridge.f.prior([best,.5,.5,.5])[0]
++            return dict(lead_d=lead,profile_logL=score,a=phys,b=b,sigma=sigma,optimizer_ok=ok,
++                             starts=len(fit)-1,converged=sum(r[2] for r in fit[1:]),
++                             a_boundary=bool(best==0. or best==1.),
++                             b_boundary=bool(np.isclose(b,.1,rtol=1e-8) or np.isclose(b,1000.,rtol=1e-8)),
++                             sigma_boundary=bool(sigma==ridge.sigma[0] or sigma==ridge.sigma[1]))
++        rows=[at_lead(t) for t in grid]
++        peak_index=int(np.argmax([r["profile_logL"] for r in rows]))
++        if 0<peak_index<len(grid)-1:
++            lo,hi=grid[peak_index-1],grid[peak_index+1]
++            extra=np.unique(np.r_[np.geomspace(lo,hi,45),grid])
++            known={r["lead_d"]:r for r in rows}
++            rows=[known[t] if t in known else at_lead(t) for t in extra]
++            grid=extra
++        peak=max(rows,key=lambda r:r["profile_logL"])
++        for r in rows: r["delta_logL"]=r["profile_logL"]-peak["profile_logL"]
++        supported=[r["lead_d"] for r in rows if r["delta_logL"]>=-2]
++        table(output/f"{name}_profile.csv",rows)
++        write_json(output/f"{name}_profile.json",dict(file_sha=audit["sha256"],peak=peak,
++                   plateau_span=[min(supported),max(supported)],count=len(rows),seconds=perf_counter()-start,
++                   converged=sum(r["converged"] for r in rows),starts=sum(r["starts"] for r in rows)))
++        fig,axes=plt.subplots(2,1,figsize=(7,5.4),sharex=True,layout="constrained")
++        axes[0].set(xscale="log",ylabel="Profile logL minus maximum",title=f"{name} · HAY")
++        axes[0].plot(grid,[r["delta_logL"] for r in rows],color="#0b6070")
++        axes[0].axhline(-2,color="#954526",ls="--",lw=.8)
++        axes[1].plot(grid,[r["b"] for r in rows],color="#694689")
++        axes[1].set(xscale="log",yscale="log",ylabel="Profile b (1/m)",xlabel="Lead time (d)")
++        save_png(fig,output/f"{name}_profile.png")
++        print(name,peak,"nearly maximal span",min(supported),max(supported),flush=True)
++
++
++def posterior(root,output):
++    for archive in sorted(root.glob("**/run_metadata.json")):
++        meta=read(archive)
++        if meta["status"]!="ALL_MODELS_PASSED" or meta["case_name"] not in {
++            "New Vaal露天煤矿边坡_P10","Dosan","Allori"}: continue
++        run=archive.parent
++        model_dir=run/"models/HAY"
++        with np.load(model_dir/"weighted_posterior.npz",allow_pickle=False) as f:
++            theta=f["samples"]
++            group=f["replicate_id"]
++        a,b,tf,sigma=theta.T
++        lead=tf-read(run/"data_audit.json")["t_last"]
++        coord={"log(a)":np.log(a),"log(b)":np.log(b),"Lead time (d)":lead}
++        key=f"{meta['case_name']}_{meta['sampler_config']['seed_base']}"
++        derived=np.column_stack((a*tf,a*lead,-a*tf-np.log(b)))
++        corr={}
++        combos=(("log(a)","log(b)"),("log(b)","Lead time (d)"),("log(a)","Lead time (d)"))
++        fig,axx=plt.subplots(2,3,figsize=(10,6),layout="constrained")
++        for chain in np.unique(group):
++            rows=np.flatnonzero(group==chain)
++            for j,(label,x) in enumerate(coord.items()):
++                axx[0,j].hist(x[rows],bins=48,density=True,histtype="step",label=f"Group {chain}")
++                axx[0,j].set_xlabel(label)
++            for j,(x,y) in enumerate(combos):
++                sel=rows[::25]
++                axx[1,j].scatter(coord[x][sel],coord[y][sel],s=2,alpha=.12)
++                axx[1,j].set(xlabel=x,ylabel=y)
++        axx[0,0].legend(fontsize=6)
++        fig.suptitle(f"HAY parameter dependence · seed {meta['sampler_config']['seed_base']}")
++        save_png(fig,output/f"{key}.png")
++        for x,y in combos:
++            corr[f"{x} vs {y}"]=dict(pooled=float(spearmanr(coord[x],coord[y]).statistic),
++                groups=[float(spearmanr(coord[x][group==k],coord[y][group==k]).statistic) for k in np.unique(group)])
++        import csv
++        with (run/"prior_boundary_diagnostics.csv").open(encoding="utf-8-sig",newline="") as f:
++            boundaries=[r for r in csv.DictReader(f) if r["model"]=="HAY"]
++        write_json(output/f"{key}.json",dict(case=meta["case_name"],seed=meta["sampler_config"]["seed_base"],
++          spearman=corr,lead_upper_mass_495d=float(np.mean(lead>=495.)),boundaries=boundaries,
++          combinations={k:dict(mean=float(np.mean(col)),median=float(np.median(col)),q025=float(np.quantile(col,.025)),
++                               q975=float(np.quantile(col,.975))) for k,col in zip(("a_tf","a_delta","logC"),derived.T)}))
++
++
++def main():
++    p=argparse.ArgumentParser(description=__doc__)
++    p.add_argument("--output",type=Path,default=Path("verification/hay"))
++    p.add_argument("--posterior-root",type=Path)
++    p.add_argument("--focus-case",choices=("New_Vaal_P10","Allori","Dosan"))
++    args=p.parse_args()
++    args.output.mkdir(parents=True,exist_ok=True)
++    if args.posterior_root:
++        posterior(args.posterior_root,args.output)
++    else:
++        profiles(args.output,args.focus_case)
++
++
++if __name__=="__main__":
++    main()
+--- /dev/null
++++ b/tools/hay_reference_rqmc.py
+@@ -0,0 +1,73 @@
++"""Randomized QMC verification of the narrow HAY amplitude/lead ridge."""
++import argparse
++from time import perf_counter
++
++import numpy as np
++from scipy.optimize import brentq
++from scipy.special import logsumexp
++from scipy.stats import qmc, t as student_t
++
++from src.io_utils import write_json
++from src.configuration import read_config
++from src.case_data import prepare_cases
++from pathlib import Path
++from .ridge_reference import LinearRidge
++
++
++def execute(powers, count):
++    started=perf_counter()
++    cfg=read_config("config/production.yaml")
++    cfg["paths"].update(input_files=["examples/New Vaal露天煤矿边坡_最终加速阶段.xlsx"],sheet_names=["P10"])
++    cases, failures=prepare_cases(cfg)
++    if failures or len(cases)!=1:
++        raise ValueError(failures)
++    _,data,audit,_=cases[0]
++    ridge=LinearRidge("HAY",data,cfg["priors"])
++    optimum=np.asarray([14.6988,.100001,.530453,.0001])
++    q0=float(ridge.f.prior.coordinates(optimum)[0])
++    boundary_q=np.log(np.linspace(12.3,17.1,101)/1e-7)/np.log(1e9)
++    optimum_l=np.log(optimum[-2]-data.t_last)
++    # Fit an importance proposal along the ridge where the profiled reciprocal b reaches its upper bound.
++    upper_amp=ridge.amplitude[1]
++    edges=np.asarray([brentq(lambda v:ridge.regression(q,v)[2][0]-upper_amp,
++                            optimum_l-.35,optimum_l+.35,xtol=1e-13)
++                      for q in boundary_q])
++    output=[]
++    for power in powers:
++        estimates=[]
++        for trial in range(count):
++            u=qmc.Sobol(4,scramble=True,seed=81100+100*power+trial).random_base2(power)
++            q=np.where(u[:,0]<.95,q0+.00027*student_t.ppf(u[:,1],df=4),u[:,1])
++            q_density=.95*student_t.pdf((q-q0)/.00027,df=4)/.00027+.05*((q>0)&(q<1))
++            residual=np.select([u[:,2]<.75,u[:,2]<.85],
++                               [-.04*np.log1p(-u[:,3]),.0007*np.log1p(-u[:,3])],
++                               default=.04+.09*student_t.ppf(u[:,3],df=3))
++            lead_density=(.75/.04*np.exp(-np.maximum(residual,0)/.04)*(residual>=0)
++                          +.10/.0007*np.exp(np.minimum(residual,0)/.0007)*(residual<0)
++                          +.15/.09*student_t.pdf((residual-.04)/.09,df=3))
++            logs=np.interp(q,boundary_q,edges)-residual
++            active=np.flatnonzero((q>0)&(q<1)&(logs>ridge.log_lead_min)&(logs<ridge.log_lead_max))
++            log_weights=np.full(len(u),-np.inf)
++            for indices in np.array_split(active,max(1,len(active)//4096)):
++                qv,lv=q[indices],logs[indices]
++                log_weights[indices]=(ridge.integral_at_leads(qv,lv,48)
++                                      -np.log(q_density[indices])-np.log(lead_density[indices]))
++            s=logsumexp(log_weights)
++            weights=np.exp(log_weights-s)
++            estimates.append(dict(logz=float(s-np.log(len(log_weights))),
++                                  importance_ess=float(1/(weights@weights)),
++                                  max_weight=float(weights.max())))
++        z=np.asarray([x["logz"] for x in estimates])
++        output.append(dict(points=2**power, logz=float(logsumexp(z)-np.log(len(z))),
++                           logz_span=float(np.ptp(z)),replicates=estimates))
++        print(output[-1],flush=True)
++    write_json(Path("verification/reference/HAY_ridge_rqmc.json"),dict(model="HAY",scheme="P0_CALIBRATED_V22",input_sha256=audit["sha256"],
++                      results=output,seconds=perf_counter()-started))
++
++
++if __name__=="__main__":
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--powers",nargs="+",type=int,default=(14,16,18))
++    parser.add_argument("--replicates",type=int,default=6)
++    args=parser.parse_args()
++    execute(args.powers,args.replicates)
+--- /dev/null
++++ b/tools/importance_reference.py
+@@ -0,0 +1,143 @@
++'''Full-support Sobol importance integration for calibrated LOG and MLOG.'''
++import argparse
++from pathlib import Path
++from time import perf_counter
++import numpy as np
++from scipy.special import expit, gammaln, log_expit, logit, logsumexp
++from scipy.stats import chi2,qmc
++from src.case_data import prepare_cases
++from src.configuration import read_config
++from src.io_utils import write_json
++from src.models import PREDICT
++from src.priors import transform_for_case,default_priors
++from src.time_definition import original_tf_support
++from .noise_integral import loguniform_sigma_log_integral
++
++class Reference:
++    def __init__(self,model,data,priors):
++        self.model,self.data,self.priors=model,data,priors
++        self.map=transform_for_case(model,data,priors)
++        self.dim=len(self.map.specifications)-1
++        self.amplitude_range=self.map.specifications[0][1:]
++
++    def __call__(self,x):
++        x=np.atleast_2d(x)
++        t=self.map(np.column_stack((expit(x),np.full(len(x),.5))))
++        prediction=PREDICT[self.model](self.data.t[1:],t)
++        ll=loguniform_sigma_log_integral(prediction-self.data.y[1:],*self.priors["sigma"]["bounds_m"])
++        value=ll+np.sum(log_expit(x)+log_expit(-x),axis=1)
++        return np.where(original_tf_support(self.data,t[:,-2]),value,-np.inf)
++
++def hessian(integrand, point):
++    dim = len(point)
++    v = float(integrand(point)[0])
++    h = 1e-4
++    axes = h*np.eye(dim)
++    a = np.empty((dim,dim))
++    for i,u in enumerate(axes):
++        for j,w in enumerate(axes):
++            if i==j:
++                a[i,j] = (-float(integrand(point+u)[0])-float(integrand(point-u)[0])+2*v)/h**2
++            else:
++                a[i,j] = (-float(integrand(point+u+w)[0])+float(integrand(point+u-w)[0])
++                          +float(integrand(point-u+w)[0])-float(integrand(point-u-w)[0]))/(4*h*h)
++    eig,vec = np.linalg.eigh(a)
++    return (vec*(1/np.maximum(eig,.03)))@vec.T
++
++
++def proposals(integrand, centers):
++    components = []
++    for center in centers[:12]:
++        scale = hessian(integrand,center)
++        components.extend((center,scale*s**2) for s in (.75,2.,6.))
++    dim = integrand.dim
++    components.append((np.zeros(dim),np.diag([36.]*(dim-1)+[64.])))
++    return components
++
++
++def integrate(f, components, power, seed):
++    df = 4
++    cholesky = [np.linalg.cholesky(s) for c,s in components]
++    inv_factor = [np.linalg.inv(c) for c in cholesky]
++    log_norm = [gammaln((df+f.dim)/2)-gammaln(df/2)-f.dim/2*np.log(df*np.pi)
++                -np.log(np.diag(c)).sum() for c in cholesky]
++    unit = qmc.Sobol(f.dim+2,scramble=True,seed=seed).random_base2(power)
++    which = np.minimum((unit[:,0]*len(components)).astype(int),len(components)-1)
++    from scipy.special import ndtri
++    norm = ndtri(unit[:,1:-1])
++    rad = np.sqrt(df/chi2.ppf(unit[:,-1],df))
++    x = np.empty((len(unit),f.dim))
++    for i,(centre,shape) in enumerate(components):
++        selected = which==i
++        x[selected] = centre+(norm[selected]@cholesky[i].T)*rad[selected,None]
++    terms = np.empty(len(unit))
++    for sl in np.array_split(np.arange(len(unit)),max(1,len(unit)//8192)):
++        part = x[sl]
++        lp = np.stack([normalizer-(df+f.dim)/2*np.log1p(
++            np.sum(((part-c)@inv.T)**2,axis=1)/df)
++            for (c,_),inv,normalizer in zip(components,inv_factor,log_norm,strict=True)])
++        proposal = logsumexp(lp,axis=0)-np.log(len(components))
++        terms[sl] = f(part)-proposal
++    z = logsumexp(terms)
++    w = np.exp(terms-z)
++    return dict(logz=float(z-np.log(len(x))), importance_ess=float(1/(w@w)),
++                max_normalized_weight=float(w.max()))
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("output",type=Path)
++    parser.add_argument("--model",required=True,choices=("LOG","MLOG","HAY","PLS","MVIF"))
++    args=parser.parse_args()
++    cfg=read_config("config/production.yaml")
++    cfg["paths"].update(input_files=["examples/New Vaal露天煤矿边坡_最终加速阶段.xlsx"],sheet_names=["P10"])
++    cases,failures=prepare_cases(cfg)
++    if failures or len(cases)!=1:
++        raise ValueError(failures)
++    _,data,audit,_=cases[0]
++    results={}
++    for model in (args.model,):
++        started=perf_counter()
++        from scipy.optimize import minimize
++        f=Reference(model,data,cfg["priors"])
++        starts=qmc.Sobol(f.dim,scramble=True,seed=45201).random_base2(14)
++        samples=logit(np.clip(starts,1e-12,1-1e-12))
++        samples[:,-1]-=4.
++        known={
++            "LOG":[[.01,.17,.001]],
++            "MLOG":[[.015,.15,.167,.00009],[.05,.13,.17,.0001]],
++            "HAY":[[14.6988,.100001,.530453,.0001],[14.7,.102,.53,.0001]],
++            "PLS":[[.033,-4.99999,.502985,.0001888]],
++            "MVIF":[[10.,.9980788,.237931,.000531],[49.9,.99961,.237931,.000531]],
++        }
++        for row in known[model]:
++            try: samples=np.vstack((samples,logit(f.map.coordinates(np.array(row))[:-1])))
++            except ValueError: pass
++        values=np.concatenate([f(x) for x in np.array_split(samples,16)])
++        centers=[]
++        candidates=list(np.argsort(values)[-22:][::-1])
++        candidates.extend(range(len(samples)-len(known[model]),len(samples)))
++        for index in dict.fromkeys(candidates):
++            op=minimize(lambda x:-float(f(x)[0]),samples[index],method="Nelder-Mead",
++                        options={"maxiter":600,"xatol":1e-8})
++            if np.isfinite(op.fun) and not any(np.linalg.norm(op.x-y)<.18 for y in centers):
++                centers.append(op.x)
++        proposals_used=proposals(f,centers[:5])
++        print("centers",[[x.tolist(),float(f(x)[0])] for x in centers],flush=True)
++        runs=[]
++        for power in (15,17,19):
++            batch=[integrate(f,proposals_used,power,4518+j) for j in range(6)]
++            z=np.array([r["logz"] for r in batch])
++            runs.append(dict(power=power,logZ=float(logsumexp(z)-np.log(len(z))),range=float(np.ptp(z)),
++                             replicates=batch))
++        stable=runs[-1]["range"]<=.1 and abs(runs[-1]["logZ"]-runs[-2]["logZ"])<=.1
++        results[model]=dict(prior_scheme="P0_CALIBRATED_V22",input_sha256=audit["sha256"],
++                            reference_rounds=runs,seconds=perf_counter()-started,
++                            verdict="REFERENCE_STABLE" if stable else "INCONCLUSIVE")
++        args.output.parent.mkdir(parents=True,exist_ok=True)
++        write_json(args.output,results)
++        print(model,runs[-1]["logZ"],runs[-1]["range"],results[model]["verdict"],flush=True)
++
++
++if __name__=="__main__":
++    main()
+--- /dev/null
++++ b/tools/noise_integral.py
+@@ -0,0 +1,20 @@
++"""Normalized noise integral for independent evidence validation."""
++import numpy as np
++from scipy.special import gammainc, gammaincc, gammaln
++
++
++def loguniform_sigma_log_integral_ss(ss,n,lo,hi):
++    k=n/2
++    s=np.asarray(ss,dtype=float)/2
++    small,large=s/hi**2,s/lo**2
++    mass=np.where(small<k,gammainc(k,large)-gammainc(k,small),
++                  gammaincc(k,small)-gammaincc(k,large))
++    with np.errstate(divide="ignore",invalid="ignore"):
++        const=-n/2*np.log(2*np.pi)-np.log(np.log(hi/lo))
++        value=const+gammaln(k)-k*np.log(s)+np.log(mass)-np.log(2.)
++        at_zero=const-n*np.log(lo)+np.log1p(-(lo/hi)**n)-np.log(n)
++    return np.where(large<1e-12,at_zero,np.where(np.isfinite(value),value,-np.inf))
++
++
++def loguniform_sigma_log_integral(residual,lo,hi):
++    return loguniform_sigma_log_integral_ss(np.sum(residual**2,axis=1),residual.shape[1],lo,hi)
+--- a/tools/p3_hay_rqmc.py
++++ /dev/null
+@@ -1,73 +0,0 @@
+-"""Randomized QMC verification of the narrow HAY amplitude/lead ridge."""
+-import argparse
+-from time import perf_counter
+-
+-import numpy as np
+-from scipy.optimize import brentq
+-from scipy.special import logsumexp
+-from scipy.stats import qmc, t as student_t
+-
+-from src.io_utils import read, write_json
+-from src.configuration import read_config
+-from src.case_data import prepare_cases
+-from pathlib import Path
+-from .p3_ridge_reference import LinearRidge
+-
+-
+-def execute(powers, count):
+-    started=perf_counter()
+-    cfg=read_config("config/production_uniform.yaml")
+-    cfg["paths"].update(input_files=["examples/New Vaal露天煤矿边坡_最终加速阶段.xlsx"],sheet_names=["P10"])
+-    cases, failures=prepare_cases(cfg)
+-    if failures or len(cases)!=1:
+-        raise ValueError(failures)
+-    _,data,audit,_=cases[0]
+-    ridge=LinearRidge("HAY",data,cfg["priors"])
+-    optimum=np.asarray([14.6988,.100001,.530453,.0001])
+-    q0=float(ridge.f.prior.coordinates(optimum)[0])
+-    boundary_q=q0+np.linspace(-.0024,.0024,81)
+-    optimum_l=np.log(optimum[-2]-data.t_last)
+-    # Fit an importance proposal along the ridge where the profiled reciprocal b reaches its upper bound.
+-    upper_amp=ridge.amplitude[1]
+-    edges=np.asarray([brentq(lambda v:ridge.regression(q,v)[2][0]-upper_amp,
+-                            optimum_l-.35,optimum_l+.35,xtol=1e-13)
+-                      for q in boundary_q])
+-    output=[]
+-    for power in powers:
+-        estimates=[]
+-        for trial in range(count):
+-            u=qmc.Sobol(4,scramble=True,seed=81100+100*power+trial).random_base2(power)
+-            q=np.where(u[:,0]<.95,q0+.00008*student_t.ppf(u[:,1],df=4),u[:,1])
+-            q_density=.95*student_t.pdf((q-q0)/.00008,df=4)/.00008+.05*((q>0)&(q<1))
+-            residual=np.select([u[:,2]<.75,u[:,2]<.85],
+-                               [-.04*np.log1p(-u[:,3]),.0007*np.log1p(-u[:,3])],
+-                               default=.04+.09*student_t.ppf(u[:,3],df=3))
+-            lead_density=(.75/.04*np.exp(-np.maximum(residual,0)/.04)*(residual>=0)
+-                          +.10/.0007*np.exp(np.minimum(residual,0)/.0007)*(residual<0)
+-                          +.15/.09*student_t.pdf((residual-.04)/.09,df=3))
+-            logs=np.interp(q,boundary_q,edges)-residual
+-            active=np.flatnonzero((q>0)&(q<1)&(logs>ridge.log_lead_min)&(logs<ridge.log_lead_max))
+-            log_weights=np.full(len(u),-np.inf)
+-            for indices in np.array_split(active,max(1,len(active)//4096)):
+-                qv,lv=q[indices],logs[indices]
+-                log_weights[indices]=(ridge.integral_at_leads(qv,lv,48)
+-                                      -np.log(q_density[indices])-np.log(lead_density[indices]))
+-            s=logsumexp(log_weights)
+-            weights=np.exp(log_weights-s)
+-            estimates.append(dict(logz=float(s-np.log(len(log_weights))),
+-                                  importance_ess=float(1/(weights@weights)),
+-                                  max_weight=float(weights.max())))
+-        z=np.asarray([x["logz"] for x in estimates])
+-        output.append(dict(points=2**power, logz=float(logsumexp(z)-np.log(len(z))),
+-                           logz_span=float(np.ptp(z)),replicates=estimates))
+-        print(output[-1],flush=True)
+-    write_json(Path("verification/qmc_hay_rqmc.json"),dict(model="HAY",scheme="P3",input_sha256=audit["sha256"],
+-                      results=output,seconds=perf_counter()-started))
+-
+-
+-if __name__=="__main__":
+-    parser=argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--powers",nargs="+",type=int,default=(14,16,18))
+-    parser.add_argument("--replicates",type=int,default=6)
+-    args=parser.parse_args()
+-    execute(args.powers,args.replicates)
+--- a/tools/p3_importance_reference.py
++++ /dev/null
+@@ -1,133 +0,0 @@
+-'''Full-support Sobol importance integration for P3 LOG and MLOG.'''
+-import argparse
+-from pathlib import Path
+-import numpy as np
+-from scipy.special import expit, gammaln, log_expit, logsumexp
+-from scipy.stats import chi2,qmc
+-from src.case_data import prepare_cases
+-from src.configuration import read_config
+-from src.io_utils import write_json
+-from src.models import PREDICT
+-from src.priors import transform_for_case,default_priors
+-from src.time_definition import original_tf_support
+-from .validate_evidence import uniform_sigma_log_integral
+-
+-class Reference:
+-    def __init__(self,model,data,priors):
+-        self.model,self.data,self.priors=model,data,priors
+-        self.map=transform_for_case(model,data,default_priors())
+-        self.dim=len(self.map.specifications)-1
+-        self.amplitude_range=self.map.specifications[0][1:]
+-
+-    def __call__(self,x):
+-        x=np.atleast_2d(x)
+-        t=self.map(np.column_stack((expit(x),np.full(len(x),.5))))
+-        lo,hi=self.amplitude_range
+-        # P3/P0 Radon–Nikodym factor for a or B, and for the MLOG conditional amplitude.
+-        weight=np.log(t[:,0])+np.log(np.log(hi/lo)/(hi-lo))
+-        if self.model=="MLOG":
+-            a,b,tf=t[:,:3].T
+-            left,right=self.map.mlog_amplitude_limits(a,tf)
+-            q=a+b*tf
+-            weight+=np.log(q)+np.log(np.log1p((right-left)/left)/(right-left))
+-        prediction=PREDICT[self.model](self.data.t[1:],t)
+-        ll=uniform_sigma_log_integral(prediction-self.data.y[1:],*self.priors["sigma"]["bounds_m"])
+-        value=ll+weight+np.sum(log_expit(x)+log_expit(-x),axis=1)
+-        return np.where(original_tf_support(self.data,t[:,-2]),value,-np.inf)
+-
+-def hessian(integrand, point):
+-    dim = len(point)
+-    v = float(integrand(point)[0])
+-    h = 1e-4
+-    axes = h*np.eye(dim)
+-    a = np.empty((dim,dim))
+-    for i,u in enumerate(axes):
+-        for j,w in enumerate(axes):
+-            if i==j:
+-                a[i,j] = (-float(integrand(point+u)[0])-float(integrand(point-u)[0])+2*v)/h**2
+-            else:
+-                a[i,j] = (-float(integrand(point+u+w)[0])+float(integrand(point+u-w)[0])
+-                          +float(integrand(point-u+w)[0])-float(integrand(point-u-w)[0]))/(4*h*h)
+-    eig,vec = np.linalg.eigh(a)
+-    return (vec*(1/np.maximum(eig,.03)))@vec.T
+-
+-
+-def proposals(integrand, centers):
+-    components = []
+-    for center in centers[:12]:
+-        scale = hessian(integrand,center)
+-        components.extend((center,scale*s**2) for s in (.75,2.,6.))
+-    dim = integrand.dim
+-    components.append((np.zeros(dim),np.diag([36.]*(dim-1)+[64.])))
+-    return components
+-
+-
+-def integrate(f, components, power, seed, keep=False):
+-    df = 4
+-    cholesky = [np.linalg.cholesky(s) for c,s in components]
+-    inv_factor = [np.linalg.inv(c) for c in cholesky]
+-    log_norm = [gammaln((df+f.dim)/2)-gammaln(df/2)-f.dim/2*np.log(df*np.pi)
+-                -np.log(np.diag(c)).sum() for c in cholesky]
+-    unit = qmc.Sobol(f.dim+2,scramble=True,seed=seed).random_base2(power)
+-    which = np.minimum((unit[:,0]*len(components)).astype(int),len(components)-1)
+-    from scipy.special import ndtri
+-    norm = ndtri(unit[:,1:-1])
+-    rad = np.sqrt(df/chi2.ppf(unit[:,-1],df))
+-    x = np.empty((len(unit),f.dim))
+-    for i,(centre,shape) in enumerate(components):
+-        selected = which==i
+-        x[selected] = centre+(norm[selected]@cholesky[i].T)*rad[selected,None]
+-    terms = np.empty(len(unit))
+-    likelihood = np.empty_like(terms) if keep else None
+-    for sl in np.array_split(np.arange(len(unit)),max(1,len(unit)//8192)):
+-        part = x[sl]
+-        lp = np.stack([normalizer-(df+f.dim)/2*np.log1p(
+-            np.sum(((part-c)@inv.T)**2,axis=1)/df)
+-            for (c,_),inv,normalizer in zip(components,inv_factor,log_norm,strict=True)])
+-        proposal = logsumexp(lp,axis=0)-np.log(len(components))
+-        terms[sl] = f(part)-proposal
+-        if keep:
+-            likelihood[sl]=f.score(part)[0]
+-    z = logsumexp(terms)
+-    w = np.exp(terms-z)
+-    draws = None
+-    if keep:
+-        rng = np.random.default_rng(seed+900)
+-        sel = rng.choice(len(x),size=12000,p=w)
+-        draws=f.score(x[sel])[1]
+-    high = None if not keep else float(w[likelihood>=420.].sum())
+-    return dict(logz=float(z-np.log(len(x))), importance_ess=float(1/(w@w)),
+-                max_normalized_weight=float(w.max()), peak_profile_mass_ge_420=high), draws
+-
+-
+-
+-def main():
+-    parser=argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("output",type=Path)
+-    args=parser.parse_args()
+-    cfg=read_config("config/production_uniform.yaml")
+-    cfg["paths"].update(input_files=["examples/New Vaal露天煤矿边坡_最终加速阶段.xlsx"],sheet_names=["P10"])
+-    cases,failures=prepare_cases(cfg)
+-    if failures or len(cases)!=1:
+-        raise ValueError(failures)
+-    _,data,audit,_=cases[0]
+-    results={}
+-    for model,guess in (("LOG",[.16955,-10.47955]),("MLOG",[.05984,1.93947,-8.84621])):
+-        f=Reference(model,data,cfg["priors"])
+-        proposals_used=proposals(f,[np.array(guess)])
+-        runs=[]
+-        for power in (15,17,19):
+-            batch=[integrate(f,proposals_used,power,4518+j)[0] for j in range(6)]
+-            z=np.array([r["logz"] for r in batch])
+-            runs.append(dict(power=power,logZ=float(logsumexp(z)-np.log(len(z))),range=float(np.ptp(z)),
+-                             replicates=batch))
+-        stable=runs[-1]["range"]<=.1 and abs(runs[-1]["logZ"]-runs[-2]["logZ"])<=.1
+-        results[model]=dict(prior_scheme="P3",input_sha256=audit["sha256"],
+-                            reference_rounds=runs,verdict="REFERENCE_STABLE" if stable else "INCONCLUSIVE")
+-        args.output.parent.mkdir(parents=True,exist_ok=True)
+-        write_json(args.output,results)
+-        print(model,runs[-1]["logZ"],runs[-1]["range"],results[model]["verdict"],flush=True)
+-
+-
+-if __name__=="__main__":
+-    main()
+--- a/tools/p3_ridge_reference.py
++++ /dev/null
+@@ -1,156 +0,0 @@
+-"""Nested deterministic quadrature using the exact linear-amplitude ridge."""
+-import argparse
+-from functools import lru_cache
+-from pathlib import Path
+-from time import perf_counter
+-
+-import numpy as np
+-from numpy.polynomial.legendre import leggauss
+-from scipy.optimize import minimize_scalar
+-from scipy.special import logsumexp
+-
+-from src.io_utils import read, write_json
+-from src.time_definition import original_tf_support
+-from src.case_data import prepare_cases
+-from src.configuration import read_config
+-from src.models import PREDICT
+-from src.priors import transform_for_case
+-from .validate_evidence import uniform_sigma_log_integral_ss
+-from types import SimpleNamespace
+-
+-
+-@lru_cache
+-def rule(order):
+-    return leggauss(order)
+-
+-
+-def interval_rule(points, order):
+-    x,w = rule(order)
+-    half = (points[1:]-points[:-1])/2
+-    mid = (points[1:]+points[:-1])/2
+-    xx = (mid[:,None]+half[:,None]*x).ravel()
+-    ww = (half[:,None]*w).ravel()
+-    return xx, np.log(ww)
+-
+-
+-class LinearRidge:
+-    def __init__(self, model, data, priors):
+-        self.f = SimpleNamespace(prior=transform_for_case(model,data,priors),t=data.t[1:],
+-                                 y=data.y[1:],make_prediction=PREDICT[model])
+-        self.data = data
+-        self.model = model
+-        self.index = 1 if model=="HAY" else 0
+-        lo,hi = self.f.prior.specifications[self.index][1:]
+-        self.amplitude = (1/hi,1/lo) if model=="HAY" else (lo,hi)
+-        self.tf0 = data.t_last
+-        self.log_lead_min = np.log(max(np.spacing(self.tf0),np.spacing(abs(data.T_last_original))))
+-        self.log_lead_max = np.log(500.)
+-        self.scout = np.linspace(self.log_lead_min,self.log_lead_max,193)
+-        self.sigma = tuple(priors["sigma"]["bounds_m"])
+-        self.n = len(self.f.y)
+-
+-    def basis(self, q, logs):
+-        tf = self.tf0+np.exp(logs)
+-        p = self.f.prior(np.column_stack([np.full(len(tf), .5 if self.index==0 else q),
+-                    np.full(len(tf), q if self.index==0 else .5), np.full(len(tf),.5), np.full(len(tf),.5)]))
+-        p[:,self.index] = 1.
+-        p[:,-2] = tf
+-        yhat = self.f.make_prediction(self.f.t,p)
+-        return yhat, original_tf_support(self.data,tf)&(tf>self.tf0)&(tf<self.tf0+500.)
+-
+-    def regression(self,q,logs):
+-        basis, valid = self.basis(q,np.atleast_1d(logs))
+-        scale = np.sum(basis**2,axis=1)
+-        regular = valid & (scale>1e-280) & np.isfinite(scale)
+-        safe_scale = np.where(regular,scale,1.)
+-        center = (basis@self.f.y)/safe_scale
+-        fit = np.clip(center,*self.amplitude)
+-        ss = np.sum((self.f.y-fit[:,None]*basis)**2,axis=1)
+-        return np.where(regular,ss,np.inf),fit,center,safe_scale
+-
+-    def amplitude_rule(self,q,logs,order):
+-        ss,fit,center,scale = self.regression(q,logs)
+-        lo,hi = self.amplitude
+-        valid = np.isfinite(ss)
+-        ss = np.where(valid,ss,1.)
+-        width = np.sqrt(np.maximum(ss,1e-100)/scale)
+-        left = np.arctan((lo-fit)/width)
+-        right = np.arctan((hi-fit)/width)
+-        x,w = rule(order)
+-        half=(right-left)/2
+-        angles=(right+left)[:,None]/2+half[:,None]*x
+-        delta = width[:,None]*np.tan(angles)
+-        r = fit[:,None]+delta
+-        residual = np.maximum(ss[:,None]+scale[:,None]*delta*(delta+2*(fit-center)[:,None]), 1e-100)
+-        with np.errstate(divide="ignore",invalid="ignore"):
+-            log_jacobian = np.log(half[:,None]*width[:,None]*w/np.cos(angles)**2)
+-            log_prior = (-2*np.log(r)-np.log(1/lo-1/hi) if self.model=="HAY" else -np.log(hi-lo))
+-            value = uniform_sigma_log_integral_ss(residual,self.n,*self.sigma)+log_jacobian+log_prior
+-        return r, np.where(valid[:,None],value+logs[:,None]-np.log(500.),-np.inf)
+-
+-    def lead_rule(self,q,order):
+-        ss = self.regression(q,self.scout)[0]
+-        minima = np.flatnonzero((ss[1:-1]<=ss[:-2])&(ss[1:-1]<=ss[2:])&np.isfinite(ss[1:-1]))+1
+-        candidates = sorted(minima,key=lambda k:ss[k])[:3]
+-        knots = list(self.scout[::12])
+-        for i in candidates:
+-            optimum = minimize_scalar(lambda v:np.log(self.regression(q,v)[0][0]),method="bounded",
+-                                      bounds=(self.scout[i-1],self.scout[i+1]),
+-                                      options=dict(xatol=1e-11))
+-            at=optimum.x
+-            center=optimum.fun
+-            h=1e-4
+-            l,r=(np.log(self.regression(q,at+d)[0][0]) for d in (-h,h))
+-            width=max(1e-6,min(.4,1/np.sqrt(max(1e-6,(l+r-2*center)/h**2)*self.n/2)))
+-            knots.extend(at+m*width for m in (-12,-6,-3,-1,0,1,3,6,12))
+-        knots = np.unique(np.clip(knots,self.log_lead_min,self.log_lead_max))
+-        return interval_rule(knots,order)
+-
+-    def estimate(self,order,ref):
+-        shape_idx=0 if self.model=="HAY" else 1
+-        centers=[]
+-        best=self.f.prior.coordinates(np.asarray(ref["optimum"]))[shape_idx]
+-        knots=[0.,1.,.001,.003,.01,.03,.08,.15,.3,.5,.7,.85,.92,.97,.99,.997,.999,.9999,.99999]
+-        for center in [best,*centers]:
+-            knots.extend(center+d for d in (-.06,-.02,-.008,-.003,-.001,-.0003,0,.0003,.001,.003,.008,.02,.06))
+-        knots = np.unique(np.clip(knots,0.,1.))
+-        q, logweights = interval_rule(knots,order)
+-        res=np.array([self.lead_integral(v,order) for v in q])
+-        return float(logsumexp(res+logweights)), q, res+logweights
+-
+-    def lead_integral(self,q,order):
+-        logs,weights=self.lead_rule(q,order)
+-        return float(logsumexp(self.integral_at_leads(q,logs,max(24,2*order))+weights))
+-
+-    def integral_at_leads(self,q,logs,order):
+-        return logsumexp(self.amplitude_rule(q,logs,order)[1],axis=1)
+-
+-
+-def execute():
+-    parser=argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("output",type=Path)
+-    parser.add_argument("--model", required=True,choices=("HAY","PLS","MVIF"))
+-    parser.add_argument("--orders", nargs="+",type=int,default=(10,20,34))
+-    args=parser.parse_args()
+-    cfg=read_config("config/production_uniform.yaml")
+-    cfg["paths"].update(input_files=["examples/New Vaal露天煤矿边坡_最终加速阶段.xlsx"],sheet_names=["P10"])
+-    cases,failures=prepare_cases(cfg)
+-    if failures or len(cases)!=1:
+-        raise ValueError(failures)
+-    _,data,audit,_=cases[0]
+-    ridge=LinearRidge(args.model,data,cfg["priors"])
+-    # Physical coordinates locate integration knots only. Prior weights are entirely P3.
+-    knots={"HAY":[14.6988,.100001,.530453,.0001],"PLS":[.000219,-4.99999,.502985,.0001888],
+-           "MVIF":[9.9999,.9980788,.237931,.000531]}
+-    rows=[]
+-    for order in args.orders:
+-        t0=perf_counter()
+-        value,q,_=ridge.estimate(order,{"optimum":knots[args.model]})
+-        rows.append(dict(order=order,logZ=value,shape_nodes=len(q),seconds=perf_counter()-t0))
+-        args.output.parent.mkdir(parents=True,exist_ok=True)
+-        write_json(args.output,dict(model=args.model,input_sha256=audit["sha256"],scheme="P3",estimates=rows))
+-        print(rows[-1],flush=True)
+-
+-
+-if __name__=="__main__":
+-    execute()
+--- /dev/null
++++ b/tools/prior_predictive.py
+@@ -0,0 +1,150 @@
++"""All-sheet prior predictions on the calibrated case library."""
++import argparse
++from concurrent.futures import ProcessPoolExecutor
++from functools import lru_cache
++import importlib
++from pathlib import Path
++from time import perf_counter
++from types import ModuleType
++import sys
++
++import numpy as np
++
++from src.case_data import discover, prepare_cases
++from src.configuration import read_config
++from src.figures import COLORS, plt, save_png
++from src.io_utils import object_hash, table, write_json
++from src.models import MODELS, PREDICT
++from src.priors import prior_scheme, transform_for_case
++
++
++@lru_cache
++def load_old(path):
++    pkg=ModuleType("recorded_v21")
++    pkg.__path__=[str(path.resolve()/"src")]
++    sys.modules[pkg.__name__]=pkg
++    return importlib.import_module("recorded_v21.priors")
++
++
++def calculate(model, data, theta, time):
++    bands=[]
++    bad=0
++    for start in range(0,len(time),32):
++        p=PREDICT[model](time[start:start+32],theta)
++        bad+=int(np.count_nonzero(~np.isfinite(p)))
++        bands.append(np.nanquantile(np.where(np.isfinite(p),p,np.nan),[.025,.25,.5,.75,.975],axis=0))
++    return np.concatenate(bands,axis=1),bad/(len(theta)*len(time))
++
++
++def evaluate(model,data,theta):
++    t=np.unique(np.r_[np.linspace(0,data.t_last,42),data.t,data.t_last/3,2*data.t_last/3])
++    quant,nonfinite=calculate(model,data,theta,t)
++    tail=PREDICT[model](np.array([0.,data.t_last/3,2*data.t_last/3,data.t_last]),theta)
++    end=tail[:,-1]
++    actual=data.y[-1]
++    q=quant[:, -1]
++    observed=quant[:,np.searchsorted(t,data.t[1:])]
++    result=dict(end_q025=q[0],end_median=q[2],end_q975=q[4],end_actual=actual,end_covered=bool(q[0]<=actual<=q[4]),
++                end_within20=float(np.mean(abs(end-actual)<=.2*actual)) if actual>0 else None,
++                median_ratio=float(q[2]/actual) if actual>0 else None,
++                curve_cover=float(np.mean((data.y[1:]>=observed[0])&(data.y[1:]<=observed[4]))),
++                nonfinite_fraction=nonfinite,tiny_end=float(np.mean((end>=0)&(end<=1e-12))),
++                zero_end=float(np.mean(end==0)),large_end=float(np.mean(end>max(10.,100*actual))),
++                accelerated=float(np.mean((tail[:,3]-tail[:,2])>1.2*tail[:,1])))
++    result["end_exp_below_subnormal"] = (float(np.mean(theta[:,0]*(theta[:,2]-data.t_last)>745))
++                                         if model=="HAY" else None)
++    return result,t,quant
++
++
++def draw(case,index,data,curves,output,draws):
++    plt.rcParams["font.family"]=["DejaVu Sans","Microsoft YaHei","SimHei"]
++    fig,axes=plt.subplots(2,3,figsize=(11,6.4),sharex=True,sharey=True,layout="constrained")
++    for model,ax in zip(MODELS,axes.flat):
++        t,b,paths=curves[model]
++        color=COLORS[model]
++        ax.set_title(model)
++        ax.set_yscale("symlog",linthresh=max(1e-9,data.y[-1]*.015))
++        ax.fill_between(t,b[0],b[4],color=color,alpha=.13,label="95%")
++        ax.fill_between(t,b[1],b[3],color=color,alpha=.22,label="50%")
++        ax.plot(t,paths.T,color=color,lw=.4,alpha=.14)
++        ax.plot(t,b[2],color=color,lw=1.3,label="Median")
++        ax.scatter(data.t,data.y,s=8,c="black",label="Observed",zorder=4)
++    axes.flat[-1].axis("off")
++    axes[0,0].legend(loc="best",fontsize=7)
++    fig.supxlabel("Relative time (d)")
++    fig.supylabel("Displacement (m), shared symlog scale")
++    fig.suptitle(f"{index:03d}  {case}  ·  P0_CALIBRATED_V22  ·  {draws:,} draws")
++    save_png(fig,output/f"{index:03d}.png",dpi=110)
++
++
++def run_case(task):
++    number,(name,data,audit),priors,old_path,images=task
++    old=load_old(old_path) if old_path else None
++    rows=[]
++    curves={}
++    for j,model in enumerate(MODELS):
++        seed=220930000+number*5+j
++        prior=transform_for_case(model,data,priors)
++        u=np.random.default_rng(seed).random((25000,len(prior.specifications)))
++        models=[(prior_scheme(priors),object_hash(priors),prior(u))]
++        if old is not None:
++            old_priors=old.default_priors()
++            theta=old.CasePrior.build(model,data.t_last,old_priors)(u)
++            if model=="PLS":
++                theta[:,0]=-theta[:,1]*theta[:,0]*theta[:,2]**theta[:,1]
++            models.append(("P0_V21",object_hash(old_priors),theta))
++        for label,fingerprint,theta in models:
++            stats,t,bands=evaluate(model,data,theta)
++            rows.append(dict(case=name,number=number,model=model,scheme=label,prior_sha256=fingerprint,
++                             seed=seed,draws=len(theta),input_sha256=audit["sha256"],units=audit["input_unit"],
++                             direction=data.movement_direction,**stats))
++            if label!="P0_V21":
++                curves[model]=(t,bands,PREDICT[model](t,theta[:24]))
++    draw(name,number,data,curves,images,25000)
++    return rows
++
++
++def main():
++    ap=argparse.ArgumentParser(description=__doc__)
++    ap.add_argument("--input",default="examples_library")
++    ap.add_argument("--jobs",type=int,default=6)
++    ap.add_argument("--old-project",type=Path)
++    ap.add_argument("--output",type=Path,default=Path("verification/prior_predictive"))
++    args=ap.parse_args()
++    begin=perf_counter()
++    out=args.output
++    images=out/"figures"
++    images.mkdir(parents=True,exist_ok=True)
++    cfg=read_config()
++    cfg["paths"]["input_root"]=str(Path(args.input).resolve())
++    cfg["paths"].update(xlsx_pattern="*.xlsx",sheet_names=None)
++    files=discover(cfg["paths"])
++    cases, failures=prepare_cases(cfg)
++    write_json(out/"library.json",dict(workbooks=len(files),successful_workbooks=len(set(c[2]["workbook"] for c in cases)),
++               valid=len(cases),failures=failures,zero_net=sum(c[1].movement_direction=="zero_net" for c in cases),
++               flipped=sum(c[1].movement_direction=="negative_flipped" for c in cases)))
++    print(len(files),"workbooks",len(cases),"valid",len(failures),"rejected",flush=True)
++    rows=[]
++    tasks = ((i,c[:3],cfg["priors"],args.old_project,images) for i,c in enumerate(cases,1))
++    with ProcessPoolExecutor(max_workers=args.jobs) as pool:
++        for number, subset in enumerate(pool.map(run_case,tasks),1):
++            rows.extend(subset)
++            if number%10==0 or number==len(cases):
++                table(out/"case_model_metrics.csv",rows)
++                print(number,"/",len(cases),"seconds",round(perf_counter()-begin,2),flush=True)
++    aggregate=[]
++    for label in sorted(set(row["scheme"] for row in rows)):
++        for model in MODELS:
++            selected=[r for r in rows if (r["scheme"],r["model"])==(label,model)]
++            if not selected: continue
++            metrics={}
++            for key in ("end_covered","end_within20","median_ratio","curve_cover","nonfinite_fraction","tiny_end","zero_end","large_end","accelerated"):
++                values=[r[key] for r in selected if r[key] is not None]
++                metrics[key]=float(np.median(values) if key=="median_ratio" else np.mean(values)) if values else None
++            aggregate.append(dict(scheme=label,model=model,cases=len(selected),**metrics))
++    table(out/"aggregate.csv",aggregate)
++    write_json(out/"completed.json",dict(rows=len(rows),cases=len(cases),seconds=perf_counter()-begin))
++
++
++if __name__=="__main__":
++    main()
+--- /dev/null
++++ b/tools/ridge_reference.py
+@@ -0,0 +1,177 @@
++"""Nested deterministic quadrature using the exact linear-amplitude ridge."""
++import argparse
++from functools import lru_cache
++from pathlib import Path
++from time import perf_counter
++
++import numpy as np
++from numpy.polynomial.legendre import leggauss
++from scipy.optimize import minimize_scalar
++from scipy.special import logsumexp
++
++from src.io_utils import read, write_json
++from src.time_definition import original_tf_support
++from src.case_data import prepare_cases
++from src.configuration import read_config
++from src.models import PREDICT
++from src.priors import transform_for_case
++from .noise_integral import loguniform_sigma_log_integral_ss
++from types import SimpleNamespace
++
++
++@lru_cache
++def rule(order):
++    return leggauss(order)
++
++
++def interval_rule(points, order):
++    x,w = rule(order)
++    half = (points[1:]-points[:-1])/2
++    mid = (points[1:]+points[:-1])/2
++    xx = (mid[:,None]+half[:,None]*x).ravel()
++    ww = (half[:,None]*w).ravel()
++    return xx, np.log(ww)
++
++
++class LinearRidge:
++    def __init__(self, model, data, priors):
++        self.f = SimpleNamespace(prior=transform_for_case(model,data,priors),t=data.t[1:],
++                                 y=data.y[1:],make_prediction=PREDICT[model])
++        self.data = data
++        self.model = model
++        self.index = 1 if model=="HAY" else 0
++        lo,hi = self.f.prior.specifications[self.index][1:]
++        self.amplitude = (1/hi,1/lo) if model=="HAY" else (lo,hi)
++        self.tf0 = data.t_last
++        self.log_lead_min = np.log(max(np.spacing(self.tf0),np.spacing(abs(data.T_last_original))))
++        self.log_lead_max = np.log(500.)
++        self.scout = np.linspace(self.log_lead_min,self.log_lead_max,193)
++        self.sigma = tuple(priors["sigma"]["bounds_m"])
++        self.n = len(self.f.y)
++
++    def basis(self, q, logs):
++        tf = self.tf0+np.exp(logs)
++        p = self.f.prior(np.column_stack([np.full(len(tf), .5 if self.index==0 else q),
++                    np.full(len(tf), q if self.index==0 else .5), np.full(len(tf),.5), np.full(len(tf),.5)]))
++        p[:,self.index] = 1.
++        p[:,-2] = tf
++        yhat = self.f.make_prediction(self.f.t,p)
++        return yhat, original_tf_support(self.data,tf)&(tf>self.tf0)&(tf<self.tf0+500.)
++
++    def regression(self,q,logs):
++        basis, valid = self.basis(q,np.atleast_1d(logs))
++        scale = np.sum(basis**2,axis=1)
++        regular = (scale>1e-280) & np.isfinite(scale)
++        safe_scale = np.where(regular,scale,1.)
++        center = (basis@self.f.y)/safe_scale
++        fit = np.clip(center,*self.amplitude)
++        ss = np.sum((self.f.y-fit[:,None]*basis)**2,axis=1)
++        return np.where(valid,ss,np.inf),fit,center,scale
++
++    def amplitude_rule(self,q,logs,order):
++        ss,fit,center,scale = self.regression(q,logs)
++        lo,hi = self.amplitude
++        valid = np.isfinite(ss)
++        ss = np.where(valid,ss,1.)
++        flat = scale <= 1e-280
++        scale = np.where(flat,1.,scale)
++        width = np.sqrt(np.maximum(ss,1e-100)/scale)
++        left = np.arctan((lo-fit)/width)
++        right = np.arctan((hi-fit)/width)
++        x,w = rule(order)
++        half=(right-left)/2
++        angles=(right+left)[:,None]/2+half[:,None]*x
++        delta = width[:,None]*np.tan(angles)
++        r = fit[:,None]+delta
++        residual = np.maximum(ss[:,None]+scale[:,None]*delta*(delta+2*(fit-center)[:,None]), 1e-100)
++        with np.errstate(divide="ignore",invalid="ignore"):
++            log_jacobian = np.log(half[:,None]*width[:,None]*w/np.cos(angles)**2)
++            log_prior = -np.log(r)-np.log(np.log(hi/lo))
++            value = loguniform_sigma_log_integral_ss(residual,self.n,*self.sigma)+log_jacobian+log_prior
++        flat_value = loguniform_sigma_log_integral_ss(ss,self.n,*self.sigma)[:,None] + np.log(w/2)
++        value = np.where(flat[:,None],flat_value,value)
++        return r, np.where(valid[:,None],value+logs[:,None]-np.log(500.),-np.inf)
++
++    def lead_rule(self,q,order):
++        ss = self.regression(q,self.scout)[0]
++        minima = np.flatnonzero((ss[1:-1]<=ss[:-2])&(ss[1:-1]<=ss[2:])&np.isfinite(ss[1:-1]))+1
++        candidates = sorted(minima,key=lambda k:ss[k])[:3]
++        knots = list(self.scout[::12])
++        for i in candidates:
++            optimum = minimize_scalar(lambda v:np.log(self.regression(q,v)[0][0]),method="bounded",
++                                      bounds=(self.scout[i-1],self.scout[i+1]),
++                                      options=dict(xatol=1e-11))
++            at=optimum.x
++            center=optimum.fun
++            h=1e-4
++            l,r=(np.log(self.regression(q,at+d)[0][0]) for d in (-h,h))
++            width=max(1e-6,min(.4,1/np.sqrt(max(1e-6,(l+r-2*center)/h**2)*self.n/2)))
++            knots.extend(at+m*width for m in (-12,-6,-3,-1,0,1,3,6,12))
++        knots = np.unique(np.clip(knots,self.log_lead_min,self.log_lead_max))
++        return interval_rule(knots,order)
++
++    def shape_centers(self):
++        # Full support remains in the integral. Profile peaks only place extra nodes.
++        from scipy.optimize import minimize
++        initial=[]
++        for q in np.r_[np.linspace(0,1,89),1.-10.**-np.arange(2,8)]:
++            ss=self.regression(q,self.scout)[0]
++            at=np.argmin(ss)
++            initial.append((ss[at],q,self.scout[at]))
++        def target(x):
++            return np.log(self.regression(x[0],x[1])[0][0])
++        centers=[]
++        for _,q,loglead in sorted(initial)[:18]:
++            opt=minimize(target,[q,loglead],method="Nelder-Mead",
++                         bounds=[(0.,1.),(self.log_lead_min,self.log_lead_max)],
++                         options={"maxiter":550,"xatol":1e-10})
++            x=float(opt.x[0])
++            if not any(abs(x-y)<.0002 for y in centers):
++                centers.append(x)
++        return centers[:8]
++
++    def estimate(self,order,centers):
++        knots=[0.,1.,.001,.003,.01,.03,.08,.15,.3,.5,.7,.85,.92,.97,.99,.997,.999,.9999,.99999]
++        for center in centers:
++            knots.extend(center+d for d in (-.06,-.02,-.008,-.003,-.001,-.0003,0,.0003,.001,.003,.008,.02,.06))
++        knots = np.unique(np.clip(knots,0.,1.))
++        q, logweights = interval_rule(knots,order)
++        res=np.array([self.lead_integral(v,order) for v in q])
++        return float(logsumexp(res+logweights)), q, res+logweights
++
++    def lead_integral(self,q,order):
++        logs,weights=self.lead_rule(q,order)
++        return float(logsumexp(self.integral_at_leads(q,logs,max(24,2*order))+weights))
++
++    def integral_at_leads(self,q,logs,order):
++        return logsumexp(self.amplitude_rule(q,logs,order)[1],axis=1)
++
++
++def execute():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("output",type=Path)
++    parser.add_argument("--model", required=True,choices=("HAY","PLS","MVIF"))
++    parser.add_argument("--orders", nargs="+",type=int,default=(10,20,34))
++    args=parser.parse_args()
++    cfg=read_config("config/production.yaml")
++    cfg["paths"].update(input_files=["examples/New Vaal露天煤矿边坡_最终加速阶段.xlsx"],sheet_names=["P10"])
++    cases,failures=prepare_cases(cfg)
++    if failures or len(cases)!=1:
++        raise ValueError(failures)
++    _,data,audit,_=cases[0]
++    ridge=LinearRidge(args.model,data,cfg["priors"])
++    centers=ridge.shape_centers()
++    print("Scouted nonlinear centers", centers,flush=True)
++    rows=[]
++    for order in args.orders:
++        t0=perf_counter()
++        value,q,_=ridge.estimate(order,centers)
++        rows.append(dict(order=order,logZ=value,shape_nodes=len(q),seconds=perf_counter()-t0))
++        args.output.parent.mkdir(parents=True,exist_ok=True)
++        write_json(args.output,dict(model=args.model,input_sha256=audit["sha256"],scheme="P0_CALIBRATED_V22",estimates=rows,
++            verdict="REFERENCE_STABLE" if len(rows)>=3 and abs(rows[-1]["logZ"]-rows[-2]["logZ"])<=.1 else "INCONCLUSIVE"))
++        print(rows[-1],flush=True)
++
++
++if __name__=="__main__":
++    execute()
+--- /dev/null
++++ b/tools/source_audit.py
+@@ -0,0 +1,79 @@
++"""Hash both versions and write the release-source audit."""
++from difflib import unified_diff
++from hashlib import sha256
++import json
++from pathlib import Path
++
++root=Path(".")
++old=Path("../MS_SMC_V2.1")
++manifest=json.loads(Path("docs/V2_1_SHA256.json").read_text(encoding="utf8"))
++reasons={
++ "src/case_data.py":"在观测与审计中记录整条曲线的符号调整。",
++ "src/time_definition.py":"按净位移统一符号，保留局部波动和零净位移标志。",
++ "src/models.py":"PLS 按 K 稳定预测并逐粒子恢复 B。HAY 使用等价对数计算。",
++ "src/priors.py":"锁定唯一校准 P0 模板，更新先验范围、MLOG 非对称约束及 PLS-K 身份。",
++ "src/pymc_backend/model_predictions.py":"同步 PyTensor 的 PLS K 及 HAY 稳定表达式。",
++ "src/pymc_backend/smc.py":"PLS 等权后验归档附加逐粒子派生 B，采样调用保持原配置。",
++ "src/pymc_backend/smc_settings.py":"更新推断版本身份。",
++ "src/report.py":"V2.2 标识、PLS 派生角色和逐粒子边际统计。",
++ "src/evidence.py":"更新证据架构，在正式验收中逐粒子核查 PLS 派生 B。",
++ "run_batch_xlsx.py":"更新正式 Excel 架构身份。",
++ "config/production.yaml":"采用唯一校准先验和正式输出根目录。",
++ "config/smoke.yaml":"采用相同先验和隔离的快速测试根目录。",
++ "README.md":"更新安装、运行、输出和验收入口。",
++ "CHANGELOG.md":"保留历史版本并记录本轮变更。",
++ "docs/MODEL_FORMULAS_AND_PRIORS.md":"新旧公式、正规化、参数量纲与采样设置。",
++ "tests/test_math.py":"适配新 P0、K 形式、HAY 高精度极限及稳定似然检验。",
++ "tests/test_calibration.py":"新增方向、先验身份、诱导 B、解析证据和 σ 边缘化检验。",
++ "tools/verify_ms_smc.py":"校验 PLS 原 B 的额外粒子和后验统计。",
++ "tools/validate_evidence.py":"合成 PLS 以 K 表示位移幅值。",
++ "tools/prior_predictive.py":"配对全库先验预测图与逐案例指标。",
++ "tools/ridge_reference.py":"用规范化的校准先验及 LogUniform σ 做独立脊线求积。",
++ "tools/importance_reference.py":"对 LOG 与非对称 MLOG 做配权的独立 Sobol 积分。",
++ "tools/noise_integral.py":"独立验证用 LogUniform σ 边缘化。",
++ "tools/hay_diagnostics.py":"HAY 分群联合后验、派生组合量和失稳时间剖面。",
++ "tools/compare_calibration.py":"匹配原 P0 归档与新运行并生成比较数据。",
++ "tools/build_prior_comparison.mjs":"可复算的新旧证据、预测与后验工作簿。",
++ "tools/check_release.py":"实际旧身份、正式 Excel 刷新与错配拒绝。",
++ "tools/check_workbook.py":"验收对照工作簿公式、缓存和数据完整性。",
++ "tools/finalize_v22_trial.py":"修复后的 New Vaal 报告发布重试，保留原始收据和粒子。",
++ "tools/hay_reference_rqmc.py":"以扰动 Sobol 对 HAY 脊线求积进行交叉校核。",
++ "tools/write_reports.py":"由验收数据生成最终验证及专项报告。",
++ "tools/source_audit.py":"源码哈希及差异审计。",
++ "tools/build_release.py":"可复核的完整发行 ZIP 构建及成员校验。",
++ "docs/CHANGELOG.md":"增加 V2.2 条目并保留旧版本记录。",
++ "FINAL_TEST_REPORT.md":"实际测试验收、命令、误差及限制。",
++ "PRIOR_CALIBRATION_REPORT.md":"新旧 P0 的全库和正式对照。",
++ "HAY_IDENTIFIABILITY_REPORT.md":"实测剖面与后验联合分布。",
++}
++def digest(f):
++    return sha256(f.read_bytes()).hexdigest()
++for name,value in manifest.items():
++    assert digest(old/name)==value,name
++paths=set(manifest)
++for pattern in ("src/**/*.py","tests/**/*.py","tools/*.py","tools/*.mjs","config/*.yaml","*.md"):
++    paths.update(f.as_posix() for f in root.glob(pattern) if f.is_file())
++all_hashes={}
++text=["# V2.1 至 V2.2 源码审计","",
++      f"按修改前的 [SHA256 清单](V2_1_SHA256.json) 逐一核验原 V2.1 的 {len(manifest)} 个发布文件，全部匹配。"
++      "新文件哈希见 [V2.2 清单](V2_2_SHA256.json)，文本差异见 [统一差异](V2_1_TO_V2_2.diff)。",
++      "数据副本、验证结果和编译缓存独立。","",
++      "| 文件 | 类型 | 旧 / 新 SHA256 前 12 位 | 变更原因 |","|---|---|---|---|"]
++diff=[]
++for rel in sorted(paths):
++    now=root/rel
++    before=manifest.get(rel)
++    after=digest(now) if now.is_file() else None
++    if after is not None: all_hashes[rel]=after
++    if before==after: continue
++    reason=reasons.get(rel,"仅在新副本中移除旧版本报告、P3 入口或旧先验专用的对照/积分工具。")
++    state="修改" if before and after else "新增" if after else "移除"
++    text.append(f"| {rel} | {state} | {(before or '—')[:12]} / {(after or '—')[:12]} | {reason} |")
++    if rel.endswith((".py",".yaml",".mjs")):
++        a=(old/rel).read_text(encoding="utf-8-sig").splitlines() if before else []
++        b=now.read_text(encoding="utf-8-sig").splitlines() if after else []
++        diff.extend(unified_diff(a,b,"a/"+rel if before else "/dev/null","b/"+rel if after else "/dev/null",lineterm=""))
++Path("docs/V2_2_SHA256.json").write_text(json.dumps(all_hashes,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
++Path("docs/V2_1_TO_V2_2.diff").write_text("\n".join(diff)+"\n",encoding="utf8")
++Path("docs/CHANGE_AUDIT.md").write_text("\n".join(text)+"\n",encoding="utf8")
++print(f"All {len(manifest)} original files matched. {len(all_hashes)} V2.2 release files recorded.")
+--- a/tools/validate_evidence.py
++++ b/tools/validate_evidence.py
+@@ -23,7 +23,7 @@
+ from src.time_definition import make_series
+ 
+ PARAM = {"LOG": [.55,45.,.014], "MLOG": [.48,.004,62.,.014],
+-         "PLS": [5.5,-.4,53.,.014], "HAY": [.03,5.,55.,.014],
++         "PLS": [.45,-.4,53.,.014], "HAY": [.03,5.,55.,.014],
+          "MVIF": [.8,.5,61.,.014]}
+ 
+ 
+--- a/tools/verify_ms_smc.py
++++ b/tools/verify_ms_smc.py
+@@ -14,6 +14,7 @@
+ from src.evidence import CSV_NAME, published_evidence_verified
+ from src.io_utils import digest, object_hash, read, require
+ from src.model_evaluation import likelihood_for
++from src.models import pls_b
+ from src.posterior import density, normalize
+ from src.priors import MODELS, names, prior_scheme, transform_for_case
+ from src.pymc_backend.smc import target_seeds
+@@ -105,6 +106,8 @@
+         require(physical.shape==unit.shape==shape,"Raw particle shape differs")
+         with np.load(model_folder/"weighted_posterior.npz",allow_pickle=False) as archive:
+             samples=archive["samples"]
++            if model=="PLS":
++                np.testing.assert_array_equal(archive["derived_B"],pls_b(*samples[:,:3].T))
+             require(archive["names"].tolist()==names(model)
+                     and np.array_equal(samples,physical.reshape(-1,shape[-1]))
+                     and np.array_equal(archive["unit_samples"],unit.reshape(samples.shape))
+@@ -137,6 +140,15 @@
+         if model=="MLOG":
+             kind="conditional_uniform_cdf" if scheme=="P3" else "conditional_loguniform_cdf"
+             verify_boundary(boundary[model,"q|a,tf"],prior.coordinates(samples)[:,1],kind,(0.,1.))
++        if model=="PLS":
++            original_b=pls_b(*samples[:,:3].T)
++            saved=params[model,"B"]
++            require(saved["parameter_role"]=="derived" and params[model,"K"]["parameter_role"]=="sampled",
++                    "PLS parameter role differs")
++            np.testing.assert_allclose(float(saved["mean"]),original_b.mean(),rtol=1e-12)
++            for mass in (90,95):
++                np.testing.assert_array_equal(json.loads(saved[f"hdi{mass}"])[0],
++                                              hdi(original_b,prob=mass/100.,method="nearest"))
+         tf=samples[:,-2]
+         require(np.all(tf>data.t_last) and float(valid[model]["valid_mass"])==1.,"Invalid future mass")
+         for label,offset in (("tf_relative_d",0.),("Tf_original_d",data.T0),("lead_time_d",-data.t_last)):
+--- /dev/null
++++ b/tools/write_reports.py
+@@ -0,0 +1,185 @@
++"""Write release reports from measured validation outputs."""
++from collections import Counter
++from math import log
++from pathlib import Path
++import re
++
++from src.io_utils import read
++
++V=Path("verification")
++
++
++def fmt(x, digits=6):
++    return "—" if x is None else f"{x:.{digits}f}"
++
++
++def table(headers,values):
++    return ["| "+" | ".join(headers)+" |","|"+"|".join("---" for _ in headers)+"|",*[
++        "| "+" | ".join(str(x) for x in line)+" |" for line in values]]
++
++
++def save(name,lines):
++    Path(name).write_text("\n".join(lines)+"\n",encoding="utf8")
++
++
++def calibration(d):
++    audit=read(V/"prior_predictive_full/library.json")
++    actual=read(V/"prior_predictive_full/completed.json")
++    old={r["model"]:r for r in d["predictive"] if r["scheme"]=="P0_V21"}
++    new={r["model"]:r for r in d["predictive"] if r["scheme"]=="P0_CALIBRATED_V22"}
++    metrics=("end_covered","end_within20","median_ratio","curve_cover","tiny_end","zero_end","large_end")
++    lines=["# V2.1 与 V2.2 的 P0 先验对照","",
++      "全量先验定义见[模型、先验和单位](docs/MODEL_FORMULAS_AND_PRIORS.md)。证据随先验概率测度而变，真实先验效应、SMC Monte Carlo 波动和弱可识别性分别评价。",
++      "",
++      "## 先验预测","",
++      f"预检 {audit['workbooks']} 个工作簿，{audit['valid']} 条序列有效，{len(audit['failures'])} 条失败。每案例每模型对新旧先验各作 25000 次立方体独立抽样，使用配对随机数。写出 {actual['rows']} 条统计，耗时 {actual['seconds']:.1f} 秒。",
++      "输入取自工作区的最终输入数据案例库。茂县新磨村滑坡 Pt1 只有 3 个观测，按原最低点数要求排除。新旧均采用稳定等价位移表达式。末点量级比为各案例的末点预测中位数与实际末点之比，再对案例取中位数。",
++      "每列按 V2.1 / V2.2 排列。曲线覆盖统计实际观测点的 95% 先验区间覆盖比例。",""]
++    data=[]
++    for model,old_row in old.items():
++        numbers=[]
++        for k in metrics:
++            format_k=(lambda x:f"{x:.3g}") if k=="median_ratio" else (lambda x:f"{x:.2%}")
++            numbers.append(f"{format_k(old_row[k])} / {format_k(new[model][k])}")
++        data.append([model]+numbers)
++    lines+=table(["模型","95% 末点覆盖","合理末点粒子","末点量级比","曲线点覆盖","极小末点","零末点","大位移末点"],data)
++    lines+=["",
++       "合理末点定义为实际净位移 ±20%，极小末点依 10⁻¹² m 划分，大位移阈值为 10 m 和实际末点 100 倍的较大者。加速指标比较等时长最后三分之一与首三分之一，末段位移增量超过首段的 1.2 倍即计入。图中提供中位数、50%/95% 潜在曲线区间和 24 条随机曲线，使用共享对称对数轴。两套先验均无非有限值。",
++       "HAY 的合理末点初始粒子比例增加，极小位移仍占约三成。PLS 的幅值量级显著提高，且伴随更大的右尾。区间覆盖改善描述先验预测尺度；SMC 证据精度依独立积分判定。",
++       "", "## 正式计算", ""]
++    lines+=table(["案例","先验","930000 首位","930001 首位","概率总变差"],
++       [[r["case"],r["scheme"],r["winner0"],r["winner1"],f"{r['tv']:.5g}"] for r in d["seeds"]])
++    lines+=["","详细模型证据、概率、群体波动、Bootstrap、时间统计和警告见 [对照工作簿](PRIOR_COMPARISON.xlsx)。历史第二种子的警告使用与 S2 收据匹配的 V2.1 对照归档，在缺少该归档时按原阈值报告证据极差。",
++       "", "## PLS 幅值与指数", ""]
++    lines+=table(["案例","种子","先验","ρ(log B,m)","ρ(log K,m)","ρ(log K,log B)"],[
++        [r["case"],r["seed"],r["scheme"],*[fmt(r[k],4) for k in ("pls_logB_m","pls_logK_m","pls_logK_logB")]]
++        for r in d["scores"] if r["model"]=="PLS"])
++    p0={(r["case"],r["seed"]):r for r in d["scores"] if (r["model"],r["scheme"])==("PLS","P0_V21")}
++    p22={(r["case"],r["seed"]):r for r in d["scores"] if (r["model"],r["scheme"])==("PLS","P0_CALIBRATED_V22")}
++    paired=p0.keys()&p22.keys()
++    reduced=sum(abs(p22[k]["pls_logK_m"])<abs(p0[k]["pls_logB_m"]) for k in paired)
++    if paired:
++        lines+=["",f"{reduced}/{len(paired)} 个同种子对照中，新 P0 的 log K–m 绝对秩相关低于原 P0 的 log B–m。"]
++    lines+=["","相关系数使用 Spearman 秩相关。K 的固定先验重新分配了联合先验质量，后验上的相关度变化同时受采样坐标、观测和先验影响。PLS 在 New Vaal 的独立精度判定见最终测试报告。",
++       "校准库参与过先验探索，这里的正式结果属于回顾性检验。探索性分位数用于辅助定范围，不等同于参数后验区间。"]
++    save("PRIOR_CALIBRATION_REPORT.md",lines)
++
++
++def hay(d):
++    lines=["# HAY 可识别性","",
++       "HAY 使用固定的 a、b 范围和原生 MH。独立作剖面诊断时，用线性幅值 1/b 的有界最小二乘及带支持的 σ 条件极大解。每个剩余时刻用对数 a 扫描、边界评估和多区间局部搜索，其最大值为实际网格及局部优化结果。",
++       "","## 失稳时间剖面",""]
++    details=[]
++    for f in sorted((V/"hay").glob("*_profile.json")):
++        r=read(f)
++        lo,hi=r["plateau_span"]
++        details.append([f.stem.removesuffix("_profile"),f"{r['peak']['lead_d']:.8g}",fmt(r["peak"]["profile_logL"]),
++                        f"[{lo:.5g}, {hi:.7g}]",f"{r['converged']}/{r['starts']}",fmt(r["seconds"],1)])
++    lines+=table(["案例","峰值剩余天数","峰值 logL","ΔlogL≥−2 网格跨度 d","局部收敛","秒"],details)
++    lines+=["","阈值列为网格上通过 ΔlogL≥−2 的点跨度，未对连续全局最优作保证。Allori 的最优网格时刻靠近 500 天上界，Dosan 的高似然范围集中在短时间。","",
++       "## 正式后验",""]
++    details=[]
++    for f in sorted((V/"hay").glob("*93000*.json")):
++        r=read(f)
++        stats=next((e for e in d["scores"] if e["model"]=="HAY" and e["seed"]==r["seed"] and
++                    e["case"]==("New_Vaal_P10" if r["case"].startswith("New Vaal") else r["case"]) and
++                    e["scheme"]=="P0_CALIBRATED_V22"),{})
++        details.append([r["case"],r["seed"],*[fmt(x["pooled"],4) for x in r["spearman"].values()],
++                    f"{r['lead_upper_mass_495d']:.3%}",fmt(r["combinations"]["logC"]["median"],5),fmt(stats.get("peak_logL"))])
++    lines+=table(["案例","种子","ρ(log a,log b)","ρ(log b,Δt)","ρ(log a,Δt)","P(Δt≥495 d)","log C 中位数","最高粒子 logL"],details)
++    lines+=["","分群相关、四参数先验边界质量，以及 a·tf、a·Δt 和 log C 的统计量见 [HAY 原始诊断](verification/hay)。"
++        "剖面平台、边界质量和 b–tf 补偿会限制剩余时刻可识别性。较高的条件似然不保证可靠的失稳时间估计。",
++        "独立参考与 SMC 的证据差见[最终测试报告](FINAL_TEST_REPORT.md)。"]
++    save("HAY_IDENTIFIABILITY_REPORT.md",lines)
++
++
++def final(d):
++    logs=(V/"unit_release.log").read_text(encoding="utf8")
++    match=re.search(r"Ran (\d+) tests in ([\d.]+)s",logs)
++    assert match and logs.rstrip().endswith("OK")
++    p=read(V/"prior_predictive_full/completed.json")
++    new=[r for r in d["scores"] if r["scheme"]=="P0_CALIBRATED_V22"]
++    old=[r for r in d["scores"] if r["scheme"]=="P0_V21"]
++    counts=Counter(r["verdict"] for r in d["references"])
++    alert=sum(r["quality"]=="SMC_WARNING_HIGH_VARIABILITY" for r in d["states"])
++    lines=["# MS-SMC V2.2 最终测试报告","",
++       "更新 LOG、MLOG、PLS、HAY 和 MVIF 的固定参数先验。PLS 以 K 采样并逐粒子恢复 B。HAY 的预测采用数学等价的稳定表达式。生产仍采用原生 MH 与原生温度搜索、固定首点条件似然、500 天失稳先验及原选模方法。",
++       "", "## T0–T5 验收","",
++       f"- T0 固定依赖、pip check、compileall、快速和正式配置、原生 MH 身份均通过。{match[1]} 项测试全部通过，用时 {match[2]} 秒。[逐文件源码差异](docs/CHANGE_AUDIT.md)",
++       "- T1 每模型 10000 个立方体点验证了正规化先验、支持域及数值正反映射。MLOG 最大逆映射误差约 2.68×10⁻¹¹，其余约 1.11×10⁻¹⁶。MLOG 条件正规化及非对称范围、PLS 诱导 B 密度、方向保留局部波动测试通过。",
++       "- T2 对 NumPy、PyTensor、首点、N−1 个高斯项及高精度公式进行复核。PLS 验证新旧幅值变换、短长时标和 LOG 极限，HAY 验证小 a 和稳定等价式。",
++       "- 补充 HAY 执行极端指数回归（hay_underflow_verified.log），验证了可表示的次正规正位移、超出双精度范围的理论小位移以及接近首点时的消减保护。",
++       "- T3 常量及解析证据、四群 logmeanexp、概率和 2048 次 Bootstrap 通过。PLS-K 专项解析 logZ 为 0.06281519，SMC 为 0.06212592，误差约 0.00068927。LogUniform σ 的解析公式经直接积分复核，最大绝对 log 误差 1.14×10⁻¹³。",
++       "- T4 核对粒子、立方体坐标、支持域、等权权重、ArviZ HDI 和时间平移，逐粒子复核 PLS 派生 B。HAY 独立群体后验与剖面另载。",
++       "- T5 单案例与批量快速运行、单案例正式运行、目标级重试、中断恢复和串并行验证执行。并行对照的 logZ 最大差 7.11×10⁻¹⁵。V2.1 的旧 P0、P3 归档身份均拒绝恢复。Excel 与完整性校核记录见 verification。",
++       "",
++       f"全库先验预测耗时 {p['seconds']:.1f} 秒，保存 {p['cases']} 张五模型图。初次读取 11 个文件遭拒，获授权后完成复制。首轮数值测试修正了版本身份和大数量级 logL 相减的测试消减问题。先验预测首轮补齐了可选统计的列定义。",
++       "New Vaal 的正式发布首轮因旧的后验归档字段白名单不接受 PLS 派生 B 而失败。修复后对派生 B 逐粒子核验，两个原始运行通过报告生成及完整性校核。原始群体、目标收据和失败日志保留，运行元数据记录报告校验的源码哈希。",
++       "", "## 正式计算","",
++       f"共核验 {len(d['states'])} 次案例运行、{len(new)} 个模型目标和 {len(new)*4} 个独立群体。{alert} 次案例运行有采样警告。历史对照覆盖 {len(old)} 个模型目标。"
++       f"logZ 极差超过 log(2) 的目标数，旧 P0 为 {sum(r['logZ_range']>log(2) for r in old)}，新 P0 为 {sum(r['logZ_range']>log(2) for r in new)}。",""]
++    lines+=table(["案例","种子","观测点","首位模型","采样状态","秒"],[
++        [r["case"],r["seed"],r["n"],r["winner"],r["quality"],fmt(r["seconds"],1)] for r in d["states"]])
++    lines+=["","正式发布状态和独立精度分别验收。9 份批量正式 Excel 均通过内容、刷新及两种旧先验指纹拒绝检查。单案例 Dosan 930000 归档通过独立完整性校验。"
++        "对照[工作簿](PRIOR_COMPARISON.xlsx)通过 50 组证据配对及 300 个公式缓存的校核。","",
++        "## New Vaal P10 独立积分","",
++        "LOG、MLOG 用完整支持的 Student t 混合提议配权扰动 Sobol。PLS、HAY、MVIF 用幅值线性方向及对数剩余时间的分段 Gauss–Legendre 求积。积分在独立工具中对 σ 解析归一化。参考的收敛阈值为 0.1，SMC 的绝对误差阈值固定为 0.3。",
++        "记 SSE 为条件残差平方和，n=N−1，k=n/2。积分使用 x=SSE/(2σ²)，噪声边缘因子为 (2π)^(-k)·(SSE/2)^(-k)·[γ(k,SSE/(2L²))−γ(k,SSE/(2U²))]/[2 ln(U/L)]。L、U 为 σ 的原支持域。",
++        f"精度对照为 {counts['PASS']} 项通过、{counts['FAIL']} 项超限、{counts['INCONCLUSIVE']} 项参考未定。",""]
++    lines+=table(["模型","种子","独立 logZ","参考极差或阶差","参考秒数","SMC logZ","绝对误差","群体极差","判定"],[
++        [r["model"],r["seed"],fmt(r["ref"]),fmt(r["spread"]),fmt(r["seconds"],1),
++         *[fmt(r[k]) for k in ("smc","error","chain_span")],r["verdict"]]
++        for r in d["references"]])
++    alternative=V/"reference/HAY_ridge_rqmc.json"
++    if alternative.exists():
++        result=read(alternative)
++        last=result["results"][-1]
++        lines+=["",f"HAY 用第二种脊线扰动 Sobol 验证得到 {last['logz']:.6f}，"
++                f"扰动极差 {last['logz_span']:.6f}，耗时 {result['seconds']:.1f} 秒。"
++                "一般 Student t 混合提议在 HAY、PLS、MVIF 的探索性复核中未达到收敛阈值，保留其 INCONCLUSIVE 记录。正式误差表采用各模型已收敛的方法。"]
++    refs={r["model"]:r["ref"] for r in d["references"] if r["ref_status"]=="REFERENCE_STABLE"}
++    if len(refs)==5:
++        lines+=["",f"五模型独立证据的首位为 {max(refs,key=refs.get)}。"]
++    samples=[r for r in new if r["case"]=="New_Vaal_P10" and r["model"]=="HAY"]
++    if len(samples)==2:
++        peak=read(V/"hay/New_Vaal_P10_profile.json")["peak"]["profile_logL"]
++        a,b=sorted(samples,key=lambda r:r["seed"])
++        lines+=["",f"New Vaal HAY 剖面网格中最高 logL 为 {peak:.3f}，两组 SMC 的最高保存粒子 logL 分别为 "
++                f"{a['peak_logL']:.3f} 和 {b['peak_logL']:.3f}。两套种子均漏掉了独立积分确定的高质量区域。"]
++    lines+=["", "## 运行命令","",
++       "    python -m compileall -q -x node_modules src tests tools run_xlsx.py run_batch_xlsx.py",
++       "    python -m pip check",
++       "    python -m unittest discover -s tests -v",
++       "    python -m tools.prior_predictive --old-project ../MS_SMC_V2.1 --output verification/prior_predictive_full",
++       r"    .\run_smc.cmd --smoke --config config/smoke.yaml --output-root verification/smoke_single",
++       r"    .\run_batch_smc.cmd --smoke --config config/smoke.yaml --input-root examples --pattern Dosan_最终加速阶段.xlsx --sheets Sheet1 --output-root verification/smoke_batch",
++       "    python -m tools.validate_schedule verification/smoke_schedule",
++       "    python -m tools.check_release",
++       r"    .\run_smc.cmd --config config/production.yaml --xlsx examples/Dosan_最终加速阶段.xlsx --sheets Sheet1 --output-root verification/formal/930000/Dosan",
++       r"    .\run_batch_smc.cmd --config <种子配置> --input-root examples --pattern <文件名> --sheets <工作表> --output-root verification/formal/<种子>/<案例>",
++       "    python -m tools.importance_reference verification/reference/LOG.json --model LOG",
++       "    python -m tools.importance_reference verification/reference/MLOG.json --model MLOG",
++       "    python -m tools.ridge_reference verification/reference/HAY.json --model HAY",
++       "    python -m tools.ridge_reference verification/reference/PLS.json --model PLS",
++       "    python -m tools.ridge_reference verification/reference/MVIF.json --model MVIF",
++       "    python -m tools.hay_reference_rqmc --powers 13 15 17",
++       "    python -m tools.finalize_v22_trial verification/formal/930000/New_Vaal_P10 verification/formal/930001/New_Vaal_P10",
++       "    python -m tools.hay_diagnostics",
++       "    python -m tools.hay_diagnostics --focus-case New_Vaal_P10",
++       "    python -m tools.hay_diagnostics --posterior-root verification/formal",
++       "    python -m tools.compare_calibration",
++       "",
++       "930001 的测试配置只替换基准种子。实际日志、正式运行配置、粒子及独立积分结果见 [verification](verification)。现行 SMC 的原生 beta 搜索存在 10⁻⁶ 固定绝对宽度。窄 Bootstrap 区间及群体一致性无法排除共同采样偏差。首点锚定假设未显式传播锚点误差。独立证据准确性验证限于 New Vaal P10。"
++       "V2.2 的案例证据为回顾性校准结果。HAY 的剩余可识别性和 PLS 的耦合变化见专项报告。"]
++    save("FINAL_TEST_REPORT.md",lines)
++
++
++def main():
++    d=read(V/"comparison.json")
++    calibration(d)
++    hay(d)
++    final(d)
++
++
++if __name__=="__main__":
++    main()

@@ -1,0 +1,111 @@
+paths:
+  input_root: ./examples
+  input_files: []
+  xlsx_pattern: Abbotsford_最终加速阶段.xlsx
+  recursive_search: true
+  sheet_names: null
+  output_root: ./results_smoke
+  case_name_mode: auto
+  temporary_root: ./temp
+input:
+  units:
+    displacement: mm
+    time: d
+priors:
+  schema_version: ms_anchor_conditional_v22
+  model_probabilities:
+    LOG: 0.2
+    MLOG: 0.2
+    PLS: 0.2
+    HAY: 0.2
+    MVIF: 0.2
+  tof:
+    type: rolling_uniform
+    lower: current_prefix_t_max
+    forward_span_d: 500.0
+    strict_lower: true
+  sigma:
+    type: loguniform
+    bounds_m:
+    - 1.0e-05
+    - 1.0
+  models:
+    LOG:
+      B:
+        type: loguniform
+        bounds:
+        - 1.0e-05
+        - 50.0
+    MLOG:
+      a:
+        type: loguniform
+        bounds:
+        - 1.0e-05
+        - 50.0
+      b:
+        type: conditional_amplitude_loguniform
+        bounds:
+        - -1.0
+        - 10.0
+        amplitude_bounds_m:
+        - 1.0e-05
+        - 200.0
+        constraint: positive_a_plus_b_tf
+    PLS:
+      K:
+        type: loguniform
+        bounds:
+        - 1.0e-05
+        - 50.0
+        parameterization: K=-m*B*tf^m
+      m:
+        type: uniform
+        bounds:
+        - -5.0
+        - -1.0e-05
+    HAY:
+      a:
+        type: loguniform
+        bounds:
+        - 1.0e-07
+        - 100.0
+      b:
+        type: loguniform
+        bounds:
+        - 0.1
+        - 1000.0
+    MVIF:
+      A:
+        type: loguniform
+        bounds:
+        - 1.0e-05
+        - 50.0
+      B:
+        type: uniform
+        bounds:
+        - -1.0
+        - 1.0
+        strict_upper: true
+performance:
+  smc_max_parallel_targets: 1
+  monitor_interval_seconds: 3
+  limit_blas_threads: 1
+  enable_cpu_monitor: true
+  sheet_timeout_seconds: 21600
+storage:
+  save_figures: true
+  figure_dpi: 170
+  save_per_model_duplicate_tables: false
+smc_sampling:
+  method: pymc_native_mh_smc_anchor_conditional_ms_v2
+  draws: 512
+  chains: 2
+  cores: 1
+  threshold: 0.8
+  correlation_threshold: 0.01
+  seed_base: 930000
+  blas_cores: 1
+  progressbar: false
+  max_target_runtime_seconds: null
+inference_scheme: anchor_conditional_pymc_mh_smc_ms_v6_input_units
+mode: SMOKE
